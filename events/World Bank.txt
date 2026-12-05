@@ -7014,6 +7014,32 @@ country_event = {
 			change_variable = { which = ISE_surveillance value = 1 }
 		}
 		# }
+
+		# Surveillance Flavor Calculation {
+		random_country = {
+			limit = {
+				has_country_flag = ISE_content
+				check_variable = {
+					which = ISE_surveillance
+					value = 11.9
+				}
+			}
+			set_country_flag = ISE_12_surveillance
+		}
+
+		random_country = {
+			limit = {
+				has_country_flag = ISE_content
+				NOT = {
+					check_variable = {
+						which = ISE_surveillance
+						value = 11.9
+					}
+				}
+			}
+			clr_country_flag = ISE_12_surveillance
+		}
+		# }
 		
 		# Alliance of the Two Towers {
 		# Force alliance + war cleanup

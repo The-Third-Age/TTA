@@ -522,6 +522,8 @@ destroy_the_world_desc;Tom Bombadil is one of the most powerful beings, more pow
 #############################;x
 FAN_burn_forest_title;Logging Operations in Fangorn Forest;x
 FAN_burn_forest_desc;The massive forest of Fangorn is now within our borders. It is a land ripe for logging opportunities, regardless of who or what lives in it.;x
+FAN_enslave_forest_title;Enslave Fangorn Forest;x
+FAN_enslave_forest_desc;The strength Ents and Huorns within Fangorn Forest can be utilized in our logging industry;x 
 FAN_restore_forest_title;Restore Fangorn Forest;x
 FAN_restore_forest_desc;The owners of the logging operations in our forest have fled. It is time to dismantle what was left behind and allow the land and trees to heal.;x
 ##############################;x }
@@ -549,6 +551,12 @@ ISE_puppet_mirobel_title;Offer Protection to @MRB Mirobel;x
 ISE_puppet_mirobel_desc;Constantly harassed by Orc raids from the Misty Mountains and attacked by Rangers and Cardolandrim, the Hollin Folk - the Dunlendings that crossed Glanduin - have lived a harsh life. With our power cemented in the region, we can undoubtedly protect them.;x
 ISE_engage_crebain_dunland_title;Negotiate with the Crebain of Dunland;x
 ISE_engage_crebain_dunland_desc;Like the Ravens of Erebor, the Crebain are an intelligent Avian species. By extension of their ability to fly long range they make the perfect spies.;x
+ISE_decide_fangorn_policy_title;The Fate of Fangorn;x
+ISE_decide_fangorn_policy_desc;Convene the council to meet with the Lord Saruman and decide our answer to the realm of Ents on our border.;x
+ISE_scout_FAN_title;Scout Fangorn;x
+ISE_scout_FAN_desc;By sending spies and crebain into the forest, we can know the land and the diplomacy therein.;x
+ISE_conquer_FAN_title;Conquer Fangorn;x
+ISE_conquer_FAN_desc;It has been determined that Fangorn will be turned towards our will. All there is to do now is make it official.;x
 ############################;x }
 #### LINDON DECISIONS #####;x {
 ############################;x

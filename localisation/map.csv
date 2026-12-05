@@ -2499,6 +2499,7 @@ dynamic_loc_slot_24;§I;x
 dynamic_loc_slot_25;§I;x
 dynamic_loc_slot_26;§I;x
 dynamic_loc_slot_27;§I;x
+ISE_decide_fangorn_policy_loc;We will be able to decide how we want to handle @FAN §YEnts of Fangorn§! -- ignoring, sphering or conquering§I;x
 dynamic_loc_slot_20;§I;x
 dynamic_loc_slot_21;§I;x
 dynamic_loc_slot_22;§I;x
@@ -2520,6 +2521,7 @@ dynamic_loc_slot_30;§I;x
 add_claim_DND_1328_loc;§WWe will gain claims over §!§YNengaren§!§I;x
 remove_claim_RHU_622_loc;§WWe will lose claims over §!§YGazar Ibar§!§I;x
 dynamic_loc_slot_13;§I;x
+ISE_scout_fangorn_loc;Spends §R12 Surveillance§! in order to gain the §YConquest§! CB against @FAN §YEnts of Fangorn§! for 5 infamy instead of 10§I;x
 dynamic_loc_slot_14;§I;x
 dynamic_loc_slot_15;§I;x
 dynamic_loc_slot_16;§I;x
@@ -2861,6 +2863,7 @@ claim_status_owns_LOR_769_loc;§YParth Celebrant§!: §GOwned§!§I;x
 claim_status_doesnt_own_HAR_334_loc;§YHarûzan§!: §RUnowned§!§I;x
 claim_status_owns_RHO_465_loc;§YEmyn Muil§!: §GOwned§!§I;x
 add_claim_ROH_798_loc;§WWe will gain claims over §!§YWestfold§!§I;x
+ISE_conquer_FAN_loc;If we take the decision §YScout Fangorn§!, we can reduce the amount of infamy we spend to acquire the §YConquest§! CB on @FAN §YEnts of Fangorn§!§I;x
 claim_status_owns_GON_226_loc;§YLaergaladrín§!: §GOwned§!§I;x
 claim_status_owns_RHU_566_loc;§YEthir Sûrûbeki§!: §GOwned§!§I;x
 claim_status_doesnt_own_LOR_769_loc;§YParth Celebrant§!: §RUnowned§!§I;x

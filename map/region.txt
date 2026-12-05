@@ -765,6 +765,10 @@ ISE_uruk_hai_soldiers_3000_fangorn_pass_loc = { } # \nCreates a new pop of §Y30
 
 ISE_surveillance_for_sphereling_loc = { } # Spends §R12 Surveillance§! to sphere and ally one of the Northern Goblin realms
 
+ISE_decide_fangorn_policy_loc = { } # We will be able to decide how we want to handle @FAN §YEnts of Fangorn§! -- ignoring, sphering or conquering
+ISE_scout_fangorn_loc = { } # Spends §R12 Surveillance§! in order to gain the §YConquest§! CB against @FAN §YEnts of Fangorn§! for 5 infamy instead of 10
+ISE_conquer_FAN_loc = { } # If we take the decision §YScout Fangorn§!, we can reduce the amount of infamy we spend to acquire the §YConquest§! CB on @FAN §YEnts of Fangorn§!
+
 # Static Tooltip Locs - Lothlorien
 LOR_unlock_invention_lembas_bread_loc = { } # Unlocks invention §YLembas Bread§! at the §Ystart of the next month§!, giving the following effects:\nArmies: Supply Consumption: §G-10%§!\nRGO output efficiency tech: §G+5.0%§!
 

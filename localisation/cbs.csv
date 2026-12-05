@@ -37,6 +37,10 @@ conquest_small;Minor Conquest;x
 conquest_small_setup;Annex $RECIPIENT$;x
 conquest_small_short;Annex $RECIPIENT$;x
 conquest_small_desc;Annex a small single-state §Yrealm§!;x
+conquest_scripted;Conquest (Scripted);x
+conquest_scripted_setup;Annex $RECIPIENT$;x
+conquest_scripted_short;Annex $RECIPIENT$;x
+conquest_scripted_desc;Annex a small single-state §Yrealm§!;x
 civil_war;Civil War;Guerre civile;x
 civil_war_desc;Your realm is in a state of civil war;x
 civil_war_short;Unite the realm;x

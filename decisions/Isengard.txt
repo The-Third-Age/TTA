@@ -573,3 +573,133 @@ political_decisions = {
 		}
 	}
 }
+
+# Fangorn
+political_decisions = {
+	ISE_decide_fangorn_policy = {
+		picture = "Fangorn/fangorn_forest"
+		potential = {
+			has_country_flag = ISE_content
+			OR = {
+				ruling_party = ISE_saruman
+				ruling_party = ISE_saruman_sauronite
+			}
+			exists = FAN
+			NOT = { has_country_flag = ISE_decided_fangorn_policy }
+		}
+
+		allow = {
+			is_greater_power = yes
+			diplomacy_4 = 1
+			FAN = {
+				any_neighbor_country = {
+					OR = {
+						vassal_of = THIS
+						tag = THIS
+					}
+				}
+				is_greater_power = no
+			}
+		}
+
+		effect = {
+			country_event = 50150
+			
+			ISE_decide_fangorn_policy_loc = {}
+			set_country_flag = ISE_decided_fangorn_policy
+		}
+	}
+
+	ISE_scout_FAN = {
+		picture = "Fangorn/fangorn_forest"
+		potential = {
+			has_country_flag = ISE_content
+			OR = {
+				ruling_party = ISE_saruman
+				ruling_party = ISE_saruman_sauronite
+			}
+			exists = FAN
+			has_global_flag = ISE_annex_FAN
+			NOT = { has_country_flag = ISE_attacked_FAN }
+			NOT = { has_country_flag = ISE_conquer_FAN_no_infamy }
+		}
+
+		allow = {
+			has_country_flag = ISE_12_surveillance
+		}
+
+		effect = {
+			set_country_flag = ISE_conquer_FAN_no_infamy
+
+			change_variable = { which = ISE_surveillance value = -12 }
+
+			set_global_flag = hidden_effects
+			random_owned = {
+				limit = {
+					owner = {
+						has_global_flag = hidden_effects
+						NOT = {
+							check_variable = {
+								which = ISE_surveillance
+								value = 11.9
+							}
+						}
+					}
+				}
+				owner = { clr_country_flag = ISE_12_surveillance }
+			}
+
+			ISE_scout_fangorn_loc = {}
+			clr_global_flag = hidden_effects
+		}
+	}
+
+	ISE_conquer_FAN = {
+		picture = "Fangorn/fangorn_forest"
+		potential = {
+			has_country_flag = ISE_content
+			OR = {
+				ruling_party = ISE_saruman
+				ruling_party = ISE_saruman_sauronite
+			}
+			exists = FAN
+			has_global_flag = ISE_annex_FAN
+			NOT = { has_country_flag = ISE_attacked_FAN }
+		}
+
+		allow = {
+			war = no
+			NOT = { truce_with = FAN }
+		}
+
+		effect = {
+			casus_belli = {
+				target = FAN
+				type = conquest_scripted
+			}
+
+			random_owned = {
+				limit = { owner = { NOT = { has_country_flag = ISE_conquer_FAN_no_infamy } } }
+				owner = { badboy = 10 }
+			}
+
+			random_owned = {
+				limit = { owner = { has_country_flag = ISE_conquer_FAN_no_infamy } }
+				owner = { badboy = 5 }
+			}
+
+			ISE_conquer_FAN_loc = {}
+			set_country_flag = ISE_attacked_FAN
+		}
+		
+		# AI is stupid and doesn't check the effects to see if it would break the infamy limit
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 0.5
+				NOT = { has_country_flag = ISE_conquer_FAN_no_infamy }
+			}
+		}
+	}
+}

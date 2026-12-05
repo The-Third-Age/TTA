@@ -486,15 +486,12 @@ political_reforms = {
 		next_step_only = yes
 		yes_slavery = {
 			rules = { slavery_allowed = yes }
-			allow = { good_evil_alignment = evil_alignment }
 		}
 		non_accepted_slavery = {
 			rules = { slavery_allowed = yes }
-			allow = { good_evil_alignment = evil_alignment }
 		}
 		no_slavery = {
 			rules = { slavery_allowed = no }
-			allow = { good_evil_alignment = good_alignment }
 		}
 	}
 	# Pop Militancy and Consciousness

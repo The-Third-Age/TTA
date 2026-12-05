@@ -253,15 +253,13 @@ country_event = {
 	option = {
 		name = "They are not worth our time"
 		
-		badboy = -5
+		badboy = -2
 		
-		ai_chance = { factor = 25 }
+		ai_chance = { factor = 0 }
 	}
 	
 	option = {
 		name = "Send a request to create an alliance"
-		
-		badboy = -2
 		
 		set_global_flag = hidden_effects
 		set_global_flag = ISE_sphere_MAU
@@ -277,7 +275,7 @@ country_event = {
 		clr_global_flag = hidden_effects
 		ISE_stoor_policy_sphere_loc = { }
 		
-		ai_chance = { factor = 25 }
+		ai_chance = { factor = 0 }
 	}
 	
 	option = {
@@ -299,7 +297,7 @@ country_event = {
 		clr_global_flag = hidden_effects
 		ISE_stoor_policy_puppet_loc = { }
 		
-		ai_chance = { factor = 25 }
+		ai_chance = { factor = 50 }
 	}
 	
 	option = {
@@ -321,7 +319,7 @@ country_event = {
 		clr_global_flag = hidden_effects
 		ISE_stoor_policy_annex_loc = { }
 		
-		ai_chance = { factor = 25 }
+		ai_chance = { factor = 50 }
 	}
 }
 
@@ -2380,3 +2378,54 @@ country_event = {
 }
 
 # }
+
+# 50149 left blank to fill in another Alliance of Two Towers event as needed
+
+# Fangorn Policy Decision
+country_event = {
+	id = 50150
+	title = "The Fate of the §YEnts of Fangorn§!"
+	desc = "EVTDESC50150"
+	picture = "isengard/fangorn"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "They are not worth our time"
+		
+		badboy = -2
+		
+		ai_chance = {
+			factor = 0
+		}
+	}
+	
+	option = {
+		name = "Saruman will walk in their woods once more"
+		
+		diplomatic_influence = {
+			who = FAN
+			value = 400
+		}
+		
+		set_global_flag = ISE_protect_FAN
+		
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0
+				has_global_flag = railroading_enabled
+			}
+		}
+	}
+	
+	option = {
+		name = "Fangorn's forests will bolster our industry"
+		
+		ISE_conquer_FAN_loc = {}
+		
+		set_global_flag = ISE_annex_FAN
+		
+		ai_chance = { factor = 50 }
+	}
+}

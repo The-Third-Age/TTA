@@ -50,10 +50,62 @@ political_decisions = {
 				factor = 0
 				OR = {
 					AND = {
-						NOT = { good_evil_alignment = evil_alignment }
+						good_evil_alignment = good_alignment
 						has_global_flag = railroading_enabled
 					}
 					badboy = 0.95
+					NOT = { num_of_cities = 10 } # Don't want the AI to cripple itself
+				}
+				
+			}
+		}
+	}
+
+	FAN_enslave_forest = {
+		picture = "Fangorn/fangorn_forest"
+		potential = {
+			NOT = { is_culture_group = ents }
+			any_owned_province = {
+				region = FAN_773
+				trade_goods = timber
+				any_pop = {
+					is_culture_group = ents
+					NOT = { pop_type = slaves }
+				}
+			}
+			NOT = { slavery = no_slavery }
+			NOT = { has_global_flag = FAN_enslaved_ents }
+		}
+		allow = {
+			war = no
+			FAN = { exists = no }
+			NOT = { FAN_773 = { NOT = { owned_by = THIS } } }
+		}
+		effect = {
+			badboy = 3
+			FAN_773 = {
+				limit = { trade_goods = timber }
+				is_slave = yes
+				any_pop = {
+					limit = { is_culture_group = ents }
+					pop_type = slaves
+				}
+			}
+			set_global_flag = FAN_enslaved_ents
+		}
+		
+		# AI is stupid and doesn't check the effects to see if it would break the infamy limit
+		ai_will_do = {
+			factor = 1
+			
+			modifier = {
+				factor = 0
+				OR = {
+					AND = {
+						good_evil_alignment = good_alignment
+						has_global_flag = railroading_enabled
+					}
+					badboy = 0.8
 					NOT = { num_of_cities = 10 } # Don't want the AI to cripple itself
 				}
 				
@@ -79,7 +131,16 @@ political_decisions = {
 				limit = { trade_goods = timber }
 				trade_goods = food
 				remove_province_modifier = FAN_forest_logging # shouldn't be applied, but if it somehow is, remove it
+
+				any_pop = {
+					limit = {
+						is_culture_group = ents
+						pop_type = slaves
+					}
+					pop_type = labourers
+				}
 			}
+			clr_global_flag = FAN_enslaved_ents
 		}
 	}
 }
