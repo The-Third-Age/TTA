@@ -66,6 +66,14 @@ celduin_pirate;§MPirate: §GAttack +3 §RDefence -1§!;x
 ##### AMOV CLAN UNIQUE TRAITS #####;x {
 ###################################;x
 AMO_easterling_raider_trait;§MThe Wolf: §GAttack +3§!;x
+##################################;x }
+##### ISENGARD UNIQUE TRAITS #####;x {
+##################################;x
+master_of_isengard;§MMaster of Isengard: §GDefence +3§!;x
+first_born_uruk_hai;§MFirstborn Uruk-hai: §GAttack +4§! §RDefence -1§!;x
+captain_of_isengard;§MCaptain of Isengard: §GAttack +2 §GDefence +2§!;x
+commander_of_ring_of_isengard;§MCommander of the Ring of Isengard: §GDefence +2§!;x
+lieutenant_of_isengard;§MLieutenant of Isengard: §GAttack +1 §GDefence +1§!;x
 #################;x }
 ##### UNITS #####;x {
 #################;x

@@ -2429,3 +2429,254 @@ country_event = {
 		ai_chance = { factor = 50 }
 	}
 }
+
+country_event = {
+	id = 50151
+	title = "Móg, Master of Isengard"
+	desc = "EVTDESC50151"
+	picture = "isengard/uruk_hai_army"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		invention = military_schools
+		accepted_culture = half_orc
+	}
+	
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = "May he lead our troops to victory"
+		
+		set_country_flag = hidden_effects
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = mog_culture }
+		}
+		
+		define_general = {
+			name = "§LMog, §MMaster of Isengard§!"
+			background = master_of_isengard
+			personality = defensive
+		}
+		
+		# At this point, the Uruk-hai event could have triggered, but isn't gauranteed. Look at the racial accepted culture to determine what the correct primary culture is
+		random_owned = {
+			limit = {
+				owner = {
+					has_country_flag = hidden_effects
+					accepted_culture = men_culture
+				}
+			}
+			owner = { primary_culture = dunnish }
+		}
+		
+		random_owned = {
+			limit = {
+				owner = {
+					has_country_flag = hidden_effects
+					accepted_culture = orc_culture
+				}
+			}
+			owner = { primary_culture = uruk_hai }
+		}
+		
+		clr_country_flag = hidden_effects
+	}
+}
+
+
+country_event = {
+	id = 50152
+	title = "Lúrtz, Firstborn Uruk-hai"
+	desc = "EVTDESC50152"
+	picture = "isengard/uruk_hai_army"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		invention = military_schools
+		primary_culture = uruk_hai
+	}
+	
+	mean_time_to_happen = {
+		months = 30
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = "May he lead our troops to victory"
+		
+		set_country_flag = hidden_effects
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = lurtz_culture }
+		}
+		
+		define_general = {
+			name = "§LLúrtz, §MFirstborn Uruk-hai§!"
+			background = first_born_uruk_hai
+			personality = relentless
+		}
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = uruk_hai }
+		}
+		
+		clr_country_flag = hidden_effects
+		set_country_flag = ISE_lurtz_created
+	}
+}
+
+country_event = {
+	id = 50153
+	title = "Uglúk, Captain of Isengard"
+	desc = "EVTDESC50153"
+	picture = "isengard/uruk_hai_army"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		has_country_flag = ISE_lurtz_created
+		primary_culture = uruk_hai
+	}
+	
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = "May he lead our troops to victory"
+		
+		set_country_flag = hidden_effects
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = ugluk_culture }
+		}
+		
+		define_general = {
+			name = "§LUglúk, §MCaptain of Isengard§!"
+			background = captain_of_isengard
+			personality = brash
+		}
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = uruk_hai }
+		}
+		
+		clr_country_flag = hidden_effects
+	}
+}
+
+country_event = {
+	id = 50154
+	title = "Morflak, Commander of the Ring of Isengard"
+	desc = "EVTDESC50154"
+	picture = "isengard/uruk_hai_army"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		has_country_flag = ISE_lurtz_created
+		primary_culture = uruk_hai
+	}
+	
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = "May he lead our troops to victory"
+		
+		set_country_flag = hidden_effects
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = morflak_culture }
+		}
+		
+		define_general = {
+			name = "§LMorflak, §MCommander of the Ring of Isengard§!"
+			background = commander_of_ring_of_isengard
+			personality = reserved
+		}
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = uruk_hai }
+		}
+		
+		clr_country_flag = hidden_effects
+	}
+}
+
+country_event = {
+	id = 50155
+	title = "Mauhúr, Lieutenant of Isengard"
+	desc = "EVTDESC50155"
+	picture = "isengard/uruk_hai_army"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		has_country_flag = ISE_lurtz_created
+		primary_culture = uruk_hai
+	}
+	
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = "May he lead our troops to victory"
+		
+		set_country_flag = hidden_effects
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = mauhur_culture }
+		}
+		
+		define_general = {
+			name = "§LMauhúr, §MLieutenant of Isengard§!"
+			background = lieutenant_of_isengard
+			personality = defensive
+		}
+		
+		random_owned = {
+			limit = {
+				owner = { has_country_flag = hidden_effects }
+			}
+			owner = { primary_culture = uruk_hai }
+		}
+		
+		clr_country_flag = hidden_effects
+	}
+}

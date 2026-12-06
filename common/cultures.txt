@@ -150,6 +150,56 @@ girloth_culture = {
 		last_names = { " " }
 	}
 }
+
+mog_culture = {
+	leader = mog_culture
+	unit = EuropeanGC
+	mog_culture = {
+		color = { 0 0 0 }
+		first_names = { " " }
+		last_names = { " " }
+	}
+}
+
+lurtz_culture = {
+	leader = lurtz_culture
+	unit = EuropeanGC
+	lurtz_culture = {
+		color = { 0 0 0 }
+		first_names = { " " }
+		last_names = { " " }
+	}
+}
+
+ugluk_culture = {
+	leader = ugluk_culture
+	unit = EuropeanGC
+	ugluk_culture = {
+		color = { 0 0 0 }
+		first_names = { " " }
+		last_names = { " " }
+	}
+}
+
+morflak_culture = {
+	leader = morflak_culture
+	unit = EuropeanGC
+	morflak_culture = {
+		color = { 0 0 0 }
+		first_names = { " " }
+		last_names = { " " }
+	}
+}
+
+mauhur_culture = {
+	leader = mauhur_culture
+	unit = EuropeanGC
+	mauhur_culture = {
+		color = { 0 0 0 }
+		first_names = { " " }
+		last_names = { " " }
+	}
+}
 # }
 
 # The descendants of the Dúnedain of Númenór and the natives of Middle-Earth who adopted their customs
