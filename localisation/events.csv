@@ -472,6 +472,11 @@ EVTDESC50152;The firstborn of the Uruk-hai, Lúrtz was bred for leadership and w
 EVTDESC50153;The second-in-command, Uglúk was the right hand of Lúrtz, taking command of the warband after Lúrtz's demise at Amon Hen. He would continue leading the warband to Isengard, before eventually being destroyed by Éomer's host.;x
 EVTDESC50154;Morflak was a lieutenant of Móg, tasked with leading the defence of the Ring of Isengard, the wall surrounding the Pits of Isengard and the Tower of Orthanc.;x
 EVTDESC50155;Mauhúr was a unit captain within Lúrtz warband, providing counsel to Uglúk on their return journey to Isengard.;x
+EVTDESC50156;Change never comes easily, especially larger ones like bringing in what we are now calling "Isengard Orcs". Many of the elite and their supporters were wholly against the decision, and after their plot was exposed, the $COUNTRY$ is weaker for it.\n\nA number of the Masters of Isengard, the council of Saruman handpicked by the Wizard himself, have been imprisoned or vanished. While the realm searches for the missing plotters, it aches from the instability of the empty posts.;x
+EVTDESC50157;With the lack of strong leadership from the vacant Master of the People post, local leaders have risen based upon growing dissent to Isengard in $PROVINCENAME$ and the surrounding area.;x
+EVTDESC50158;With the lack of strong leadership from the vacant Master of Production post, labourers and artisans in $PROVINCENAME$ and the surrounding area have organized a strike.;x
+EVTDESC50159;Now that we have replaced our Master of the People, we need to deal with the local rebellions that have been happening across the realm.;x
+EVTDESC50160;Now that we have replaced our Master of Production, we need to deal with the strikes that have been happening across the realm.;x
 #######################################;x }
 ##### FELLOWAR OF THE RING EVENTS #####;x {
 #######################################;x

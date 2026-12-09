@@ -122,6 +122,155 @@ political_decisions = {
 	}
 }
 
+# The Consequences of Upsetting the Social Order
+political_decisions = {
+	ISE_replace_finance_minister = {
+		picture = "Isengard/saruman_throne_empty"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_finance_minister
+		}
+
+		allow = {
+			NOT = { has_country_modifier = ISE_no_replace_minister_countdown }
+			taxes_4 = 1
+		}
+
+		effect = {
+			remove_country_modifier = ISE_no_finance_minister
+		}
+	}
+	ISE_replace_production_minister = {
+		picture = "Isengard/saruman_throne_empty"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_production_minister
+		}
+
+		allow = {
+			NOT = { has_country_modifier = ISE_no_replace_minister_countdown }
+			guilds_4 = 1
+		}
+
+		effect = {
+			remove_country_modifier = ISE_no_production_minister
+			random_owned = {
+				limit = { has_province_modifier = ISE_local_strikes }
+				owner = { country_event = 50160 }
+			}
+		}
+	}
+	ISE_replace_chief_loremaster = {
+		picture = "Isengard/saruman_throne_empty"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_chief_loremaster
+		}
+
+		allow = {
+			NOT = { has_country_modifier = ISE_no_replace_minister_countdown }
+			scholarship_tech_4 = 1
+		}
+
+		effect = {
+			remove_country_modifier = ISE_no_chief_loremaster
+		}
+	}
+	ISE_replace_chief_diplomat = {
+		picture = "Isengard/saruman_throne_empty"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_chief_diplomat
+		}
+
+		allow = {
+			NOT = { has_country_modifier = ISE_no_replace_minister_countdown }
+			diplomacy_4 = 1
+		}
+
+		effect = {
+			remove_country_modifier = ISE_no_chief_diplomat
+		}
+	}
+	ISE_replace_population_minister = {
+		picture = "Isengard/saruman_throne_empty"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_population_minister
+		}
+
+		allow = {
+			NOT = { has_country_modifier = ISE_no_replace_minister_countdown }
+			administration_tech_4 = 1
+		}
+
+		effect = {
+			remove_country_modifier = ISE_no_population_minister
+			random_owned = {
+				limit = { has_province_modifier = ISE_local_strikes }
+				owner = { country_event = 50159 }
+			}
+		}
+	}
+	ISE_replace_trade_minister = {
+		picture = "Isengard/saruman_throne_empty"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_trade_minister
+		}
+
+		allow = {
+			NOT = { has_country_modifier = ISE_no_replace_minister_countdown }
+			trade_tech_4 = 1
+		}
+
+		effect = {
+			remove_country_modifier = ISE_no_trade_minister
+		}
+	}
+	ISE_replace_military_minister = {
+		picture = "Isengard/saruman_throne_empty"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_military_minister
+		}
+
+		allow = {
+			NOT = { has_country_modifier = ISE_no_replace_minister_countdown }
+			training_4 = 1
+		}
+
+		effect = {
+			remove_country_modifier = ISE_no_military_minister
+			set_country_flag = ISE_can_recruit_mog
+		}
+	}
+	ISE_golden_age = {
+		picture = "Isengard/banner"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_age_of_turmoil
+		}
+	
+		allow = {
+			NOT = { has_country_modifier = ISE_no_finance_minister }
+			NOT = { has_country_modifier = ISE_no_production_minister }
+			NOT = { has_country_modifier = ISE_no_chief_loremaster }
+			NOT = { has_country_modifier = ISE_no_chief_diplomat }
+			NOT = { has_country_modifier = ISE_no_population_minister }
+			NOT = { has_country_modifier = ISE_no_trade_minister }
+			NOT = { has_country_modifier = ISE_no_military_minister }
+		}
+	
+		effect = {
+			remove_country_modifier = ISE_age_of_turmoil
+			add_country_modifier = { name = ISE_golden_age_modifier duration = 7300 } # Estimating 3000 - 3020, when it then all comes crashing down
+			prestige = 100
+			plurality = -50
+		}
+	}
+}
+
 # Aligning Dunland, Enedwaith and their neighbors
 political_decisions = {
 	ISE_expand_into_dunland_enedwaith = {

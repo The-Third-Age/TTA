@@ -2287,6 +2287,104 @@ ISE_breeding_pits = {
 	icon = 19
 }
 
+# Country Modifier
+ISE_age_of_turmoil = {
+	prestige = -1
+
+	icon = 8
+}
+
+# Country Modifier
+ISE_no_finance_minister = {
+	tax_efficiency = -0.25
+	administrative_efficiency_modifier = -0.25
+
+	icon = 2
+}
+
+# Country Modifier
+ISE_no_production_minister = {
+	factory_cost = 0.25
+	factory_throughput = -0.25
+	rgo_output = -0.25
+
+	icon = 12
+}
+
+# Country Modifier
+ISE_no_chief_loremaster = {
+	education_efficiency_modifier = -0.25
+	research_points_modifier = -0.25
+
+	icon = 4
+}
+
+# Country Modifier
+ISE_no_chief_diplomat = {
+	badboy = 0.01
+	cb_generation_speed_modifier = -0.25
+	diplomatic_points_modifier = -0.25
+	influence_modifier = -0.25
+	prestige = -0.5
+
+	icon = 6
+}
+
+# Country Modifier
+ISE_no_population_minister = {
+	global_immigrant_attract = -0.25
+	global_pop_militancy_modifier = 0.05
+	issue_change_speed = 1
+	ruling_party_support = -0.25
+
+	icon = 18
+}
+
+# Country Modifier
+ISE_no_trade_minister = {
+	tariff_efficiency_modifier = -0.25
+
+	icon = 10
+}
+
+# Country Modifier
+ISE_no_military_minister = {
+	land_organisation = -0.25
+	land_unit_start_experience = -25
+	mobilisation_size = -0.05
+	org_regain = -0.25
+	suppression_points_modifier = -0.25
+
+	icon = 16
+}
+
+# Province Modifier
+ISE_local_dissent = {
+	pop_militancy_modifier = 0.1
+
+	icon = 20
+}
+
+# Province Modifier
+ISE_local_strikes = {
+	local_RGO_output = -0.1
+	local_factory_throughput = -0.1
+
+	icon = 14
+}
+
+# Country Modifier
+ISE_no_replace_minister_countdown = {
+	icon = 0
+}
+
+# Country Modifier
+ISE_golden_age_modifier = {
+	prestige = 1
+
+	icon = 7
+}
+
 # }
 ##### FANGORN ##### {
 # Province Modifier

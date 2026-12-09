@@ -537,6 +537,22 @@ ISE_of_men_and_orcs_title;Of Men and Orcs;x
 ISE_of_men_and_orcs_desc;A dark lord of Isengard cannot hope to subjugate those who refuse to submit without an army to enforce their will.\n\nAbout 500 years ago, Mordor unleashed what is now known as the Uruk: a larger, stronger soldier-Orc bred specifically for war. By cross-breeding Men and Orcs, a new race of stronger and more intelligent orcs can birth themselves from the ground and submit themselves to the Lord of Isengard.\n\n§RThis program may take many months to bear fruit, but will yield in the creation of new races and pops§!;x
 ISE_establish_breeding_pits_title;Establish the Pits of Isengard;x
 ISE_establish_breeding_pits_desc;Beneath Orthanc is a network of natural caverns. Since the Orcs came down from the mountains, they have been living in these caverns, expanding them, and converting them into industrial rooms, storage rooms, barracks and training grounds.;x
+ISE_replace_finance_minister_title;Replace the Master of Finance;x
+ISE_replace_finance_minister_desc;After spending some time searching for a suitable replacement for the Master of Finance, we have finally found one.;x
+ISE_replace_production_minister_title;Replace the Master of Production;x
+ISE_replace_production_minister_desc;After spending some time searching for a suitable replacement for the Master of Production, we have finally found one.;x
+ISE_replace_chief_loremaster_title;Replace the Master of Secrets;x
+ISE_replace_chief_loremaster_desc;After spending some time searching for a suitable replacement for the Master of Secrets, we have finally found one.;x
+ISE_replace_chief_diplomat_title;Replace the Master of Diplomacy;x
+ISE_replace_chief_diplomat_desc;After spending some time searching for a suitable replacement for the Master of Diplomacy, we have finally found one.;x
+ISE_replace_population_minister_title;Replace the Master of the People;x
+ISE_replace_population_minister_desc;After spending some time searching for a suitable replacement for the Master of the People, we have finally found one.;x
+ISE_replace_trade_minister_title;Replace the Master of Trade;x
+ISE_replace_trade_minister_desc;After spending some time searching for a suitable replacement for the Master of Trade, we have finally found one.;x
+ISE_replace_military_minister_title;Replace the Master of the Army;x
+ISE_replace_military_minister_desc;After spending some time searching for a suitable replacement for the Master of the Army, we have finally found one.;x
+ISE_golden_age_title;The $COUNTRYNAME$'s Golden Age;x
+ISE_golden_age_desc;The damage caused by the plot those years ago has been repaired. The posts of the Masters of Isengard have been filled, and the realm finds itself a unique union of Men and Orc. This is Isengard's Golden Age;x
 ISE_expand_into_dunland_enedwaith_title;Ally with the Wildmen;x
 ISE_expand_into_dunland_enedwaith_desc;While the Dunlendings and Enedwaithrim do not yet know it, together they are strong. However, with the amount of infighting between clans, only a strong outside influence could possibly unite them.;x
 ISE_unite_dunland_title;Unite Dunland;x

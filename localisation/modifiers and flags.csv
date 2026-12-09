@@ -688,6 +688,28 @@ MOR_isengards_tribute_raw_materials_desc;Isengard has delivered tribute from the
 MOR_demands_of_mordor_cooldown;Demanded Tribute from Isengard;x
 MOR_demands_of_mordor_cooldown_desc;We have recently demanded tribute from Isengard, and should wait before demanding more.;x
 ISE_breeding_pits;Pits of Isengard;x
+ISE_age_of_turmoil;Age of Turmoil§!\nMonthly Popular Anxiety Gain: §R0.25§!;x
+ISE_age_of_turmoil_desc;After the failed Plot of the Masters, the realm has experienced a period of instability.;x
+ISE_no_finance_minister;No Master of Finance;x
+ISE_no_finance_minister_desc;No one is the Master of Finance, and the realm suffers for it;x
+ISE_no_production_minister;No Master of Production;x
+ISE_no_production_minister_desc;No one is the Master of Production, and the realm suffers for it;x
+ISE_no_chief_loremaster;No Master of Secrets;x
+ISE_no_chief_loremaster_desc;No one is the Master of Secrets, and the realm suffers for it;x
+ISE_no_chief_diplomat;No Master of Diplomacy;x
+ISE_no_chief_diplomat_desc;No one is the Master of Diplomacy, and the realm suffers for it;x
+ISE_no_population_minister;No Master of the People;x
+ISE_no_population_minister_desc;No one is the Master of the People, and the realm suffers for it;x
+ISE_no_trade_minister;No Master of Trade;x
+ISE_no_trade_minister_desc;No one is the Master of Trade, and the realm suffers for it;x
+ISE_no_military_minister;No Master of the Army;x
+ISE_no_military_minister_desc;No one is the Master of the Army, and the realm suffers for it;x
+ISE_local_dissent;Local Dissent;x
+ISE_local_strikes;Local Strikes;x
+ISE_no_replace_minister_countdown;Searching for Replaces for the Masters of Isengard;x
+ISE_no_replace_minister_countdown_desc;
+ISE_golden_age_modifier;Isengard's Golden Age§!\nMonthly Popular Anxiety Loss: §G0.25§!;x
+ISE_golden_age_modifier_desc;A Golden Age dawns after one of the realm's darkest.;x
 #############################;x }
 ##### FANGORN MODIFIERS #####;x {
 #############################;x
@@ -719,7 +741,7 @@ control_of_rhunaer;Control of Rhûnaer;x
 control_of_rhunaer_desc;We have control over the Sea of Rhûn!\n\nTo retain these bonuses, we must control Raivod, Scarakikot, Lest, Dourband, Dilgul, Mistrand, Larkar, Elgaer, Egil Dorn, Tset-Hedron, Burh Kuga and Winterion Iaur.;x
 men_culture_nation;Men Nation;x
 men_culture_nation_desc;These are the bonuses for our primary race being Men.;x
-elven_culture_nation;Elven Nation\nMonthly Popular Anxiety Loss: §G0.25%§!;x
+elven_culture_nation;Elven Nation§!\nMonthly Popular Anxiety Loss: §G0.25%§!;x
 elven_culture_nation_desc;These are the bonuses for our primary race being Elves.;x
 dwarven_culture_nation;Dwarven Nation;x
 dwarven_culture_nation_desc;These are the bonuses for our primary race being Dwarven.;x

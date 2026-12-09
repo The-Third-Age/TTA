@@ -2440,6 +2440,7 @@ country_event = {
 		has_country_flag = ISE_content
 		invention = military_schools
 		accepted_culture = half_orc
+		has_country_flag = ISE_can_recruit_mog # Ensure that the lack of military minister debuff has been removed
 	}
 	
 	mean_time_to_happen = {
@@ -2678,5 +2679,166 @@ country_event = {
 		}
 		
 		clr_country_flag = hidden_effects
+	}
+}
+
+country_event = {
+	id = 50156
+	title = "The Masters of Isengard and the Age of Turmoil"
+	desc = "EVTDESC50156"
+	picture = "Isengard/dunlendings"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		accepted_culture = half_orc
+	}
+	
+	mean_time_to_happen = {
+		months = 3
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = "So be it"
+
+		plurality = 10
+
+		add_country_modifier = { name = ISE_age_of_turmoil duration = -1 }
+		add_country_modifier = { name = ISE_no_finance_minister duration = -1 }
+		add_country_modifier = { name = ISE_no_production_minister duration = -1 }
+		add_country_modifier = { name = ISE_no_chief_loremaster duration = -1 }
+		add_country_modifier = { name = ISE_no_chief_diplomat duration = -1 }
+		add_country_modifier = { name = ISE_no_population_minister duration = -1 }
+		add_country_modifier = { name = ISE_no_trade_minister duration = -1 }
+		add_country_modifier = { name = ISE_no_military_minister duration = -1 }
+	}
+}
+
+province_event = {
+	id = 50157
+	title = "Local Dissent"
+	desc = "EVTDESC50157"
+
+	trigger = {
+		owner = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_population_minister
+		}
+		NOT = { has_province_modifier = ISE_local_dissent }
+		is_state_capital = yes
+	}
+
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = "They must be put down!"
+
+		state_scope = { any_owned = { add_province_modifier = { name = ISE_local_dissent duration = 365 } } }
+	}
+}
+
+province_event = {
+	id = 50158
+	title = "Local Strikes"
+	desc = "EVTDESC50158"
+
+	trigger = {
+		owner = { 
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_no_production_minister
+		}
+		NOT = { has_province_modifier = ISE_local_strikes }
+		is_state_capital = yes
+	}
+
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = "They must be broken!"
+
+		state_scope = { any_owned = { add_province_modifier = { name = ISE_local_strikes duration = 365 } } }
+	}
+}
+
+country_event = {
+	id = 50159
+	title = "Resolving Local Dissent"
+	desc = "EVTDESC50159"
+	picture = "Isengard/dunlendings"
+	
+	is_triggered_only = yes
+
+	option = {
+		name = "Let them run their course"
+
+		prestige = -5
+		
+		ai_chance = {
+			factor = 75
+		}
+	}
+	
+	option = {
+		name = "Crush the revolters"
+
+		prestige = 10
+		plurality = 5
+		
+		any_owned = {
+			remove_province_modifier = ISE_local_dissent
+
+			any_pop = {
+				reduce_pop = 0.99
+				militancy = -4
+			}
+		}
+		
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+country_event = {
+	id = 50160
+	title = "Resolve Local Strikes"
+	desc = "EVTDESC50160"
+	picture = "Isengard/dunlendings"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Work with the strikers to enact reform"
+		
+		prestige = -5
+		plurality = -2
+		
+		ai_chance = {
+			factor = 75
+		}
+	}
+	
+	option = {
+		name = "Crush the strikes"
+
+		prestige = 10
+		plurality = 5
+		
+		any_owned = {
+			remove_province_modifier = ISE_local_strikes
+
+			any_pop = {
+				reduce_pop = 0.99
+			}
+		}
+		
+		ai_chance = {
+			factor = 25
+		}
 	}
 }
