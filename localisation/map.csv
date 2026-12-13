@@ -1824,6 +1824,7 @@ claim_status_owns_GON_14_loc;§YTalath Anór§!: §GOwned§!§I;x
 claim_status_doesnt_own_ERE_1166_loc;§YEmyn Engrin§!: §RUnowned§!§I;x
 add_claim_RHU_571_loc;§WWe will gain claims over §!§YWestern Gathod§!§I;x
 remove_claim_GON_183_loc;§WWe will lose claims over §!§YHaerawreigion§!§I;x
+ISE_reject_isengard_orc_loc;§RWe will be unable to research human-orc hybrids, create the §YUruk-hai§R or pursue associated flavor, including forming §YUrukdurbzagh§!§I;x
 add_claim_RHO_524_loc;§WWe will gain claims over §!§YArkran§!§I;x
 request_return_of_cores_loc;Request Return of Cores;x
 add_claim_STO_757_loc;§WWe will gain claims over §!§YGladden Fields§!§I;x
@@ -1963,6 +1964,7 @@ fourth_age_start_date_loc;The Fourth Age hasn't started yet§I;x
 claim_status_owns_DND_1358_loc;§YCilab§!: §GOwned§!§I;x
 DAL_merchant_guild_bop_guild_lead_loc;Currently the §TFisher's Guild§! lead (+;x
 remove_claim_LIN_921_loc;§WWe will lose claims over §!§YDânwaith§!§I;x
+ISE_accept_isengard_orc_loc;§RWe will be unable to accept §YEnedwaithrim §Ror pursue scripted diplomacy with adjacent Wildmen realms§!§I;x
 claim_status_owns_LOS_1343_loc;§YItä-mâ§!: §GOwned§!§I;x
 add_claim_GON_154_loc;§WWe will gain claims over §!§YNan-i-Faroth§!§I;x
 remove_claim_SHI_1031_loc;§WWe will lose claims over §!§YWestfarthing§!§I;x

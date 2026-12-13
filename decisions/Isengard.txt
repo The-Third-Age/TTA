@@ -27,7 +27,14 @@ political_decisions = {
 			set_country_flag = flavor_magic_3
 			set_country_flag = flavor_diplomacy_2
 			set_country_flag = flavor_diplomacy_3
+			set_country_flag = flavor_diplomacy_4
 			set_country_flag = flavor_expansion_2
+			set_country_flag = flavor_taxes_4
+			set_country_flag = flavor_guilds_4
+			set_country_flag = flavor_scholarship_tech_4
+			set_country_flag = flavor_administration_tech_4
+			set_country_flag = flavor_trade_tech_4
+			set_country_flag = flavor_training_4
 			
 			add_country_modifier = { name = saruman_modifier duration = -1 }
 			add_country_modifier = { name = renounced_white_council duration = 7300 }
@@ -85,11 +92,12 @@ political_decisions = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
 			}
-			NOT = { has_global_flag = ISE_rejected_orcs }
+			NOT = { has_country_flag = ISE_rejected_orcs }
 			NOT = { has_country_modifier = ISE_hybrid_research }
 			NOT = { has_country_flag = ISE_bred_uruk_hai }
 		}
 		allow = {
+			NOT = { has_country_flag = ISE_rejected_orcs }
 			magic_4 = 1
 			accepted_culture = isengard_orc
 			war = no
@@ -428,6 +436,7 @@ political_decisions = {
 			}
 			has_country_flag = ISE_expanding_into_dunland_enedwaith
 			NOT = { has_country_flag = ISE_turned_enedwaith }
+			has_country_flag = ISE_rejected_orcs
 		}
 		allow = {
 			population_4 = 1
@@ -486,6 +495,7 @@ political_decisions = {
 				}
 			}
 			NOT = { has_country_flag = ISE_influenced_saerlann }
+			has_country_flag = ISE_rejected_orcs
 		}
 		allow = {
 			is_greater_power = yes
@@ -659,6 +669,7 @@ political_decisions = {
 				ai = yes
 			}
 			NOT = { has_country_flag = ISE_vassalized_MRB }
+			has_country_flag = ISE_rejected_orcs
 		}
 		allow = {
 			is_greater_power = yes

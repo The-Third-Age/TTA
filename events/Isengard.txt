@@ -864,6 +864,14 @@ country_event = {
 		clr_global_flag = hidden_effects
 		
 		add_accepted_culture = isengard_orc
+
+		# If this was set up correctly, Isengard should never have Enedwaithrim accepted before this fires, but just in case
+		random_owned = {
+			limit = { owner = { accepted_culture = enedwaithrim } }
+			owner = { remove_accepted_culture = enedwaithrim }
+		}
+
+		ISE_accept_isengard_orc_loc = {}
 		
 		ai_chance = { factor = 90 }
 	}
@@ -878,7 +886,9 @@ country_event = {
 		
 		plurality = -2
 		
-		set_global_flag = ISE_rejected_orcs
+		set_country_flag = ISE_rejected_orcs
+
+		ISE_reject_isengard_orc_loc = {}
 		
 		ai_chance = {
 			factor = 10

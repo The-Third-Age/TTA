@@ -763,6 +763,9 @@ ISE_uruk_hai_soldiers_3000_lag_sharak_loc = { } # \nCreates a new pop of §Y3000
 ISE_uruk_hai_soldiers_3000_mines_of_methedras_loc = { } # \nCreates a new pop of §Y3000 Orc Uruk-hai Soldiers§! in §YMines of Methedras§!
 ISE_uruk_hai_soldiers_3000_fangorn_pass_loc = { } # \nCreates a new pop of §Y3000 Orc Uruk-hai Soldiers§! in §YFangorn Pass§!
 
+ISE_accept_isengard_orc_loc = { } # §RWe will be unable to accept §YEnedwaithrim §Ror pursue scripted diplomacy with adjacent Wildmen realms§!
+ISE_reject_isengard_orc_loc = { } # §RWe will be unable to research human-orc hybrids, create the §YUruk-hai§R or pursue associated flavor, including forming §YUrukdurbzagh§!
+
 ISE_surveillance_for_sphereling_loc = { } # Spends §R12 Surveillance§! to sphere and ally one of the Northern Goblin realms
 
 ISE_decide_fangorn_policy_loc = { } # We will be able to decide how we want to handle @FAN §YEnts of Fangorn§! -- ignoring, sphering or conquering
