@@ -674,6 +674,7 @@ political_decisions = {
 		allow = {
 			is_greater_power = yes
 			diplomacy_3 = 1
+			has_country_flag = ISE_12_surveillance
 			MRB = {
 				any_neighbor_country = {
 					OR = {
@@ -686,6 +687,8 @@ political_decisions = {
 		}
 		effect = {
 			create_vassal = MRB
+
+			change_variable = { which = ISE_surveillance value = -12 }
 			
 			set_global_flag = hidden_effects
 			random_country = {
@@ -695,6 +698,21 @@ political_decisions = {
 				}
 				government = dominion_2
 				country_event = 3505
+			}
+
+			random_owned = {
+				limit = {
+					owner = {
+						has_global_flag = hidden_effects
+						NOT = {
+							check_variable = {
+								which = ISE_surveillance
+								value = 11.9
+							}
+						}
+					}
+				}
+				owner = { clr_country_flag = ISE_12_surveillance }
 			}
 			
 			clr_global_flag = hidden_effects
