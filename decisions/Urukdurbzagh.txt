@@ -3,11 +3,10 @@ political_decisions = {
 		picture = "mtn_decision"
 		potential = {
 			is_culture_group = northern_goblins
-			is_independant = yes
 			NOT = { exists = MTN }
 		}
 		allow = {
-			owns = 995		# Parth Gurthil
+			is_independant = yes
 			war = no
 			GUN = { all_core = { owned_by = THIS } }
 			GMO = { all_core = { owned_by = THIS } }
@@ -53,6 +52,92 @@ political_decisions = {
 			factor = 1
 		}
 	}
+	form_misty_mountains_ISE = {
+		picture = "mtn_decision"
+		potential = {
+			has_country_flag = ISE_content
+			accepted_culture = isengard_orc
+			NOT = { exists = MTN }
+		}
+		allow = {
+			primary_culture = uruk_hai
+			war = no
+			GUN = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { in_sphere = THIS }
+					}
+				}
+			}
+			GMO = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { in_sphere = THIS }
+					}
+				}
+			}
+			GGT = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { in_sphere = THIS }
+					}
+				}
+			}
+			KSH = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { in_sphere = THIS }
+					}
+				}
+			}
+			GRM = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { in_sphere = THIS }
+					}
+				}
+			}
+			SKU = {
+				all_core = {
+					OR = {
+						owned_by = THIS
+						owner = { in_sphere = THIS }
+					}
+				}
+			}
+		}
+		effect = {
+			prestige = 20
+			all_core = { add_core = MTN }
+			GUN = { all_core = { add_core = MTN } }
+			GMO = { all_core = { add_core = MTN } }
+			GGT = { all_core = { add_core = MTN } }
+			KSH = { all_core = { add_core = MTN } }
+			GRM = { all_core = { add_core = MTN } }
+			SKU = { all_core = { add_core = MTN } }
+
+			inherit = GUN
+			inherit = GMO
+			inherit = GGT
+			inherit = KSH
+			inherit = GRM
+			inherit = SKU
+			
+			add_accepted_culture = morian
+			add_accepted_culture = goblin_towner
+			add_accepted_culture = gundabad_orc
+			add_accepted_culture = gram_goblin
+			
+			change_tag = MTN
+
+			ISE_become_MTN_loc = {}
+		}
+	}
 	make_snow_orcs_accepted = {
 		picture = "mtn_decision"
 		potential = {
@@ -78,6 +163,7 @@ political_decisions = {
 		potential = {
 			tag = MTN
 			NOT = { accepted_culture = angmarrim }
+			NOT = { has_country_flag = ISE_content } # Saruman-formed MTN would not have any ties to the Angmarrim
 		}
 		allow = {
 			MAN = {
@@ -101,6 +187,7 @@ political_decisions = {
 		potential = {
 			tag = MTN
 			NOT = { has_country_modifier = saruman_engineers }
+			NOT = { has_country_flag = ISE_content } # Doesn't make sense for Saruman to give his engineers when he's the one who formed
 		}
 		allow = {
 			owns = 811		# Isengard
@@ -122,6 +209,7 @@ political_decisions = {
 		potential = {
 			tag = MTN
 			NOT = { has_country_modifier = goblin_industry }
+			NOT = { has_country_flag = ISE_content } # Doesn't make sense for Saruman as the description is about centralizing
 		}
 		allow = { literacy = 0.4 }
 		effect = {
@@ -136,4 +224,7 @@ political_decisions = {
 			factor = 1
 		}
 	}
+	# TODO: Decision to annex and core OST
+	# TODO: Decision to build tunnel between Isengard and Moria
+	# TODO: Decision to build tunnel between Goblin-town and Gundabad
 }

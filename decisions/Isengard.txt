@@ -128,6 +128,134 @@ political_decisions = {
 			set_global_flag = ISE_established_breeding_pits
 		}
 	}
+
+	ISE_puppet_ost_edhil = {
+		picture = "Isengard/ISE_ost_edhil"
+		potential = {
+			has_country_flag = ISE_content
+			exists = OST
+			OST = {
+				is_vassal = no
+				ai = yes
+			}
+			accepted_culture = isengard_orc
+			NOT = { has_country_flag = ISE_vassalized_OST }
+			NOT = { has_country_flag = ISE_rejected_orcs }
+		}
+		allow = {
+			is_greater_power = yes
+			diplomacy_3 = 1
+			has_country_flag = ISE_12_surveillance
+			OST = {
+				any_neighbor_country = {
+					OR = {
+						vassal_of = THIS
+						tag = THIS
+					}
+				}
+				in_sphere = THIS
+			}
+		}
+		effect = {
+			create_vassal = OST
+
+			change_variable = { which = ISE_surveillance value = -12 }
+			
+			set_global_flag = hidden_effects
+			random_country = {
+				limit = {
+					tag = OST
+					has_global_flag = hidden_effects
+				}
+				government = dominion_2
+				country_event = 3505
+			}
+
+			random_owned = {
+				limit = {
+					owner = {
+						has_global_flag = hidden_effects
+						NOT = {
+							check_variable = {
+								which = ISE_surveillance
+								value = 11.9
+							}
+						}
+					}
+				}
+				owner = { clr_country_flag = ISE_12_surveillance }
+			}
+			
+			clr_global_flag = hidden_effects
+			set_country_flag = ISE_vassalized_OST
+			
+			ISE_puppet_ost_edhil_loc = { }
+		}
+	}
+	
+	ISE_puppet_moria = {
+		picture = "Isengard/ISE_moria"
+		potential = {
+			has_country_flag = ISE_content
+			exists = GMO
+			GMO = {
+				is_vassal = no
+				ai = yes
+			}
+			accepted_culture = isengard_orc
+			NOT = { has_country_flag = ISE_vassalized_GMO }
+			NOT = { has_country_flag = ISE_rejected_orcs }
+		}
+		allow = {
+			is_greater_power = yes
+			diplomacy_3 = 1
+			has_country_flag = ISE_12_surveillance
+			GMO = {
+				any_neighbor_country = {
+					OR = {
+						vassal_of = THIS
+						tag = THIS
+					}
+				}
+				in_sphere = THIS
+			}
+		}
+		effect = {
+			create_vassal = GMO
+
+			change_variable = { which = ISE_surveillance value = -12 }
+			
+			set_global_flag = hidden_effects
+			random_country = {
+				limit = {
+					tag = GMO
+					has_global_flag = hidden_effects
+				}
+				government = dominion_2
+				country_event = 3505
+			}
+
+			random_owned = {
+				limit = {
+					owner = {
+						has_global_flag = hidden_effects
+						NOT = {
+							check_variable = {
+								which = ISE_surveillance
+								value = 11.9
+							}
+						}
+					}
+				}
+				owner = { clr_country_flag = ISE_12_surveillance }
+			}
+			
+			clr_global_flag = hidden_effects
+			set_country_flag = ISE_vassalized_GMO
+			
+			ISE_puppet_moria_loc = { }
+		}
+	}
 }
 
 # The Consequences of Upsetting the Social Order

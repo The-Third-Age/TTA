@@ -276,6 +276,7 @@ GIR_ADJ;Girithlindrim;x
 GMG;Grey Mountain Goblins;x
 GMG_ADJ;Grey Goblin;x
 GMO;Goblins of Moria;x
+GMO_dominion_2;Morian Protectorate of the White Hand;x
 GMO_ADJ;Moria Goblin;x
 GNR;Turmen Hyallondiéva;x
 GNR_republic;Republic of Gondor;x
@@ -393,7 +394,7 @@ MOR;Scourge of Mordor;x
 MOR_sauron_dictatorship;Shadow of Mordor;x
 MOR_ADJ;Mordorim;x
 MRB;Dunlendings of Mirobel;x
-MRB_dominion_2;White Hand Protectorate of the Hollin-folk;x
+MRB_dominion_2;Hollin-folk Protectorate of the White Hand;x
 MRB_ADJ;Hollin-folk;x
 MRN;Realm of Mornan;x
 MRN_dominion_2;Fiefdom of Mornan;x
@@ -415,7 +416,8 @@ OBS_ADJ;Oathbreaker;x
 OTH;Men of Othlebed;x
 OTH_ADJ;Gadraught;x
 OST;Orcs of Ost-in-Edhil;x
-OST_ADJ;Ost-in-Edhil Orc;x
+OST_dominion_2;Ost-in-Edhel Orc Protectorate of the White Hand;x
+OST_ADJ;Ost-in-Edhel Orc;x
 PEZ;Realm of Pezarsan;x
 PEZ_ADJ;Pezarsani;x
 PRI;Pris Clan;x

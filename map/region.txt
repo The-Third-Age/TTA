@@ -766,6 +766,10 @@ ISE_uruk_hai_soldiers_3000_fangorn_pass_loc = { } # \nCreates a new pop of §Y30
 ISE_accept_isengard_orc_loc = { } # §RWe will be unable to accept §YEnedwaithrim §Ror pursue scripted diplomacy with adjacent Wildmen realms§!
 ISE_reject_isengard_orc_loc = { } # §RWe will be unable to research human-orc hybrids, create the §YUruk-hai§R or pursue associated flavor, including forming §YUrukdurbzagh§!
 
+ISE_puppet_ost_edhil_loc = { } # We will vassalize the @OST §YOrcs of Ost-en-Edhil§W with a unique name and flag§!
+ISE_puppet_moria_loc = { } # We will vassalize the @GMO §YGoblins of Moria§W with a unique name and flag§!
+ISE_become_MTN_loc = { } # We will become @MTN §YUrukdurbzagh§!, the union of Mountain Goblins. We will retain access to the Orc-path Isengard content, and gain a limited amount of the Urukdurbzagh content
+
 ISE_surveillance_for_sphereling_loc = { } # Spends §R12 Surveillance§! to sphere and ally one of the Northern Goblin realms
 
 ISE_decide_fangorn_policy_loc = { } # We will be able to decide how we want to handle @FAN §YEnts of Fangorn§! -- ignoring, sphering or conquering

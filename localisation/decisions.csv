@@ -535,6 +535,10 @@ ISE_delve_into_ringmaking_title;Delve into the Lost Art of Ringmaking;x
 ISE_delve_into_ringmaking_desc;Ever searching for artefacts of great power, the art of Ringmaking has always piqued the interest of Lord Saruman. Perhaps the best way to fight Sauron is to make one of our own...;x
 ISE_of_men_and_orcs_title;Of Men and Orcs;x
 ISE_of_men_and_orcs_desc;A dark lord of Isengard cannot hope to subjugate those who refuse to submit without an army to enforce their will.\n\nAbout 500 years ago, Mordor unleashed what is now known as the Uruk: a larger, stronger soldier-Orc bred specifically for war. By cross-breeding Men and Orcs, a new race of stronger and more intelligent orcs can birth themselves from the ground and submit themselves to the Lord of Isengard.\n\n§RThis program may take many months to bear fruit, but will yield in the creation of new races and pops§!;x
+ISE_puppet_ost_edhil_title;Protect the @OST §YOrcs of Ost-en-Edhil§!;x
+ISE_puppet_ost_edhil_desc;With our growing and dominant power in the region, an advisor has recommended securing the crossings into Eregion. The only fordable crossing over the Glanduin is near Ost-en-Edhil, where a tribe of Orcs live. These Orcs happen to be a spliter tribe of the @GMO §YGoblins of Moria§!, who are kindred with our adopted Isengard Orcs.;x
+ISE_puppet_moria_title;Protect the @GMO §YGoblins of Moria§!;x
+ISE_puppet_moria_desc;Despite the Dwarven mines in Moria being heavily mined by the Dwarves before their abandonment of Moria, there is a still a tremendous mineral wealth in the mountains. Logistically, the hold is one of the environmentally safer crossings of the Misty Mountains - any realm wishing to secure land on either side would want control of a "pass" like Moria.\n\nThe local goblins are kindred of our adopted Isengard Orcs. If we were to have them approach the @GMO §YGoblins of Moria§! diplomatic relations could be established.;x
 ISE_establish_breeding_pits_title;Establish the Pits of Isengard;x
 ISE_establish_breeding_pits_desc;Beneath Orthanc is a network of natural caverns. Since the Orcs came down from the mountains, they have been living in these caverns, expanding them, and converting them into industrial rooms, storage rooms, barracks and training grounds.;x
 ISE_replace_finance_minister_title;Replace the Master of Finance;x
@@ -563,7 +567,7 @@ ISE_influence_saerlann_title;Influence Saerlann;x
 ISE_influence_saerlann_desc;Descended from Dunlending settlers and the remainder of the Cardolandrim in the region, it is no wonder the tribes of Saerlann are scattered and leaderless. It is up to us to unite them into glory.;x
 ISE_decide_stoor_policy_title;The Fate of the @MAU §YStoors of Maur Tulhau§!;x
 ISE_decide_stoor_policy_desc;In the north of Enedwaith lies a series of small Hobbit settlements, barely known to the Dunlendings and Enedwaithrim, and certainly unheard of outside the immediate area. With our expansion in the immediate area, the council needs to convene to decide our plans for the Hobbits.\n\n§RThis decision will disappear if the @MAU §YStoors of Maur Tulhau§R are annexed, become a vassal, or enter your sphere§!;x
-ISE_puppet_mirobel_title;Offer Protection to @MRB Mirobel;x
+ISE_puppet_mirobel_title;Offer Protection to @MRB §YDunlendings of Mirobel§!;x
 ISE_puppet_mirobel_desc;Constantly harassed by Orc raids from the Misty Mountains and attacked by Rangers and Cardolandrim, the Hollin Folk - the Dunlendings that crossed Glanduin - have lived a harsh life. With our power cemented in the region, we can undoubtedly protect them.;x
 ISE_engage_crebain_dunland_title;Negotiate with the Crebain of Dunland;x
 ISE_engage_crebain_dunland_desc;Like the Ravens of Erebor, the Crebain are an intelligent Avian species. By extension of their ability to fly long range they make the perfect spies.;x
@@ -659,7 +663,9 @@ colonise_langflood_desc;The region of Langflood is mostly unpopulated, except fr
 ###### URUKDURBZAGH DECISIONS ######;x
 ####################################;x
 form_misty_mountains_title;Form Urukdurbzagh;x
-form_misty_mountains_desc;For too long have the orcs of the Misty Mountains squabbled, it is time we united them. Should we conquer the core orcish lands of the Misty Mountains we may declare the creation of a new power in Middle Earth.;x
+form_misty_mountains_desc;For too long have the orcs of the Misty Mountains squabbled, it is time we united them. Should we conquer the core orcish lands of the Misty and Angmar Mountains, we may declare the creation of a new power in Middle Earth.;x
+form_misty_mountains_ISE_title;Form Urukdurbzagh;x
+form_misty_mountains_ISE_desc;For too long have the orcs of the Misty Mountains squabbled, it is time we united them. Should we conquer the core orcish lands of the Misty and Angmar Mountains, we may declare the creation of a greater power in Middle Earth.;x
 make_snow_orcs_accepted_title;Incorporate the Snow Orcs;x
 make_snow_orcs_accepted_desc;The snow orcs do not live in the Misty Mountains, but they are our cultural cousins. We will take their lands and whip them into place in our realm!;x
 make_angrimm_accepted_title;The Fate of the Angmarrim;x

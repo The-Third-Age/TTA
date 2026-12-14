@@ -16,4 +16,11 @@ upper_house = {
 	nobility = 100
 }
 
+# Isengard
+govt_flag = 
+{
+	government = istari_kingdom
+	flag = dominion_2
+}
+
 schools = no_organization

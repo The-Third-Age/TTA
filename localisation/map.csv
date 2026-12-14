@@ -1741,6 +1741,7 @@ claim_status_doesnt_own_DAL_645_loc;§YNan Celduin§!: §RUnowned§!§I;x
 remove_claim_FAN_773_loc;§WWe will lose claims over §!§YFangorn§!§I;x
 add_claim_DOR_550_loc;§WWe will gain claims over §!§YParta Rokantha§!§I;x
 claim_status_doesnt_own_ERE_668_loc;§YNan Morsereg§!: §RUnowned§!§I;x
+ISE_puppet_moria_loc;We will vassalize the @GMO §YGoblins of Moria§W with a unique name and flag§!§I;x
 claim_status_doesnt_own_ENE_822_loc;§YAngrast§!: §RUnowned§!§I;x
 remove_claim_RHO_474_loc;§WWe will lose claims over §!§YUvanwaith§!§I;x
 claim_status_doesnt_own_RHO_484_loc;§YUpper Othnen Vale§!: §RUnowned§!§I;x
@@ -1895,6 +1896,7 @@ claim_status_doesnt_own_DND_1022_loc;§YGondpinnath§!: §RUnowned§!§I;x
 add_claim_HAR_293_loc;§WWe will gain claims over §!§YPezarsan§!§I;x
 claim_status_owns_GOB_847_loc;§YHithaeglir§!: §GOwned§!§I;x
 remove_claim_BLU_942_loc;§WWe will lose claims over §!§YKhazadbizar§!§I;x
+ISE_puppet_ost_edhil_loc;We will vassalize the @OST §YOrcs of Ost-en-Edhil§W with a unique name and flag§!§I;x
 ISE_isengard_orc_craftsmen_2000_isengard_loc;\nCreates a new pop of §Y2000 Orc Isengard Orc Guild Artisans§! in §YIsengard§!§I;x
 remove_claim_MIR_718_loc;§WWe will lose claims over §!§YMirkwood Narrows§!§I;x
 claim_status_owns_GON_98_loc;§YTarlang§!: §GOwned§!§I;x
@@ -2601,6 +2603,7 @@ add_claim_RHU_1253_loc;§WWe will gain claims over §!§YCaill na Trowe§!§I;x
 add_claim_KHA_362_loc;§WWe will gain claims over §!§YKhandu Itakh§!§I;x
 specific_flavor_loc;Realm Specific Flavor;x
 remove_claim_DOR_539_loc;§WWe will lose claims over §!§YFolyavuld§!§I;x
+ISE_become_MTN_loc;We will become @MTN §YUrukdurbzagh§!, the union of Mountain Goblins. We will retain access to the Orc-path Isengard content, and gain a limited amount of the Urukdurbzagh content§I;x
 add_claim_BEO_733_loc;§WWe will gain claims over §!§YLower Carrock§!§I;x
 claim_status_doesnt_own_ANG_999_loc;§YDur-Lûgata§!: §RUnowned§!§I;x
 add_claim_ANV_748_loc;§WWe will gain claims over §!§YLangflood§!§I;x
