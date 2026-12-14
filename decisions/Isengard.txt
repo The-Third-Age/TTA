@@ -92,14 +92,13 @@ political_decisions = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
 			}
-			NOT = { has_country_flag = ISE_rejected_orcs }
+			accepted_culture = isengard_orc
+			NOT = { has_country_flag = ISE_rejected_orcs } # Effective the same as the accepted culture check given the context, but just in case
 			NOT = { has_country_modifier = ISE_hybrid_research }
 			NOT = { has_country_flag = ISE_bred_uruk_hai }
 		}
 		allow = {
-			NOT = { has_country_flag = ISE_rejected_orcs }
 			magic_4 = 1
-			accepted_culture = isengard_orc
 			war = no
 		}
 		effect = {
@@ -140,7 +139,7 @@ political_decisions = {
 			}
 			accepted_culture = isengard_orc
 			NOT = { has_country_flag = ISE_vassalized_OST }
-			NOT = { has_country_flag = ISE_rejected_orcs }
+			NOT = { has_country_flag = ISE_rejected_orcs } # Effective the same as the accepted culture check given the context, but just in case
 		}
 		allow = {
 			is_greater_power = yes
@@ -204,7 +203,7 @@ political_decisions = {
 			}
 			accepted_culture = isengard_orc
 			NOT = { has_country_flag = ISE_vassalized_GMO }
-			NOT = { has_country_flag = ISE_rejected_orcs }
+			NOT = { has_country_flag = ISE_rejected_orcs } # Effective the same as the accepted culture check given the context, but just in case
 		}
 		allow = {
 			is_greater_power = yes
