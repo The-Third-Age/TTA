@@ -1,5 +1,6 @@
 graphical_culture = Generic
 color = { 64 32 8 }
+dominion_2 = { 64 56 60 } # Isengard vassal
 
 party = {
 	name = "generic_nobility"

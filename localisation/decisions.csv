@@ -676,6 +676,8 @@ saruman_engineers_desc;The goblins of Isengard have much experience with machine
 goblin_industry;Goblin Industry;x
 goblin_industry_title;Goblin Industry;x
 goblin_industry_desc;We make no beautiful things, but many clever ones. We are dragging our people from their petty tribes to our mighty forges, and in the depths the fires of our industry burn brighter and brighter.;x
+MTN_annex_OST_title;Integrate the @OST §YOrcs of Ost-en-Edhil§!;x
+MTN_annex_OST_desc;With control over our kindred in Ost-en-Edhil, there are calls to fully integrate them into our union of Mountain Goblins.;x
 ##########################################;x }
 ##### FELLOWAR OF THE RING DECISIONS #####;x {
 ##########################################;x

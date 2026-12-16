@@ -2603,7 +2603,7 @@ add_claim_RHU_1253_loc;§WWe will gain claims over §!§YCaill na Trowe§!§I;x
 add_claim_KHA_362_loc;§WWe will gain claims over §!§YKhandu Itakh§!§I;x
 specific_flavor_loc;Realm Specific Flavor;x
 remove_claim_DOR_539_loc;§WWe will lose claims over §!§YFolyavuld§!§I;x
-ISE_become_MTN_loc;We will become @MTN §YUrukdurbzagh§!, the union of Mountain Goblins. We will retain access to the Orc-path Isengard content, and gain a limited amount of the Urukdurbzagh content§I;x
+ISE_become_MTN_loc;We will become @MTN §YUrukdurbzagh§!, the union of Mountain Goblins, with a unique name and flag. We will retain access to the Orc-path Isengard content, and gain a limited amount of the Urukdurbzagh content§I;x
 add_claim_BEO_733_loc;§WWe will gain claims over §!§YLower Carrock§!§I;x
 claim_status_doesnt_own_ANG_999_loc;§YDur-Lûgata§!: §RUnowned§!§I;x
 add_claim_ANV_748_loc;§WWe will gain claims over §!§YLangflood§!§I;x

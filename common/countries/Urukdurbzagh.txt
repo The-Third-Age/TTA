@@ -1,5 +1,36 @@
 graphical_culture = Generic
 color = { 89 78 89 }
+istari_kingdom = { 32 32 32 }
+
+party = {
+	name = "ISE_saruman"
+	start_date = 2954.1.1
+	end_date = 4000.1.1
+	
+	ideology = lords_of_isengard
+	
+	trade_policy = protectionism
+	tax_policy = interventionism
+	language_policy = regional_autonomy
+	diplomatic_policy = reactive
+	war_policy = pro_military
+	good_evil_alignment = neutral_alignment
+}
+
+party = {
+	name = "ISE_saruman_sauronite"
+	start_date = 2990.1.1
+	end_date = 4000.1.1
+	
+	ideology = lords_of_isengard_sauronite
+	
+	trade_policy = protectionism
+	tax_policy = interventionism
+	language_policy = regional_autonomy
+	diplomatic_policy = proactive
+	war_policy = jingoism
+	good_evil_alignment = evil_alignment
+}
 
 party = {
 	name = "generic_nobility"

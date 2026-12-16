@@ -400,6 +400,8 @@ MRN;Realm of Mornan;x
 MRN_dominion_2;Fiefdom of Mornan;x
 MRN_ADJ;Mornathrim;x
 MTN;United Tribes of Urukdurbzagh;x
+# Sindarin for "Land of Saruman's Orcs". No way that Saruman-led MTN would have the realm name be in Black Speech;x
+MTN_istari_kingdom;Dor-en-Yrch Curunír;x
 MTN_ADJ;Urukdurbzaghian;x
 NAR;Narkad Clan;x
 NAR_ADJ;Logath;x
