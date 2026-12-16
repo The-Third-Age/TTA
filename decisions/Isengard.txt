@@ -437,6 +437,7 @@ political_decisions = {
 			expansion_2 = 1
 			war = no
 			NOT = { has_country_modifier = ISE_dunland_enedwaith_cooldown }
+			has_country_flag = ISE_24_surveillance
 		}
 		effect = {
 			random_country = {
@@ -455,6 +456,21 @@ political_decisions = {
 			}
 			
 			set_country_flag = hidden_effects
+
+			random_owned = {
+				limit = {
+					owner = {
+						has_global_flag = hidden_effects
+						NOT = {
+							check_variable = {
+								which = ISE_surveillance
+								value = 23.9
+							}
+						}
+					}
+				}
+				owner = { clr_country_flag = ISE_24_surveillance }
+			}
 			
 			random_owned = {
 				limit = { owner = { has_country_flag = hidden_effects } }

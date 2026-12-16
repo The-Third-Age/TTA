@@ -7028,6 +7028,17 @@ country_event = {
 			}
 			set_country_flag = ISE_12_surveillance
 		}
+		
+		random_country = {
+			limit = {
+				has_country_flag = ISE_content
+				check_variable = {
+					which = ISE_surveillance
+					value = 23.9
+				}
+			}
+			set_country_flag = ISE_24_surveillance
+		}
 
 		random_country = {
 			limit = {
@@ -7035,11 +7046,11 @@ country_event = {
 				NOT = {
 					check_variable = {
 						which = ISE_surveillance
-						value = 11.9
+						value = 23.9
 					}
 				}
 			}
-			clr_country_flag = ISE_12_surveillance
+			clr_country_flag = ISE_24_surveillance
 		}
 		# }
 		
