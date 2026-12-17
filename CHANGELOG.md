@@ -5,6 +5,7 @@ All notable changes will be documented in this file.
 
 ### Highlights
  - Tech Rework
+ - Expeditions
  - Isengard Flavor
 
 ### Tech Rework
@@ -49,10 +50,13 @@ All notable changes will be documented in this file.
 	 - May result in vassalization
 	 - Ensures the protection of Mordor
 	 - May be rejected or betrayed at the ire of Mordor
+ - The choice of Orc Isengard or Man Isengard
+   - Your choice will decide what exact flavor is available
  - "Alignment" of Dunland, Enedwaith, and other like-realms
  - Rework of the creation of the Uruk-hai
    - Creates Half Orcs and Goblin-men in addition to the Uruk-hai
    - Need to work through the consequences of bringing in Orcs from advisors
+ - Formation of Urukdurbzagh, with a unique name and flag
 
 ### Mechanics and Content
  - Various bugfixes and small additions
@@ -61,6 +65,9 @@ All notable changes will be documented in this file.
    - River crossings denoted by "islands"
  - Added province selectors
    - Can be used to turn states into colonies
+ - Added 2 constructable Misty Mountain tunnels between previously unconnected provinces:
+   - Kosh-vor and Braighe Cuic
+   - Moria and Mines of Methdras
 
 ### Graphics
  - Updated diplomacy screen to better work with 4 GPs (instead of 8)
