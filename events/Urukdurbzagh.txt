@@ -1,0 +1,231 @@
+country_event = {
+    id = 65000
+    title = "Northern Misty Mountain Tunnels"
+    desc = "EVTDESC65000"
+    picture = "northern_misty_mountains"
+    
+    trigger = {
+        has_country_flag = building_northern_misty_mountain_tunnel
+    }
+    
+    mean_time_to_happen = {
+        months = 120
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "One can now travel from Gundabad to Goblin Town underground"
+
+        prestige = 100
+        enable_canal = 1
+
+        set_global_flag = northern_misty_mountain_tunnel_finished
+        clr_global_flag = building_northern_misty_mountain_tunnel_global
+        clr_country_flag = building_northern_misty_mountain_tunnel
+    }
+}
+
+country_event = {
+    id = 65001
+    title = "Massive Cave In!"
+    desc = "EVTDESC65001"
+    picture = "northern_misty_mountains"
+    
+    trigger = {
+        has_country_flag = building_northern_misty_mountain_tunnel
+    }
+    
+    mean_time_to_happen = {
+        months = 60
+    }
+
+    option = {
+        name = "Give more funds to repair the damage"
+
+        prestige = -5
+        treasury = -500000
+        
+        ai_chance = {
+            factor = 99
+            modifier = {
+                factor = 0
+                NOT = { money = 500000 }
+            }
+        }
+    }
+
+    option = {
+        name = "Abandon the project"
+        
+        prestige = -40
+
+        clr_country_flag = building_northern_misty_mountain_tunnel
+        clr_global_flag = building_northern_misty_mountain_tunnel_global
+        set_country_flag = cannot_build_northern_misty_mountain_tunnel
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 0
+                money = 500000
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 65002
+    title = "Southern Misty Mountain Tunnels"
+    desc = "EVTDESC65002"
+    picture = "southern_misty_mountains"
+    
+    trigger = {
+        has_country_flag = building_southern_misty_mountain_tunnel
+    }
+    
+    mean_time_to_happen = {
+        
+    }
+
+    fire_only_once = yes
+
+    option = {
+        name = "One can now travel from Moria to Isengard underground"
+
+        prestige = 100
+        enable_canal = 2
+
+        set_global_flag = southern_misty_mountain_tunnel_finished
+        clr_global_flag = building_southern_misty_mountain_tunnel_global
+        clr_country_flag = building_southern_misty_mountain_tunnel
+    }
+}
+
+country_event = {
+    id = 65003
+    title = "Massive Cave In!"
+    desc = "EVTDESC65003"
+    picture = "southern_misty_mountains"
+    
+    trigger = {
+        has_country_flag = building_southern_misty_mountain_tunnel
+    }
+    
+    mean_time_to_happen = {
+        months = 60
+    }
+
+    option = {
+        name = "Give more funds to repair the damage"
+
+        prestige = -5
+        treasury = -500000
+        
+        ai_chance = {
+            factor = 99
+            modifier = {
+                factor = 0
+                NOT = { money = 500000 }
+            }
+        }
+    }
+
+    option = {
+        name = "Abandon the project"
+        
+        prestige = -40
+
+        clr_country_flag = building_southern_misty_mountain_tunnel
+        clr_global_flag = building_southern_misty_mountain_tunnel_global
+        set_country_flag = cannot_build_southern_misty_mountain_tunnel
+        
+        ai_chance = {
+            factor = 1
+            modifier = {
+                factor = 0
+                money = 500000
+            }
+        }
+    }
+}
+
+country_event = {
+    id = 65004
+    title = "Northern Misty Mountain Tunnel Abandoned"
+    desc = "EVTDESC65004"
+    picture = "northern_misty_mountains"
+    
+    trigger = {
+        has_country_flag = building_northern_misty_mountain_tunnel
+        1372 = { # Kosh-vor
+            NOT = { owned_by = THIS }
+            NOT = { owner = { in_sphere = THIS } }
+            NOT = {
+                owner = {
+                    vassal_of = THIS
+                    part_of_sphere = no
+                }
+            }
+        }
+        847 = { # Braighe Cuic
+            NOT = { owned_by = THIS }
+            NOT = { owner = { in_sphere = THIS } }
+            NOT = {
+                owner = {
+                    vassal_of = THIS
+                    part_of_sphere = no
+                }
+            }
+        }
+    }
+
+    option = {
+        name = "Drat"
+        
+        prestige = -40
+
+        clr_country_flag = building_northern_misty_mountain_tunnel
+        clr_global_flag = building_northern_misty_mountain_tunnel_global
+    }
+}
+
+country_event = {
+    id = 65005
+    title = "Southern Misty Mountain Tunnel Abandoned"
+    desc = "EVTDESC65005"
+    picture = "southern_misty_mountains"
+    
+    trigger = {
+        has_country_flag = building_southern_misty_mountain_tunnel
+        843 = { # Moria
+            NOT = { owned_by = THIS }
+            NOT = { owner = { in_sphere = THIS } }
+            NOT = {
+                owner = {
+                    vassal_of = THIS
+                    part_of_sphere = no
+                }
+            }
+        }
+        812 = { # Mines of Methedras
+            NOT = { owned_by = THIS }
+            NOT = { owner = { in_sphere = THIS } }
+            NOT = {
+                owner = {
+                    vassal_of = THIS
+                    part_of_sphere = no
+                }
+            }
+        }
+    }
+
+    option = {
+        name = "Drat"
+        
+        prestige = -40
+
+        clr_country_flag = building_southern_misty_mountain_tunnel
+        clr_global_flag = building_southern_misty_mountain_tunnel_global
+    }
+}

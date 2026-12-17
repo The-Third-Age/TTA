@@ -779,6 +779,10 @@ ISE_conquer_FAN_loc = { } # If we take the decision §YScout Fangorn§!, we can 
 # Static Tooltip Locs - Lothlorien
 LOR_unlock_invention_lembas_bread_loc = { } # Unlocks invention §YLembas Bread§! at the §Ystart of the next month§!, giving the following effects:\nArmies: Supply Consumption: §G-10%§!\nRGO output efficiency tech: §G+5.0%§!
 
+# Static Tooltip Locs - Urukdurbzagh
+building_northern_misty_mountains_loc = { } # We will start to construct the Northern Misty Mountains Tunnel System. When completed, tunnels will run from §YKosh-vor§! to §YBráighe Cuic§!. If we lose ownership, our vassal loses ownership, our vassal is put in the sphere of another GP or we lose sphere ownership over the provinces, the project will be abandoned (in other words, if we fail the conditions to take this decision while the tunnel is building ignoring the monetary cost), the project will be abandoned.
+building_southern_misty_mountains_loc = { } # We will start to construct the Southern Misty Mountains Tunnel System. When completed, tunnels will run from §YMoria§! to §YMines of Methedras§!. If we lose ownership, our vassal loses ownership, our vassal is put in the sphere of another GP or we lose sphere ownership over the provinces, the project will be abandoned (in other words, if we fail the conditions to take this decision while the tunnel is building ignoring the monetary cost), the project will be abandoned.
+
 # Static Tooltip Locs - Region Claiming
 add_claim_GON_4_loc = { } # §WWe will gain claims over §!§YFar Anórien§!
 remove_claim_GON_4_loc = { } # §WWe will lose claims over §!§YFar Anórien§!

@@ -5915,9 +5915,8 @@ PLURALITY_EXPLANATION;Popular Anxiety represents the shared level of consciousne
 GAIN_PROVINCE;Gain §Y$WHERE$§W from §Y$WHO$§W.\n;x
 REVANCHISM_LOWER;Revanchism lower than §Y$VAL$§W.\n;x
 REVANSCHISM_ATLEAST;Revanchism is at least §Y$VAL$§W.\n;x
-CANAL_1;Kiel Canal;x
-CANAL_2;Suez Canal;x
-CANAL_3;Panama Canal;x
+CANAL_1;Northern Misty Mountain Tunnel;x
+CANAL_2;Southern Misty Mountain Tunnel;x
 ENABLE_CANAL;Build the §Y$NAME$§W!\n;x
 CANAL_NOT_ENABLED;The §Y$NAME$§W has NOT been built.;x
 CANAL_ENABLED;§Y$NAME$§W exists!;x

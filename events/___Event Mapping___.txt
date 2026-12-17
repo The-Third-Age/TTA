@@ -30,6 +30,7 @@
 # 60000 - 60099: Shire-Breeland Union
 # 60100 - 60199: Umbar
 # 60200 - 60299: Harad
+# 65000 - 65099: Urukdurbzagh
 # 70000 - 71999: On Action
 # 72000 - 72999: Government
 # 90000 - 90999: CB Generation

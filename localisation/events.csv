@@ -705,6 +705,15 @@ EVTDESC60209;Despite the overwhelming odds, we have driven our enemies away from
 EVTNAME60210;$FROMCOUNTRY$ triumphant;x
 EVTDESC60210;Despite our best efforts, the $FROMCOUNTRY_ADJ$ have crushed our armies, and we have to sign a humiliating peace treaty.;x
 EVTDESC60211;As expected, we easily overwhelmed the $HRN_ADJ$, and asserted our claim to the area.;x
+###############################;x }
+##### URUKDURBZAGH EVENTS #####;x {
+###############################;x
+EVTDESC65000;Our engineers have finished constructing the series of tunnels between Kosh-vor and Bráighe Cuic!;x
+EVTDESC65001;Our delvers have broken through the stone into a vast, lightless cavern deep beneath the Misty Mountains. Their torches cannot find the far wall, and the roof is lost in darkness. The Hollow stretches for miles. It lies directly across the path of our tunnel, and there is no way around it.\n\nTo bridge the Hollow, the workers will need to shore up the vaults, span the chasms with stone and iron, and cut a safe road along the cavern wall. The engineer warns that this will cost a vast sum in gold. He adds that the mountain gives nothing back for free, and that something may still stir in the deep places beyond the torchlight.;x
+EVTDESC65002;Our engineers have finished constructing the series of tunnels between Moria and Mines of Methedras!;x
+EVTDESC65003;Our delvers have broken through the stone into a vast, lightless cavern deep beneath the Misty Mountains. Their torches cannot find the far wall, and the roof is lost in darkness. The Hollow stretches for miles. It lies directly across the path of our tunnel, and there is no way around it.\n\nTo bridge the Hollow, the workers will need to shore up the vaults, span the chasms with stone and iron, and cut a safe road along the cavern wall. The engineer warns that this will cost a vast sum in gold. He adds that the mountain gives nothing back for free, and that something may still stir in the deep places beyond the torchlight.;x
+EVTDESC65004;We no longer have enough ownership over the endpoints of the Northern Misty Mountains tunnel system. The project has been abandoned.;x
+EVTDESC65005;We no longer have enough ownership over the endpoints of the Southern Misty Mountains tunnel system. The project has been abandoned.;x
 ############################;x }
 ##### ON ACTION EVENTS #####;x {
 ############################;x

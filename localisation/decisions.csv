@@ -678,6 +678,10 @@ goblin_industry_title;Goblin Industry;x
 goblin_industry_desc;We make no beautiful things, but many clever ones. We are dragging our people from their petty tribes to our mighty forges, and in the depths the fires of our industry burn brighter and brighter.;x
 MTN_annex_OST_title;Integrate the @OST §YOrcs of Ost-en-Edhil§!;x
 MTN_annex_OST_desc;With control over our kindred in Ost-en-Edhil, there are calls to fully integrate them into our union of Mountain Goblins.;x
+construct_northern_misty_mountain_tunnel_title;Construct the Northern Misty Mountains Tunnel System;x
+construct_northern_misty_mountain_tunnel_desc;There are a series of natural caves between Kosh-vor and Bráighe Cuic. If we were to utilize those, our engineers believe they could construct a series of tunnels to connect up far reaches of the Misty Mountains.;x
+construct_southern_misty_mountain_tunnel_title;Construct the Southern Misty Mountains Tunnel System;x
+construct_southern_misty_mountain_tunnel_desc;There are a series of natural caves between Moria and Mines of Methedras. If we were to utilize those, our engineers believe they could construct a series of tunnels to connect up far reaches of the Misty Mountains.;x
 ##########################################;x }
 ##### FELLOWAR OF THE RING DECISIONS #####;x {
 ##########################################;x

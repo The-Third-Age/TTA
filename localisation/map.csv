@@ -2177,6 +2177,7 @@ claim_status_doesnt_own_RHU_616_loc;§YBarren Wastes§!: §RUnowned§!§I;x
 add_claim_UMB_270_loc;§WWe will gain claims over §!§YMarös§!§I;x
 remove_claim_LIN_111_loc;§WWe will lose claims over §!§YForlindon§!§I;x
 DAL_appoint_bards_diplomats_tilda_desc_loc;The youngest child of Bard, Tilda grew up a royal heir, privy to the inner workings of the realm. As the realm grew, she quickly began the understand the Barding regional position, and the importance of their alliance with Erebor.;x
+building_southern_misty_mountains_loc;We will start to construct the Southern Misty Mountains Tunnel System. When completed, tunnels will run from §YMoria§! to §YMines of Methedras§!. If we lose ownership, our vassal loses ownership, our vassal is put in the sphere of another GP or we lose sphere ownership over the provinces, the project will be abandoned (in other words, if we fail the conditions to take this decision while the tunnel is building ignoring the monetary cost), the project will be abandoned.§I;x
 claim_status_owns_ENE_838_loc;§YWinterdowns§!: §GOwned§!§I;x
 remove_claim_GUL_1436_loc;§WWe will lose claims over §!§YSouthern Mirkwood§!§I;x
 claim_status_owns_CAR_1207_loc;§YSarnladen§!: §GOwned§!§I;x
@@ -2961,6 +2962,7 @@ claim_status_owns_ENE_837_loc;§YGreyflood Vale§!: §GOwned§!§I;x
 remove_claim_RHU_1253_loc;§WWe will lose claims over §!§YCaill na Trowe§!§I;x
 add_claim_RHO_507_loc;§WWe will gain claims over §!§YDor Rhúnen§!§I;x
 ISE_isengard_orc_soldiers_1000_blackmarch_fort_loc;\nCreates a new pop of §Y1000 Orc Isengard Orc Soldiers§! in §YBlackmarch Fort§!§I;x
+building_northern_misty_mountains_loc;We will start to construct the Northern Misty Mountains Tunnel System. When completed, tunnels will run from §YKosh-vor§! to §YBráighe Cuic§!. If we lose ownership, our vassal loses ownership, our vassal is put in the sphere of another GP or we lose sphere ownership over the provinces, the project will be abandoned (in other words, if we fail the conditions to take this decision while the tunnel is building ignoring the monetary cost), the project will be abandoned.§I;x
 claim_status_owns_LOS_1346_loc;§YHyvämetsästyksen Maa§!: §GOwned§!§I;x
 claim_status_owns_RHO_528_loc;§YEast Dunheath§!: §GOwned§!§I;x
 DAL_constructing_meres_end_boat_lift_money_loc;§GIf we do not have the necessary technology to rebuilt the boatlift, but Erebor does, this decision will cost 100,000 pounds instead of 50,000, with 50,000 of those pounds being sent to Erebor§!\n§I;x

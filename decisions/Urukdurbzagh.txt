@@ -278,7 +278,142 @@ political_decisions = {
 			}
 		}
 	}
-	# TODO: Decision to annex and core OST
-	# TODO: Decision to build tunnel between Isengard and Moria
-	# TODO: Decision to build tunnel between Goblin-town and Gundabad
+}
+
+# Tunnels
+political_decisions = {
+	construct_northern_misty_mountain_tunnel = {
+		picture = "northern_misty_mountains"
+	
+		potential = { 
+			NOT = { has_global_flag = northern_misty_mountain_tunnel_finished }
+			NOT = { has_global_flag = building_northern_misty_mountain_tunnel_global }
+			NOT = { has_country_flag = cannot_build_northern_misty_mountain_tunnel }
+			NOT = { has_country_flag = building_northern_misty_mountain_tunnel }
+			OR = {
+				owns = 1372 # Kosh-vor
+				1372 = { owner = { in_sphere = THIS } } # Kosh-vor
+				1372 = { # Kosh-vor
+					owner = {
+						vassal_of = THIS
+						part_of_sphere = no
+					} 
+				}
+				owns = 847 # Braighe Cuic
+				847 = { owner = { in_sphere = THIS } } # Braighe Cuic
+				847 = { # Braighe Cuic
+					owner = {
+						vassal_of = THIS
+						part_of_sphere = no
+					} 
+				}
+			}
+		}
+	
+		allow = {
+			OR = {
+				owns = 1372 # Kosh-vor
+				1372 = { owner = { in_sphere = THIS } } # Kosh-vor
+				1372 = { # Kosh-vor
+					owner = {
+						vassal_of = THIS
+						part_of_sphere = no
+					} 
+				}
+			}
+			OR = {
+				owns = 847 # Braighe Cuic
+				847 = { owner = { in_sphere = THIS } } # Braighe Cuic
+				847 = { # Braighe Cuic
+					owner = {
+						vassal_of = THIS
+						part_of_sphere = no
+					} 
+				}
+			}
+			rgo_tech_4 = 1
+			money = 10000000
+		}
+	
+		effect = {
+
+			treasury = -2000000
+			treasury = -2000000
+			treasury = -2000000
+			treasury = -2000000
+			treasury = -2000000
+
+			set_country_flag = building_northern_misty_mountain_tunnel
+			set_global_flag = building_northern_misty_mountain_tunnel_global
+
+			building_northern_misty_mountains_loc = { }
+		}
+	}
+	construct_southern_misty_mountain_tunnel = {
+		picture = "southern_misty_mountains"
+	
+		potential = { 
+			NOT = { has_global_flag = southern_misty_mountain_tunnel_finished }
+			NOT = { has_global_flag = building_southern_misty_mountain_tunnel_global }
+			NOT = { has_country_flag = cannot_build_southern_misty_mountain_tunnel }
+			NOT = { has_country_flag = building_southern_misty_mountain_tunnel }
+			OR = {
+				owns = 843 # Moria
+				843 = { owner = { in_sphere = THIS } } # Moria
+				843 = { # Moria
+					owner = {
+						vassal_of = THIS
+						part_of_sphere = no
+					} 
+				}
+				owns = 812 # Mines of Methedras
+				812 = { owner = { in_sphere = THIS } } # Mines of Methedras
+				812 = { # Mines of Methedras
+					owner = {
+						vassal_of = THIS
+						part_of_sphere = no
+					} 
+				}
+			}
+		}
+	
+		allow = {
+			OR = {
+				owns = 843 # Moria
+				843 = { owner = { in_sphere = THIS } } # Moria
+				843 = { # Moria
+					owner = {
+						vassal_of = THIS
+						part_of_sphere = no
+					} 
+				}
+			}
+			OR = {
+				owns = 812 # Mines of Methedras
+				812 = { owner = { in_sphere = THIS } } # Mines of Methedras
+				812 = { # Mines of Methedras
+					owner = {
+						vassal_of = THIS
+						part_of_sphere = no
+					} 
+				}
+			}
+			rgo_tech_4 = 1
+			money = 10000000
+		}
+	
+		effect = {
+
+			treasury = -2000000
+			treasury = -2000000
+			treasury = -2000000
+			treasury = -2000000
+			treasury = -2000000
+
+			set_country_flag = building_southern_misty_mountain_tunnel
+			set_global_flag = building_southern_misty_mountain_tunnel_global
+
+			building_southern_misty_mountains_loc = { }
+		}
+	}
 }
