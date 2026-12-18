@@ -2852,3 +2852,275 @@ country_event = {
 		}
 	}
 }
+
+country_event = {
+	id = 50161
+	title = "New Settlers!"
+	desc = "EVTDESC50161"
+	picture = "Isengard/dunlendings"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "They better not turn into Ruffians"
+
+		BRE_1013 = { add_core = RUF }
+
+		plurality = 5
+		
+		ISE_dunnish_men_labourers_5000_chetwood_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_labourers_3000_archet_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_labourers_3000_staddle_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_labourers_3000_combe_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_labourers_15000_bree_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_soldiers_5000_chetwood_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_soldiers_3000_archet_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_soldiers_3000_staddle_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_soldiers_3000_combe_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_soldiers_15000_bree_loc = {}
+		end_color_loc = {}
+		empty_line_loc = {}
+
+		set_global_flag = hidden_effects
+		random_owned = {
+			limit = { owner = { has_global_flag = hidden_effects } }
+			owner = {
+				BRE_1013 = {
+					any_pop = {
+						limit = { pop_type = labourers }
+						pop_type = bankers
+					}
+				}
+				
+				1492 = {
+					random_pop = {
+						limit = {
+							pop_type = labourers
+						}
+						move_pop = 1280 # Chetwood
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = labourers
+						}
+						move_pop = 126 # Archet
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = labourers
+						}
+						move_pop = 1011 # Staddle
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = labourers
+						}
+						move_pop = 1010 # Combe
+					}
+				}
+				1494 = {
+					random_pop = {
+						limit = {
+							pop_type = labourers
+						}
+						move_pop = 1013 # Bree
+					}
+				}
+				
+				BRE_1013 = {
+					any_pop = {
+						limit = { pop_type = bankers }
+						pop_type = labourers
+					}
+				}
+				
+				BRE_1013 = {
+					any_pop = {
+						limit = { pop_type = soldiers }
+						pop_type = bankers
+					}
+				}
+				
+				1492 = {
+					random_pop = {
+						limit = {
+							pop_type = soldiers
+						}
+						move_pop = 1280 # Chetwood
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = soldiers
+						}
+						move_pop = 126 # Archet
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = soldiers
+						}
+						move_pop = 1011 # Staddle
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = soldiers
+						}
+						move_pop = 1010 # Combe
+					}
+				}
+				1494 = {
+					random_pop = {
+						limit = {
+							pop_type = soldiers
+						}
+						move_pop = 1013 # Bree
+					}
+				}
+				
+				BRE_1013 = {
+					any_pop = {
+						limit = { pop_type = bankers }
+						pop_type = soldiers
+					}
+				}
+			}
+		}
+		clr_global_flag = hidden_effects
+	}
+}
+
+country_event = {
+	id = 50162
+	title = "New Settlers!"
+	desc = "EVTDESC50162"
+	picture = "Isengard/dunlendings"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "They better not turn into Ruffians"
+		
+		SHI_1034 = { add_core = RUF }
+
+		plurality = 5
+		
+		ISE_dunnish_men_labourers_3000_iach_sarn_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_labourers_3000_cottonbottom_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_labourers_3000_cor_wilishar_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_soldiers_3000_iach_sarn_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_soldiers_3000_cottonbottom_loc = {}
+		end_color_loc = {}
+		ISE_dunnish_men_soldiers_3000_cor_wilishar_loc = {}
+		end_color_loc = {}
+		empty_line_loc = {}
+
+		set_global_flag = hidden_effects
+		random_owned = {
+			limit = { owner = { has_global_flag = hidden_effects } }
+			owner = {
+				SHI_1034 = {
+					any_pop = {
+						limit = { pop_type = labourers }
+						pop_type = bankers
+					}
+				}
+				
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = labourers
+						}
+						move_pop = 1032 # Cottonbottom
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = labourers
+						}
+						move_pop = 1033 # Cor Wilishar
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = labourers
+						}
+						move_pop = 1034 # Iach Sarn
+					}
+				}
+				
+				SHI_1034 = {
+					any_pop = {
+						limit = { pop_type = bankers }
+						pop_type = labourers
+					}
+				}
+				
+				SHI_1034 = {
+					any_pop = {
+						limit = { pop_type = soldiers }
+						pop_type = bankers
+					}
+				}
+				
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = soldiers
+						}
+						move_pop = 1032 # Cottonbottom
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = soldiers
+						}
+						move_pop = 1033 # Cor Wilishar
+					}
+				}
+				1493 = {
+					random_pop = {
+						limit = {
+							pop_type = soldiers
+						}
+						move_pop = 1034 # Iach Sarn
+					}
+				}
+				
+				SHI_1034 = {
+					any_pop = {
+						limit = { pop_type = bankers }
+						pop_type = soldiers
+					}
+				}
+			}
+		}
+		clr_global_flag = hidden_effects
+	}
+}

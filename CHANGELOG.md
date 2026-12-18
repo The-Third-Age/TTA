@@ -57,6 +57,7 @@ All notable changes will be documented in this file.
    - Creates Half Orcs and Goblin-men in addition to the Uruk-hai
    - Need to work through the consequences of bringing in Orcs from advisors
  - Formation of Urukdurbzagh, with a unique name and flag
+ - Ruffians
 
 ### Mechanics and Content
  - Various bugfixes and small additions

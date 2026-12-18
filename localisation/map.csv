@@ -1753,6 +1753,7 @@ claim_status_doesnt_own_RHO_520_loc;§YAustrabuht§!: §RUnowned§!§I;x
 add_claim_DAL_652_loc;§WWe will gain claims over §!§YDalelands§!§I;x
 add_claim_DND_1025_loc;§WWe will gain claims over §!§YEketyaménya§!§I;x
 DAL_appoint_bards_council_lifstan_loc;Lifstan the Chancellor;x
+ISE_dunnish_men_soldiers_5000_chetwood_loc;\nCreates a new pop of §Y6000 Men Dunlending Soldiers§! in §YChetwood§!§I;x
 claim_status_owns_ROH_808_loc;§YWest-march§!: §GOwned§!§I;x
 remove_claim_DND_1023_loc;§WWe will lose claims over §!§YEmyn Uial§!§I;x
 add_claim_GON_165_loc;§WWe will gain claims over §!§YAngast§!§I;x
@@ -1809,6 +1810,7 @@ claim_status_doesnt_own_LIN_137_loc;§YDor Leithan§!: §RUnowned§!§I;x
 claim_status_doesnt_own_ROH_786_loc;§YLower Eastfold§!: §RUnowned§!§I;x
 remove_claim_GMO_1443_loc;§WWe will lose claims over §!§YMisty Mountain Tunnels§!§I;x
 claim_status_doesnt_own_UMB_256_loc;§YSakal an-Khar§!: §RUnowned§!§I;x
+ISE_dunnish_men_soldiers_3000_archet_loc;\nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YArchet§!§I;x
 claim_status_doesnt_own_RHU_855_loc;§YMuir Cairn§!: §RUnowned§!§I;x
 claim_status_owns_DND_1026_loc;§YRoyal Fold§!: §GOwned§!§I;x
 claim_status_owns_RHU_625_loc;§YEastern Gazar Barak§!: §GOwned§!§I;x
@@ -1853,6 +1855,7 @@ add_claim_MOR_411_loc;§WWe will gain claims over §!§YMaegond§!§I;x
 add_claim_RHU_587_loc;§WWe will gain claims over §!§YMorad§!§I;x
 claim_status_doesnt_own_DUN_834_loc;§YDunfearn§!: §RUnowned§!§I;x
 six_loc;6;x
+ISE_dunnish_men_soldiers_15000_bree_loc;\nCreates a new pop of §Y6000 Men Dunlending Soldiers§! in §YBree§!§I;x
 claim_status_doesnt_own_RHU_625_loc;§YEastern Gazar Barak§!: §RUnowned§!§I;x
 claim_status_doesnt_own_ANG_996_loc;§YTalath Litash§!: §RUnowned§!§I;x
 remove_claim_RHU_578_loc;§WWe will lose claims over §!§YKara Kalpak§!§I;x
@@ -1967,6 +1970,7 @@ claim_status_owns_DND_1358_loc;§YCilab§!: §GOwned§!§I;x
 DAL_merchant_guild_bop_guild_lead_loc;Currently the §TFisher's Guild§! lead (+;x
 remove_claim_LIN_921_loc;§WWe will lose claims over §!§YDânwaith§!§I;x
 ISE_accept_isengard_orc_loc;§RWe will be unable to accept §YEnedwaithrim §Ror pursue scripted diplomacy with adjacent Wildmen realms§!§I;x
+ISE_dunnish_men_labourers_5000_chetwood_loc;\nCreates a new pop of §Y5000 Men Dunlending Labourers§! in §YChetwood§!§I;x
 claim_status_owns_LOS_1343_loc;§YItä-mâ§!: §GOwned§!§I;x
 add_claim_GON_154_loc;§WWe will gain claims over §!§YNan-i-Faroth§!§I;x
 remove_claim_SHI_1031_loc;§WWe will lose claims over §!§YWestfarthing§!§I;x
@@ -2170,6 +2174,7 @@ remove_claim_LOS_977_loc;§WWe will lose claims over §!§YForochel§!§I;x
 claim_status_owns_WRM_697_loc;§YAnnûneryn Galen§!: §GOwned§!§I;x
 add_claim_CAR_890_loc;§WWe will gain claims over §!§YRohwaen§!§I;x
 remove_claim_RHO_524_loc;§WWe will lose claims over §!§YArkran§!§I;x
+ISE_watch_gandalf_loc;We will start to get random events related to the movements of Gandalf. Some of these events will unlock more content§I;x
 hyphen_loc;-;x
 claim_status_owns_ERE_657_loc;§YDádhrik's Gap§!: §GOwned§!§I;x
 add_claim_ROH_786_loc;§WWe will gain claims over §!§YLower Eastfold§!§I;x
@@ -2234,6 +2239,7 @@ claim_status_doesnt_own_HAR_322_loc;§YHaradwaith§!: §RUnowned§!§I;x
 add_claim_ANV_740_loc;§WWe will gain claims over §!§YGreylin Vale§!§I;x
 settings_unciv_10_loc;This option allows uncentralized realms to have (at most), 10% of their population as soldiers from natural promotion§I;x
 DAL_fishers_guild_only_loc;§RThis decision can only be taken while the §YFishers Guild§R is your leader§!§I;x
+ISE_dunnish_men_labourers_3000_combe_loc;\nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YCombe§!§I;x
 remove_claim_CAR_365_loc;§WWe will lose claims over §!§YTyrn Gorthad§!§I;x
 claim_status_owns_GON_796_loc;§YWhite Mountains§!: §GOwned§!§I;x
 remove_claim_GON_105_loc;§WWe will lose claims over §!§YLower Morthond Vale§!§I;x
@@ -2350,6 +2356,7 @@ claim_status_owns_GON_72_loc;§YEred Tarthonion§!: §GOwned§!§I;x
 remove_claim_UMB_273_loc;§WWe will lose claims over §!§YSakal-Pharaz§!§I;x
 add_claim_KHA_366_loc;§WWe will gain claims over §!§YKhandu Amú§!§I;x
 triggered_event_alliance_of_dwarves_and_men_voting_results_loc;get the 'Alliance of Dwarves and Men Voting Results' event.§I;x
+ISE_investigate_shire_loc;§YDunlending§! pops will spawn in Sarn Marches and give cores to @RUF §YRuffians of Sharkey§!. They will lie in wait until they are given the order to sieze control of the Shire§I;x
 claim_status_owns_LIN_926_loc;§YElvaedhorien§!: §GOwned§!§I;x
 claim_status_doesnt_own_BRE_148_loc;§YBree-land Wilds§!: §RUnowned§!§I;x
 claim_status_doesnt_own_KHA_362_loc;§YKhandu Itakh§!: §RUnowned§!§I;x
@@ -2399,6 +2406,7 @@ add_claim_GON_123_loc;§WWe will gain claims over §!§YPinnath Gelin§!§I;x
 remove_claim_ANV_748_loc;§WWe will lose claims over §!§YLangflood§!§I;x
 add_claim_LIN_953_loc;§WWe will gain claims over §!§YGalfalas§!§I;x
 add_claim_GUN_993_loc;§WWe will gain claims over §!§YGundalok§!§I;x
+ISE_dunnish_men_labourers_3000_staddle_loc;\nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YStaddle§!§I;x
 claim_status_doesnt_own_RHU_611_loc;§YGovedalend§!: §RUnowned§!§I;x
 claim_status_doesnt_own_CAR_905_loc;§YLower Saerlann§!: §RUnowned§!§I;x
 add_claim_MOR_396_loc;§WWe will gain claims over §!§YEred Lithui§!§I;x
@@ -2423,6 +2431,7 @@ claim_status_owns_BLU_914_loc;§YHarvaneth§!: §GOwned§!§I;x
 add_claim_GON_175_loc;§WWe will gain claims over §!§YPerth Iaur§!§I;x
 claim_status_doesnt_own_CAR_1207_loc;§YSarnladen§!: §RUnowned§!§I;x
 DAL_girion_bainson_austriborg_desc_loc;Girion, son of Bain, was never in line to inherit the throne. Instead, he moved to the reaches of the realm, supporting his older brother Brand by functioning both as the Lord of Austriborg, and as the presiding royal in the eastern half of the Barding Realm.;x
+ISE_dunnish_men_soldiers_3000_staddle_loc;\nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YStaddle§!§I;x
 claim_status_doesnt_own_GON_51_loc;§YMethed Lebennin§!: §RUnowned§!§I;x
 remove_claim_ROH_780_loc;§WWe will lose claims over §!§YLower East Emnet§!§I;x
 claim_status_doesnt_own_BLU_914_loc;§YHarvaneth§!: §RUnowned§!§I;x
@@ -2647,6 +2656,7 @@ claim_status_doesnt_own_DND_863_loc;§YDor-en-Egladil§!: §RUnowned§!§I;x
 remove_claim_LOS_980_loc;§WWe will lose claims over §!§YEmyn Helch§!§I;x
 add_claim_RHO_525_loc;§WWe will gain claims over §!§YWest Dunheath§!§I;x
 claim_status_owns_DND_1023_loc;§YEmyn Uial§!: §GOwned§!§I;x
+ISE_dunnish_men_soldiers_3000_combe_loc;\nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YCombe§!§I;x
 add_claim_DND_1028_loc;§WWe will gain claims over §!§YLuinardhon§!§I;x
 DAL_guild_political_reforms_loc;Establish new Reforms;x
 claim_status_doesnt_own_DND_1009_loc;§YFérroen§!: §RUnowned§!§I;x
@@ -2749,6 +2759,7 @@ claim_status_owns_ANG_985_loc;§YNan Angmar§!: §GOwned§!§I;x
 DAL_proclaim_lord_of_rivermen_loc;§GThe Thegens of our Rivermen puppets will willingly join our army.§!§I;x
 DAL_master_inland_trade_desc_loc;Money is power! The more trading partners that we have, and the more trading posts we have, the better.;x
 add_claim_LOS_1346_loc;§WWe will gain claims over §!§YHyvämetsästyksen Maa§!§I;x
+ISE_dunnish_men_soldiers_3000_cottonbottom_loc;\nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YCottonbottom§!§I;x
 DAL_northman_generals_grammas_gotten_loc;§TWe have recruited the following Lords of Riding§!|;x
 claim_status_doesnt_own_CAR_890_loc;§YRohwaen§!: §RUnowned§!§I;x
 claim_status_doesnt_own_MIR_706_loc;§YEmyn-i-Thang§!: §RUnowned§!§I;x
@@ -2764,6 +2775,7 @@ remove_claim_RHU_568_loc;§WWe will lose claims over §!§YSûrûbeki Vale§!§I
 claim_status_doesnt_own_DUN_840_loc;§YFordirith§!: §RUnowned§!§I;x
 remove_claim_BRE_1013_loc;§WWe will lose claims over §!§YBree-land§!§I;x
 claim_status_owns_ROH_786_loc;§YLower Eastfold§!: §GOwned§!§I;x
+ISE_dunnish_men_labourers_3000_cottonbottom_loc;\nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YCottonbottom§!§I;x
 add_claim_CAR_893_loc;§WWe will gain claims over §!§YLittle Caledir§!§I;x
 remove_claim_GON_154_loc;§WWe will lose claims over §!§YNan-i-Faroth§!§I;x
 claim_status_doesnt_own_LIN_962_loc;§YWestern Islands§!: §RUnowned§!§I;x
@@ -2945,6 +2957,7 @@ add_claim_ROH_785_loc;§WWe will gain claims over §!§YMouths of the Entwash§!
 claim_status_owns_RHU_634_loc;§YNorthern Gazar Narkad§!: §GOwned§!§I;x
 remove_claim_ROH_794_loc;§WWe will lose claims over §!§YFolde§!§I;x
 remove_claim_LIN_933_loc;§WWe will lose claims over §!§YEmyn Beraid§!§I;x
+ISE_investigate_breeland_loc;§YDunlending§! pops will spawn in Bree-land and give cores to @RUF §YRuffians of Sharkey§!. They will lie in wait until they are given the order to sieze control of Breeland§I;x
 add_claim_RHO_489_loc;§WWe will gain claims over §!§YLower Othnen Vale§!§I;x
 claim_status_doesnt_own_CAR_902_loc;§YUpper Saerlann§!: §RUnowned§!§I;x
 claim_status_doesnt_own_RHU_600_loc;§YNorthern Telaith Lyst§!: §RUnowned§!§I;x
@@ -2985,6 +2998,7 @@ settings_gondor_own_mouths_entwash_loc;According to the canon, the Mouths of the
 remove_claim_HAR_322_loc;§WWe will lose claims over §!§YHaradwaith§!§I;x
 claim_status_owns_RHU_602_loc;§YLeshen§!: §GOwned§!§I;x
 add_claim_DOR_539_loc;§WWe will gain claims over §!§YFolyavuld§!§I;x
+ISE_dunnish_men_labourers_3000_iach_sarn_loc;\nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YIach Sarn§!§I;x
 claim_status_owns_KHA_361_loc;§YDesert of Khand§!: §GOwned§!§I;x
 claim_status_owns_KHA_391_loc;§YKhandu Ylâ§!: §GOwned§!§I;x
 add_claim_DUN_834_loc;§WWe will gain claims over §!§YDunfearn§!§I;x
@@ -3000,6 +3014,7 @@ claim_status_owns_LIN_962_loc;§YWestern Islands§!: §GOwned§!§I;x
 claim_status_owns_GUL_727_loc;§YNecromancer's Realm§!: §GOwned§!§I;x
 add_claim_RHU_622_loc;§WWe will gain claims over §!§YGazar Ibar§!§I;x
 add_claim_IML_868_loc;§WWe will gain claims over §!§YForeregion§!§I;x
+ISE_dunnish_men_labourers_3000_archet_loc;\nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YArchet§!§I;x
 add_claim_UMB_260_loc;§WWe will gain claims over §!§YGlínfalas§!§I;x
 claim_status_doesnt_own_DND_1358_loc;§YCilab§!: §RUnowned§!§I;x
 claim_status_owns_RHU_619_loc;§YNorthern Gazar Utal§!: §GOwned§!§I;x
@@ -3022,6 +3037,7 @@ claim_status_doesnt_own_STO_757_loc;§YGladden Fields§!: §RUnowned§!§I;x
 add_claim_HAR_286_loc;§WWe will gain claims over §!§YNînzayan§!§I;x
 remove_claim_RHO_523_loc;§WWe will lose claims over §!§YHigh Hand§!§I;x
 claim_status_doesnt_own_CAR_1224_loc;§YGwathló Marches§!: §RUnowned§!§I;x
+ISE_dunnish_men_soldiers_3000_cor_wilishar_loc;\nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YCor Wilishar§!§I;x
 claim_status_owns_BRE_148_loc;§YBree-land Wilds§!: §GOwned§!§I;x
 province_wealth_increase_1_loc;§OProvince Wealth§! §Rincreases by 1§!;x
 add_claim_GMO_1443_loc;§WWe will gain claims over §!§YMisty Mountain Tunnels§!§I;x
@@ -3087,6 +3103,7 @@ DAL_northman_generals_grammas_desc_loc;The Lords of Riding will only spawn if Gr
 add_claim_ERE_291_loc;§WWe will gain claims over §!§YWithered Heath§!§I;x
 claim_status_owns_LIN_936_loc;§YRhûlindon§!: §GOwned§!§I;x
 remove_claim_ERE_681_loc;§WWe will lose claims over §!§YCirith Gondmaeglorn§!§I;x
+ISE_dunnish_men_soldiers_3000_iach_sarn_loc;\nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YIach Sarn§!§I;x
 claim_status_owns_DUN_840_loc;§YFordirith§!: §GOwned§!§I;x
 DAL_northman_generals_rivermen_kynodin_loc;Kynodin (Kaupaborg)§!,;x
 claim_status_owns_CAR_902_loc;§YUpper Saerlann§!: §GOwned§!§I;x
@@ -3105,6 +3122,7 @@ DAL_colonize_grammas_province_loc;§GA random uncolonized core of the Grammas th
 add_claim_CAR_891_loc;§WWe will gain claims over §!§YNimiand§!§I;x
 claim_status_doesnt_own_LOS_977_loc;§YForochel§!: §RUnowned§!§I;x
 claim_status_owns_ANG_1004_loc;§YEn Udanoriath§!: §GOwned§!§I;x
+ISE_dunnish_men_labourers_3000_cor_wilishar_loc;\nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YCor Wilishar§!§I;x
 remove_claim_GON_46_loc;§WWe will lose claims over §!§YLower Lebennin§!§I;x
 add_claim_RHU_580_loc;§WWe will gain claims over §!§YEastern Gathod§!§I;x
 remove_claim_GON_89_loc;§WWe will lose claims over §!§YCentral Gondor§!§I;x
@@ -3112,6 +3130,7 @@ remove_claim_RHU_629_loc;§WWe will lose claims over §!§YSouthern Gazar Narkad
 ISE_activate_sauronite_rebels_loc;Activates §YSauronite Rebels§!§I;x
 claim_status_doesnt_own_MOR_440_loc;§YMorgai§!: §RUnowned§!§I;x
 add_claim_DND_307_loc;§WWe will gain claims over §!§YEmyn Sûl§!§I;x
+ISE_dunnish_men_labourers_15000_bree_loc;\nCreates a new pop of §Y15000 Men Dunlending Labourers§! in §YBree§!§I;x
 remove_claim_ERE_668_loc;§WWe will lose claims over §!§YNan Morsereg§!§I;x
 claim_status_doesnt_own_MOR_412_loc;§YGhurzun§!: §RUnowned§!§I;x
 DAL_bain_i_only_loc;§RThis decision can only be taken while §YBain I§R is your leader§!§I;x

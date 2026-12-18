@@ -710,6 +710,8 @@ ISE_no_replace_minister_countdown;Searching for Replaces for the Masters of Isen
 ISE_no_replace_minister_countdown_desc;
 ISE_golden_age_modifier;Isengard's Golden Age§!\nMonthly Popular Anxiety Loss: §G0.25§!;x
 ISE_golden_age_modifier_desc;A Golden Age dawns after one of the realm's darkest.;x
+ISE_watching_gandalf;Watching the Grey Wizard\nMonthly Surveillance Upkeep: §R1§!;x
+ISE_watching_gandalf_desc;Ever jealous of Gandalf the Grey, Saruman has sent spies to follow him on his travels.;x
 #############################;x }
 ##### FANGORN MODIFIERS #####;x {
 #############################;x
@@ -937,7 +939,9 @@ lembas_bread_unlock;§YElven Flavor§!: Has taken decision §YLembas Bread§!;x
 eagles_unlock;§YAnti-Sauron Flavor§!: Has taken decision §YCall for help from the Eagles§!;x
 fellbeasts_unlock;§YSauronite Flavor§!: Has taken decision §YTame the Fellbeasts§!;x
 ISE_12_surveillance;We have at least §Y12 Surveillance§!;x
+ISE_120_surveillance;We have at least §Y120 Surveillance§!;x
 ISE_rejected_orcs;§YIsengard Flavor§!: Has rejected the migration of §YIsengard Orcs§! pops;x
+ISE_united_dunland;§YIsengard Flavor§!: We have taken the decision §YUnite Dunland§!;x
 ##################################;x }
 ##### IDEOLOGY COUNTRY FLAGS #####;x {
 ##################################;x

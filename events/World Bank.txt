@@ -7015,6 +7015,15 @@ country_event = {
 			}
 			change_variable = { which = ISE_surveillance value = 1 }
 		}
+
+		# Loss from Watching the Grey Wizard
+		random_country = {
+			limit = {
+				has_country_flag = ISE_content
+				has_country_modifier = ise_watching_gandalf
+			}
+			change_variable = { which = ISE_surveillance value = -1 }
+		}
 		# }
 
 		# Surveillance Flavor Calculation {
@@ -7039,6 +7048,29 @@ country_event = {
 			}
 			set_country_flag = ISE_24_surveillance
 		}
+		random_country = {
+			limit = {
+				has_country_flag = ISE_content
+				check_variable = {
+					which = ISE_surveillance
+					value = 119.9
+				}
+			}
+			set_country_flag = ISE_120_surveillance
+		}
+
+		random_country = {
+			limit = {
+				has_country_flag = ISE_content
+				NOT = {
+					check_variable = {
+						which = ISE_surveillance
+						value = 11.9
+					}
+				}
+			}
+			clr_country_flag = ISE_12_surveillance
+		}
 
 		random_country = {
 			limit = {
@@ -7051,6 +7083,19 @@ country_event = {
 				}
 			}
 			clr_country_flag = ISE_24_surveillance
+		}
+
+		random_country = {
+			limit = {
+				has_country_flag = ISE_content
+				NOT = {
+					check_variable = {
+						which = ISE_surveillance
+						value = 119.9
+					}
+				}
+			}
+			clr_country_flag = ISE_120_surveillance
 		}
 		# }
 		
@@ -8144,6 +8189,14 @@ country_event = {
 			
 			random_owned = {
 				limit = { owner = { has_country_modifier = ISE_golden_age_modifier } }
+				owner = {
+					change_variable = { which = modifier_count value = 1 }
+					change_variable = { which = total_modifier_count value = 1 }
+				}
+			}
+			
+			random_owned = {
+				limit = { owner = { has_country_modifier = ISE_watching_gandalf } }
 				owner = {
 					change_variable = { which = modifier_count value = 1 }
 					change_variable = { which = total_modifier_count value = 1 }

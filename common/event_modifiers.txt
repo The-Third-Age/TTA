@@ -2385,6 +2385,11 @@ ISE_golden_age_modifier = {
 	icon = 7
 }
 
+# Country Modifier
+ISE_watching_gandalf = {
+	icon = 7
+}
+
 # }
 ##### FANGORN ##### {
 # Province Modifier

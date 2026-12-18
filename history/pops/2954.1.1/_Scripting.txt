@@ -231,3 +231,91 @@
 	}
 }
 # }
+
+# Brandywine River for Ruffians
+1492 = { # Chetwood
+	labourers = {
+		culture = dunnish
+		religion = men
+		size = 5000
+	}
+	soldiers = {
+		culture = dunnish
+		religion = men
+		size = 6000 # Enough for 3 units
+	}
+}
+1493 = { # Archet, Staddle, Combe, Iach Sarn, Cottonbottom, Cor Wilishar
+	labourers = {
+		culture = dunnish
+		religion = men
+		size = 3000
+	}
+	soldiers = {
+		culture = dunnish
+		religion = men
+		size = 3000 # Enough for 2 units
+	}
+	labourers = {
+		culture = dunnish
+		religion = men
+		size = 3000
+	}
+	soldiers = {
+		culture = dunnish
+		religion = men
+		size = 3000 # Enough for 2 units
+	}
+	labourers = {
+		culture = dunnish
+		religion = men
+		size = 3000
+	}
+	soldiers = {
+		culture = dunnish
+		religion = men
+		size = 3000 # Enough for 2 units
+	}
+	labourers = {
+		culture = dunnish
+		religion = men
+		size = 3000
+	}
+	soldiers = {
+		culture = dunnish
+		religion = men
+		size = 3000 # Enough for 2 units
+	}
+	labourers = {
+		culture = dunnish
+		religion = men
+		size = 3000
+	}
+	soldiers = {
+		culture = dunnish
+		religion = men
+		size = 3000 # Enough for 2 units
+	}
+	labourers = {
+		culture = dunnish
+		religion = men
+		size = 3000
+	}
+	soldiers = {
+		culture = dunnish
+		religion = men
+		size = 3000 # Enough for 2 units
+	}
+}
+1494 = { # Bree
+	labourers = {
+		culture = dunnish
+		religion = men
+		size = 15000
+	}
+	soldiers = {
+		culture = dunnish
+		religion = men
+		size = 6000 # Enough for 3 units
+	}
+}

@@ -776,6 +776,28 @@ ISE_decide_fangorn_policy_loc = { } # We will be able to decide how we want to h
 ISE_scout_fangorn_loc = { } # Spends §R12 Surveillance§! in order to gain the §YConquest§! CB against @FAN §YEnts of Fangorn§! for 5 infamy instead of 10
 ISE_conquer_FAN_loc = { } # If we take the decision §YScout Fangorn§!, we can reduce the amount of infamy we spend to acquire the §YConquest§! CB on @FAN §YEnts of Fangorn§!
 
+ISE_dunnish_men_labourers_5000_chetwood_loc = { } # \nCreates a new pop of §Y5000 Men Dunlending Labourers§! in §YChetwood§!
+ISE_dunnish_men_labourers_3000_archet_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YArchet§!
+ISE_dunnish_men_labourers_3000_staddle_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YStaddle§!
+ISE_dunnish_men_labourers_3000_combe_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YCombe§!
+ISE_dunnish_men_labourers_3000_iach_sarn_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YIach Sarn§!
+ISE_dunnish_men_labourers_3000_cottonbottom_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YCottonbottom§!
+ISE_dunnish_men_labourers_3000_cor_wilishar_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Labourers§! in §YCor Wilishar§!
+ISE_dunnish_men_labourers_15000_bree_loc = { } # \nCreates a new pop of §Y15000 Men Dunlending Labourers§! in §YBree§!
+
+ISE_dunnish_men_soldiers_5000_chetwood_loc = { } # \nCreates a new pop of §Y6000 Men Dunlending Soldiers§! in §YChetwood§!
+ISE_dunnish_men_soldiers_3000_archet_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YArchet§!
+ISE_dunnish_men_soldiers_3000_staddle_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YStaddle§!
+ISE_dunnish_men_soldiers_3000_combe_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YCombe§!
+ISE_dunnish_men_soldiers_3000_iach_sarn_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YIach Sarn§!
+ISE_dunnish_men_soldiers_3000_cottonbottom_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YCottonbottom§!
+ISE_dunnish_men_soldiers_3000_cor_wilishar_loc = { } # \nCreates a new pop of §Y3000 Men Dunlending Soldiers§! in §YCor Wilishar§!
+ISE_dunnish_men_soldiers_15000_bree_loc = { } # \nCreates a new pop of §Y6000 Men Dunlending Soldiers§! in §YBree§!
+
+ISE_watch_gandalf_loc = { } # We will start to get random events related to the movements of Gandalf. Some of these events will unlock more content
+ISE_investigate_breeland_loc = { } # §YDunlending§! pops will spawn in Bree-land and give cores to @RUF §YRuffians of Sharkey§!. They will lie in wait until they are given the order to sieze control of Breeland
+ISE_investigate_shire_loc = { } # §YDunlending§! pops will spawn in Sarn Marches and give cores to @RUF §YRuffians of Sharkey§!. They will lie in wait until they are given the order to sieze control of the Shire
+
 # Static Tooltip Locs - Lothlorien
 LOR_unlock_invention_lembas_bread_loc = { } # Unlocks invention §YLembas Bread§! at the §Ystart of the next month§!, giving the following effects:\nArmies: Supply Consumption: §G-10%§!\nRGO output efficiency tech: §G+5.0%§!
 

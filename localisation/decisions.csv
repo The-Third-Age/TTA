@@ -47,6 +47,8 @@ ironfist_start_decision_title;Start Decision;x
 ironfist_start_decision_desc;Start Decision;x
 isengard_start_decision_title;Start Decision;x
 isengard_start_decision_desc;Start Decision;x
+RUF_start_decision_title;Start Decision;x
+RUF_start_decision_desc;Start Decision;x
 lin_start_decision_title;Start Decision;x
 lin_start_decision_desc;Start Decision;x
 lor_start_decision_title;Start Decision;x
@@ -571,6 +573,12 @@ ISE_puppet_mirobel_title;Offer Protection to @MRB §YDunlendings of Mirobel§!;x
 ISE_puppet_mirobel_desc;Constantly harassed by Orc raids from the Misty Mountains and attacked by Rangers and Cardolandrim, the Hollin Folk - the Dunlendings that crossed Glanduin - have lived a harsh life. With our power cemented in the region, we can undoubtedly protect them.;x
 ISE_engage_crebain_dunland_title;Negotiate with the Crebain of Dunland;x
 ISE_engage_crebain_dunland_desc;Like the Ravens of Erebor, the Crebain are an intelligent Avian species. By extension of their ability to fly long range they make the perfect spies.;x
+ISE_watch_gandalf_title;Follow Gandalf the Grey;x
+ISE_watch_gandalf_desc;Saruman the White has long been envious of Gandalf the Grey. A messanger has come, informing the council that Gandalf is constantly on the move. Given that it is rare that Gandalf does something without reason, we should send our best spies to determine what he is up to.;x
+ISE_investigate_breeland_title;Investigate Breeland;x
+ISE_investigate_breeland_desc;With the reports that Gandalf will stop at the Prancing Pony for weeks on end, Saruman's interest has been piqued in Bree and the surrounding area.;x
+ISE_investigate_shire_title;Investigate the Shire;x
+ISE_investigate_shire_desc;With the reports that Gandalf is going to the Shire often, something seems amiss. This land of halflings has barely been heard of in Isengard, yet it garners much of Gandalf's attention.;x
 ISE_decide_fangorn_policy_title;The Fate of Fangorn;x
 ISE_decide_fangorn_policy_desc;Convene the council to meet with the Lord Saruman and decide our answer to the realm of Ents on our border.;x
 ISE_scout_FAN_title;Scout Fangorn;x

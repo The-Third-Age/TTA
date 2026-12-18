@@ -1,0 +1,24 @@
+# Audax Validator "!" Ignore_1009
+capital = 1013
+primary_culture = dunnish
+culture = men_culture
+religion = men
+government = tribal
+nationalvalue = no_heirloom
+literacy = 0.2
+civilized = yes
+
+prestige = 5
+
+decision = RUF_start_decision
+
+ruling_party = RUF_sharkey
+
+upper_house = {
+	lords_of_isengard = 100
+}
+
+slavery = no_slavery
+penal_reform = hard_labor
+
+schools = no_organization

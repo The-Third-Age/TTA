@@ -143,6 +143,7 @@ KHU		= "countries/Annak Khurfu.txt"
 FAN		= "countries/Fangorn.txt"
 ROH		= "countries/Rohan.txt"
 ISE		= "countries/Isengard.txt"
+RUF     = "countries/Ruffians.txt"
 
 # Enedwaith
 ENE		= "countries/Enedwaith.txt"

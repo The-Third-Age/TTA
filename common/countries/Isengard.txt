@@ -32,21 +32,6 @@ party = {
 }
 
 party = {
-	name = "generic_nobility"
-	start_date = 2954.1.1
-	end_date = 4000.1.1
-	
-	ideology = nobility
-	
-	trade_policy = protectionism
-	tax_policy = state_capitalism
-	language_policy = official_only
-	diplomatic_policy = reactive
-	war_policy = jingoism
-	good_evil_alignment = neutral_alignment
-}
-
-party = {
 	name = "generic_burgher"
 	start_date = 2954.1.1
 	end_date = 4000.1.1

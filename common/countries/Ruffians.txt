@@ -1,0 +1,68 @@
+graphical_culture = WildmenGC
+color = { 48 40 32 }
+
+party = {
+	name = "RUF_sharkey"
+	start_date = 2954.1.1
+	end_date = 4000.1.1
+	
+	ideology = lords_of_isengard
+	
+	trade_policy = protectionism
+	tax_policy = interventionism
+	language_policy = regional_autonomy
+	diplomatic_policy = reactive
+	war_policy = pro_military
+	good_evil_alignment = neutral_alignment
+}
+
+party = {
+	name = "generic_burgher"
+	start_date = 2954.1.1
+	end_date = 4000.1.1
+	
+	ideology = burgher
+	
+	trade_policy = free_trade
+	tax_policy = laissez_faire
+	language_policy = minority_toleration
+	diplomatic_policy = interactive
+	war_policy = pro_military
+	good_evil_alignment = neutral_alignment
+}
+
+party = {
+	name = "generic_loremaster"
+	start_date = 2954.1.1
+	end_date = 4000.1.1
+	
+	ideology = loremaster
+	
+	trade_policy = free_trade
+	tax_policy = interventionism
+	language_policy = regional_autonomy
+	diplomatic_policy = proactive
+	war_policy = anti_military
+	good_evil_alignment = neutral_alignment
+}
+
+party = {
+	name = "generic_servants"
+	start_date = 2954.1.1
+	end_date = 4000.1.1
+	
+	ideology = servants
+	
+	trade_policy = vassal_protectionism
+	tax_policy = vassal_interventionism
+	language_policy = vassal_regional_autonomy
+	diplomatic_policy = vassal_reactive
+	war_policy = vassal_pro_military
+	good_evil_alignment = vassal_alignment
+}
+
+unit_names = {
+	#example = {
+	#	name "multi word name"
+	#}
+}

@@ -33,6 +33,7 @@ political_decisions = {
 			set_country_flag = flavor_guilds_4
 			set_country_flag = flavor_scholarship_tech_4
 			set_country_flag = flavor_administration_tech_4
+			set_country_flag = flavor_trade_tech_3
 			set_country_flag = flavor_trade_tech_4
 			set_country_flag = flavor_training_4
 			
@@ -44,6 +45,19 @@ political_decisions = {
 			
 			# Start Flavor Cleanup event loop -- not starting it immediately to time reform flags correctly
 			FOR = { country_event = { id = 99010 days = 3 } }
+		}
+	}
+	RUF_start_decision = {
+		potential = {
+			tag = RUF
+			always = no
+		}
+		effect = {
+			# Set allowed leaders
+			set_country_flag = ideologies_lords_of_isengard_active
+			set_country_flag = nobility_deactivated
+
+			set_country_flag = RUF_content
 		}
 	}
 }
@@ -891,6 +905,111 @@ political_decisions = {
 		}
 		effect = {
 			add_country_modifier = { name = crebain_of_dunland duration = -1 }
+		}
+	}
+
+	ISE_watch_gandalf = {
+		picture = "Isengard/ISE_gandalf"
+		potential = {
+			has_country_flag = ISE_content
+			NOT = { has_country_modifier = ISE_watching_gandalf }
+		}
+		allow = {
+			trade_tech_3 = 1
+			diplomacy_3 = 1
+		}
+		effect = {
+			add_country_modifier = {
+				name = ISE_watching_gandalf
+				duration = -1
+			}
+
+			ISE_watch_gandalf_loc = { }
+		}
+	}
+
+	ISE_investigate_breeland = {
+		picture = "Isengard/ISE_ruffians"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_watching_gandalf
+			NOT = { has_country_flag = ISE_investigated_breeland }
+			# TODO: Check country flag that spies have determined Gandalf stops in Bree often
+		}
+		allow = {
+			has_country_flag = ISE_120_surveillance
+			has_country_flag = ISE_united_dunland
+		}
+		effect = {
+			1013 = { # Bree
+				owner = { country_event = 50161 }
+			}
+
+			change_variable = { which = ISE_surveillance value = -120 }
+
+			set_global_flag = hidden_effects
+			random_owned = {
+				limit = {
+					owner = {
+						has_global_flag = hidden_effects
+						NOT = {
+							check_variable = {
+								which = ISE_surveillance
+								value = 119.9
+							}
+						}
+					}
+				}
+				owner = { clr_country_flag = ISE_120_surveillance }
+			}
+			clr_global_flag = hidden_effects
+
+			set_country_flag = ISE_investigated_breeland
+
+			ISE_investigate_breeland_loc = { }
+		}
+	}
+
+	ISE_investigate_shire = {
+		picture = "Isengard/ISE_ruffians"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_modifier = ISE_watching_gandalf
+			NOT = { has_country_flag = ISE_investigated_shire }
+			# TODO: Check country flag that spies have determined Gandalf stops in the Shire often
+		}
+		allow = {
+			# TODO: Can the variable check be done cleanly with good ui with just check_variable? Perhaps rebranding the loc to We have at least [amount] [name]
+			has_country_flag = ISE_120_surveillance
+			has_country_flag = ISE_united_dunland
+		}
+		effect = {
+			1034 = { # Iach Sarn
+				owner = { country_event = 50162 }
+			}
+
+			change_variable = { which = ISE_surveillance value = -120 }
+
+			set_global_flag = hidden_effects
+			random_owned = {
+				limit = {
+					owner = {
+						has_global_flag = hidden_effects
+						NOT = {
+							check_variable = {
+								which = ISE_surveillance
+								value = 119.9
+							}
+						}
+					}
+				}
+				owner = { clr_country_flag = ISE_120_surveillance }
+			}
+			clr_global_flag = hidden_effects
+
+			set_country_flag = ISE_investigated_shire
+
+			ISE_investigate_shire_loc = { }
 		}
 	}
 }

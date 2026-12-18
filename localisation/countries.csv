@@ -86,6 +86,7 @@ OBS_king_of_the_dead;King of the Dead;x
 RAD_radagast;Radagast the Brown;x
 RAV_roac;Roäc;x
 ROH_thengel;Thengel;x
+RUF_sharkey;Sharkey;x
 MOR_sauron;Dark Lord Sauron the Great;x
 MOR_mouth_of_sauron;Mouth of Sauron;x
 MOR_grishnakh;Grishnakh;x
@@ -453,6 +454,8 @@ RHU;Realm of the Easterlings;x
 RHU_ADJ;Easterling;x
 RHR;Hillmen of Rhudaur;x
 RHR_ADJ;Hillmen;x
+RUF;Ruffians of Sharkey;x
+RUF;Ruffian;x
 RUN;Reunited Kingdom;x
 RUN_merchant_republic;Reunited Republic;x
 RUN_republic;Reunited Republic;x
