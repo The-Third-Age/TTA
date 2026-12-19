@@ -797,6 +797,8 @@ ISE_dunnish_men_soldiers_15000_bree_loc = { } # \nCreates a new pop of §Y6000 M
 ISE_watch_gandalf_loc = { } # We will start to get random events related to the movements of Gandalf. Some of these events will unlock more content
 ISE_investigate_breeland_loc = { } # §YDunlending§! pops will spawn in Bree-land and give cores to @RUF §YRuffians of Sharkey§!. They will lie in wait until they are given the order to sieze control of Breeland
 ISE_investigate_shire_loc = { } # §YDunlending§! pops will spawn in Sarn Marches and give cores to @RUF §YRuffians of Sharkey§!. They will lie in wait until they are given the order to sieze control of the Shire
+ISE_reinforce_ruffians_loc = { } # We will double the size of all Dunlending pops in @RUF §YRuffians of Sharkey§! cores we do not own. This decision is repeatable while the @RUF §YRuffians of Sharkey§! have not risen up
+ISE_unleash_ruffians_loc = { } # We will order the §YRuffians of Sharkey§! to rise up and take control of the owners of §YBree-land§! and §YSarn Marches§!. They will gain all §YArmy§! and §YMilitary Theory§! (ignoring §YNaval Theory§!) tech that we currently have unlocked.\n\nDue to game limitations, they will §Rnot§! have access to the inventions immediately and must unlock those via the normal invention process.\n\nYou will receive an event 2 days after clicking this decision to allow you to play as the Ruffians.
 
 # Static Tooltip Locs - Lothlorien
 LOR_unlock_invention_lembas_bread_loc = { } # Unlocks invention §YLembas Bread§! at the §Ystart of the next month§!, giving the following effects:\nArmies: Supply Consumption: §G-10%§!\nRGO output efficiency tech: §G+5.0%§!

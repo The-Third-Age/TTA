@@ -2463,6 +2463,24 @@ country_event = {
 			remove_country_modifier = elostirion_palantir
 		}
 		# }
+
+		# Cleaning up previous owner flags
+		any_country = {
+			limit = {
+				OR = {
+					exists = no
+					war = no
+				}
+			}
+			clr_country_flag = previously_owned_126
+			clr_country_flag = previously_owned_1010
+			clr_country_flag = previously_owned_1011
+			clr_country_flag = previously_owned_1013
+			clr_country_flag = previously_owned_1032
+			clr_country_flag = previously_owned_1033
+			clr_country_flag = previously_owned_1034
+			clr_country_flag = previously_owned_1280
+		}
 		
 		# Refire the cleanup event next month {
 		random_owned = {

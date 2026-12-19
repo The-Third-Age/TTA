@@ -2042,6 +2042,7 @@ five_loc;5;x
 remove_claim_LOS_979_loc;§WWe will lose claims over §!§YTalath Uichel§!§I;x
 claim_status_owns_HAR_356_loc;§YLûrmsakûn§!: §GOwned§!§I;x
 remove_claim_GON_92_loc;§WWe will lose claims over §!§YLamedon§!§I;x
+ISE_unleash_ruffians_loc;We will order the §YRuffians of Sharkey§! to rise up and take control of the owners of §YBree-land§! and §YSarn Marches§!. They will gain all §YArmy§! and §YMilitary Theory§! (ignoring §YNaval Theory§!) tech that we currently have unlocked.\n\nDue to game limitations, they will §Rnot§! have access to the inventions immediately and must unlock those via the normal invention process.\n\nYou will receive an event 2 days after clicking this decision to allow you to play as the Ruffians.§I;x
 DAL_king_of_the_northmen_loc;King of the Northmen;x
 claim_status_owns_DUN_1448_loc;§YIsendale§!: §GOwned§!§I;x
 DAL_leader_traits_expansive_loc;§TExpansive§!| Supply Consumption §R+25.0%§!, Organization Regain Rate §G+5.0%§!, Land Organisation §G+5.0%§!, Minimum Military Spending §G+25.0%§!, Infamy §R+0.01§!, Casus Belli Acquisition Speed §G+25.0%§!;x
@@ -2449,6 +2450,7 @@ remove_claim_CAR_1179_loc;§WWe will lose claims over §!§YHenlan§!§I;x
 claim_status_doesnt_own_ERE_669_loc;§YIron Hills§!: §RUnowned§!§I;x
 add_claim_MOR_423_loc;§WWe will gain claims over §!§YLithlad§!§I;x
 remove_claim_LOR_765_loc;§WWe will lose claims over §!§YLothlórien§!§I;x
+ISE_reinforce_ruffians_loc;We will double the size of all Dunlending pops in @RUF §YRuffians of Sharkey§! cores we do not own. This decision is repeatable while the @RUF §YRuffians of Sharkey§! have not risen up§I;x
 remove_claim_LIN_962_loc;§WWe will lose claims over §!§YWestern Islands§!§I;x
 claim_status_owns_DOR_551_loc;§YEastern Hills§!: §GOwned§!§I;x
 remove_claim_LIN_926_loc;§WWe will lose claims over §!§YElvaedhorien§!§I;x

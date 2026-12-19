@@ -3124,3 +3124,379 @@ country_event = {
 		clr_global_flag = hidden_effects
 	}
 }
+
+country_event = {
+	id = 50163
+	title = "New Settlers!"
+	desc = "EVTDESC50163"
+	picture = "Isengard/dunlendings"
+
+	is_triggered_only = yes
+
+	option = {
+		name = "They better not turn into Ruffians"
+		
+		any_owned = {
+			limit = { is_core = RUF }
+			any_pop = {
+				limit = { has_pop_culture = dunnish }
+				reduce_pop = 2
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 50164
+	title = "The Ruffians of Sharkey"
+	desc = "EVTDESC50164"
+	picture = "Isengard/dunlendings"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "So they were Ruffians!"
+
+		plurality = 2
+
+		war = {
+			target = RUF
+			attacker_goal = {
+				casus_belli = restore_previous_borders
+			}
+			defender_goal = {
+				casus_belli = conquest_scripted
+			}
+			call_ally = no
+		}
+	}
+}
+
+country_event = {
+	id = 50165
+	title = "Victory over the Ruffians"
+	desc = "EVTDESC50165"
+	picture = "Isengard/dunlendings"
+
+	trigger = {
+		has_country_flag = RUF_war_target
+		NOT = { war_with = RUF }
+	}
+	
+	option = {
+		name = "At least the fighting is over"
+
+		prestige = 10
+		plurality = -5
+
+		any_owned = {
+			limit = { is_core = RUF }
+			remove_core = RUF
+			any_pop = {
+				limit = { has_pop_culture = dunnish }
+				reduce_pop = 0.8
+			}
+		}
+
+		clr_country_flag = RUF_war_target
+	}
+}
+
+country_event = {
+	id = 50166
+	title = "Play as the Ruffians?"
+	desc = "EVTDESC50166"
+	picture = "Isengard/dunlendings"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "For Sharkey!"
+
+		change_tag_no_core_switch = RUF
+	}
+
+	option = {
+		name = "We are good as $COUNTRYNAME$"
+	}
+}
+
+country_event = {
+	id = 50167
+	title = "The Ruffians Victorious"
+	desc = "EVTDESC50167"
+	picture = "Isengard/dunlendings"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		exists = RUF
+		RUF = { war = no }
+	}
+
+	fire_only_once = yes
+	
+	option = {
+		name = "They have proved themselves a good vassal"
+
+		prestige = 50
+		create_vassal = RUF
+
+		RUF = {
+			set_country_flag = vassal_can_have_own_ruler
+			country_event = 2509
+			country_event = 2510
+		}
+
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 0
+				RUF = { ai = no }
+			}
+		}
+	}
+
+	option = {
+		name = "Go forth and be free"
+
+		prestige = 50
+		badboy = -2
+
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 0
+				RUF = { ai = yes }
+			}
+		}
+	}
+}
+
+country_event = {
+	id = 50168
+	title = "The Ruffians of Sharkey"
+	desc = "EVTDESC50168"
+	picture = "Isengard/dunlendings"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "To War!"
+
+		define_general = {
+			name = "§LDurthak, §MPale Wolf of Bree-land§!"
+			background = ruffian_chief
+			personality = persistent
+		}
+		define_general = {
+			name = "§LBill Ferny, §MAgent of Sharkey§!"
+			background = bree_ruffian
+			personality = persistent
+		}
+		define_general = {
+			name = "§LHarry Goatleaf, §MGatekeeper of Bree§!"
+			background = bree_ruffian
+			personality = persistent
+		}
+		define_general = {
+			name = "§LLotho Sackville-Baggins, §MChief of the Shire§!"
+			background = nobleman_bad
+			personality = glory_hound
+		}
+
+		random_owned = {
+			limit = { province_id = 1013 } # Bree
+			sub_unit = { type = berserkers value = current }
+			sub_unit = { type = berserkers value = current }
+			sub_unit = { type = archers value = current }
+			sub_unit = { type = archers value = current }
+			sub_unit = { type = archers value = current }
+			sub_unit = { type = swordsmen value = current }
+			sub_unit = { type = swordsmen value = current }
+		}
+
+		random_owned = {
+			limit = { province_id = 1034 } # Iach Sarn
+			sub_unit = { type = infantry value = current }
+			sub_unit = { type = infantry value = current }
+			sub_unit = { type = infantry value = current }
+			sub_unit = { type = archers value = current }
+			sub_unit = { type = archers value = current }
+		}
+
+		random_owned = {
+			limit = { owner = { FROM = { infantry_tech_1 = 1 } } }
+			owner = { activate_technology = infantry_tech_1 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { infantry_tech_2 = 1 } } }
+			owner = { activate_technology = infantry_tech_2 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { infantry_tech_3 = 1 } } }
+			owner = { activate_technology = infantry_tech_3 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { infantry_tech_4 = 1 } } }
+			owner = { activate_technology = infantry_tech_4 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { infantry_tech_5 = 1 } } }
+			owner = { activate_technology = infantry_tech_5 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { archer_tech_1 = 1 } } }
+			owner = { activate_technology = archer_tech_1 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { archer_tech_2 = 1 } } }
+			owner = { activate_technology = archer_tech_2 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { archer_tech_3 = 1 } } }
+			owner = { activate_technology = archer_tech_3 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { archer_tech_4 = 1 } } }
+			owner = { activate_technology = archer_tech_4 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { archer_tech_5 = 1 } } }
+			owner = { activate_technology = archer_tech_5 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { cavalry_tech_1 = 1 } } }
+			owner = { activate_technology = cavalry_tech_1 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { cavalry_tech_2 = 1 } } }
+			owner = { activate_technology = cavalry_tech_2 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { cavalry_tech_3 = 1 } } }
+			owner = { activate_technology = cavalry_tech_3 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { cavalry_tech_4 = 1 } } }
+			owner = { activate_technology = cavalry_tech_4 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { cavalry_tech_5 = 1 } } }
+			owner = { activate_technology = cavalry_tech_5 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { artillery_tech_1 = 1 } } }
+			owner = { activate_technology = artillery_tech_1 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { artillery_tech_2 = 1 } } }
+			owner = { activate_technology = artillery_tech_2 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { artillery_tech_3 = 1 } } }
+			owner = { activate_technology = artillery_tech_3 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { artillery_tech_4 = 1 } } }
+			owner = { activate_technology = artillery_tech_4 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { artillery_tech_5 = 1 } } }
+			owner = { activate_technology = artillery_tech_5 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { fortifications_1 = 1 } } }
+			owner = { activate_technology = fortifications_1 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { fortifications_2 = 1 } } }
+			owner = { activate_technology = fortifications_2 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { fortifications_3 = 1 } } }
+			owner = { activate_technology = fortifications_3 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { fortifications_4 = 1 } } }
+			owner = { activate_technology = fortifications_4 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { fortifications_5 = 1 } } }
+			owner = { activate_technology = fortifications_5 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { army_tactics_1 = 1 } } }
+			owner = { activate_technology = army_tactics_1 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { army_tactics_2 = 1 } } }
+			owner = { activate_technology = army_tactics_2 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { army_tactics_3 = 1 } } }
+			owner = { activate_technology = army_tactics_3 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { army_tactics_4 = 1 } } }
+			owner = { activate_technology = army_tactics_4 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { army_tactics_5 = 1 } } }
+			owner = { activate_technology = army_tactics_5 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { training_1 = 1 } } }
+			owner = { activate_technology = training_1 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { training_2 = 1 } } }
+			owner = { activate_technology = training_2 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { training_3 = 1 } } }
+			owner = { activate_technology = training_3 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { training_4 = 1 } } }
+			owner = { activate_technology = training_4 }
+		}
+ 
+		random_owned = {
+			limit = { owner = { FROM = { training_5 = 1 } } }
+			owner = { activate_technology = training_5 }
+		}
+	}
+}

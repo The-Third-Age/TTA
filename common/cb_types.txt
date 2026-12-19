@@ -45,6 +45,7 @@ andrast_war_cb # Specific to Gondor's Flavor
 druwaith_iaur_war_cb # Specific to Gondor's Flavor
 conquer_gramavuld_cb # Specific to Amov Clan's Flavor
 establish_celduin_trading_post_cb # Specific to Kingdom of Dale's Master of Laketown Flavor
+restore_previous_borders
 add_to_sphere
 take_from_sphere
 status_quo
@@ -4098,6 +4099,117 @@ establish_celduin_trading_post_cb = {
 				country_event = 70009
 			}
 		}
+	}
+}
+
+restore_previous_borders = {
+	sprite_index = 18
+	is_triggered_only = yes
+	constructing_cb = no
+	months = 1
+	crisis = no
+	
+	badboy_factor = 0
+	prestige_factor = 1
+	peace_cost_factor = 85
+	penalty_factor = 1
+
+	break_truce_prestige_factor = 1
+	break_truce_infamy_factor = 1
+	break_truce_militancy_factor = 1
+	truce_months = 0
+	
+	good_relation_prestige_factor = 1
+	good_relation_infamy_factor = 1
+	good_relation_militancy_factor = 1
+	
+	po_status_quo = yes
+	
+	can_use = {
+		always = yes
+	}
+
+	war_name = WAR_RESTORE_PREVIOUS_BORDERS_NAME
+	
+	# scope = THIS = country applying wargoal
+	# FROM = country that currently owns the provinces
+	on_add = {
+		move_issue_percentage = {
+			from = jingoism
+			to = pro_military
+			value = 0.25
+		}
+	}
+	
+	# scope = country that had owned the provinces
+	# THIS = country that applied wargoal
+	on_po_accepted = {
+		random_owned = {
+			limit = {
+				province_id = 126
+				THIS = { has_country_flag = previously_owned_126 }
+			}
+			secede_province = THIS
+			THIS = { clr_country_flag = previously_owned_126 }
+		}
+		random_owned = {
+			limit = {
+				province_id = 1010
+				THIS = { has_country_flag = previously_owned_1010 }
+			}
+			secede_province = THIS
+			THIS = { clr_country_flag = previously_owned_1010 }
+		}
+		random_owned = {
+			limit = {
+				province_id = 1011
+				THIS = { has_country_flag = previously_owned_1011 }
+			}
+			secede_province = THIS
+			THIS = { clr_country_flag = previously_owned_1011 }
+		}
+		random_owned = {
+			limit = {
+				province_id = 1013
+				THIS = { has_country_flag = previously_owned_1013 }
+			}
+			secede_province = THIS
+			THIS = { clr_country_flag = previously_owned_1013 }
+		}
+		random_owned = {
+			limit = {
+				province_id = 1032
+				THIS = { has_country_flag = previously_owned_1032 }
+			}
+			secede_province = THIS
+			THIS = { clr_country_flag = previously_owned_1032 }
+		}
+		random_owned = {
+			limit = {
+				province_id = 1033
+				THIS = { has_country_flag = previously_owned_1033 }
+			}
+			secede_province = THIS
+			THIS = { clr_country_flag = previously_owned_1033 }
+		}
+		random_owned = {
+			limit = {
+				province_id = 1034
+				THIS = { has_country_flag = previously_owned_1034 }
+			}
+			secede_province = THIS
+			THIS = { clr_country_flag = previously_owned_1034 }
+		}
+		random_owned = {
+			limit = {
+				province_id = 1280
+				THIS = { has_country_flag = previously_owned_1280 }
+			}
+			secede_province = THIS
+			THIS = { clr_country_flag = previously_owned_1280 }
+		}
+		
+		THIS = { capital_scope = { province_event = { id = 70007 days = 0 } } }
 	}
 }
 

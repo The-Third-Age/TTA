@@ -1012,6 +1012,105 @@ political_decisions = {
 			ISE_investigate_shire_loc = { }
 		}
 	}
+	ISE_reinforce_ruffians = {
+		picture = "Isengard/ISE_ruffians"
+		potential = {
+			has_country_flag = ISE_content
+			NOT = { has_global_flag = ISE_ruffians_risen }
+			OR = {
+				has_country_flag = ISE_investigated_breeland
+				has_country_flag = ISE_investigated_shire
+			}
+			NOT = { exists = RUF }
+			RUF = { any_core = { NOT = { owned_by = THIS } } }
+		}
+		allow = {
+			# TODO: Can the variable check be done cleanly with good ui with just check_variable? Perhaps rebranding the loc to We have at least [amount] [name]
+			has_country_flag = ISE_240_surveillance
+			money = 100000
+		}
+		effect = {
+			any_country = {
+				limit = {
+					NOT = { tag = THIS }
+					any_owned_province = { is_core = RUF }
+				}
+				country_event = 50163
+			}
+
+			treasury = -100000
+
+			ISE_reinforce_ruffians_loc = { }
+		}
+	}
+	ISE_unleash_ruffians = {
+		picture = "Isengard/ISE_ruffians"
+		potential = {
+			has_country_flag = ISE_content
+			NOT = { has_global_flag = ISE_ruffians_risen }
+			OR = {
+				has_country_flag = ISE_investigated_breeland
+				has_country_flag = ISE_investigated_shire
+			}
+			NOT = { exists = RUF }
+			RUF = { any_core = { NOT = { owned_by = THIS } } }
+		}
+		allow = {
+			is_greater_power = yes
+		}
+		effect = {
+			# Country Flags to all for per-province partitioning if somehow a region is split between multiple tags
+			# Bree-land
+			1013 = { owner = { set_country_flag = previously_owned_1013 } }
+			126 = { owner = { set_country_flag = previously_owned_126 } }
+			1010 = { owner = { set_country_flag = previously_owned_1010 } }
+			1011 = { owner = { set_country_flag = previously_owned_1011 } }
+			1280 = { owner = { set_country_flag = previously_owned_1280 } }
+
+			# Sarn Marches
+			1034 = { owner = { set_country_flag = previously_owned_1034 } }
+			1032 = { owner = { set_country_flag = previously_owned_1032 } }
+			1033 = { owner = { set_country_flag = previously_owned_1033 } }
+
+			RUF = {
+				any_core = {
+					limit = { owned_by = THIS }
+					remove_core = RUF
+				}
+				country_event = { id = 50168 days = 1 } # To ensure that subbed in units work
+			}
+
+			any_country = {
+				limit = {
+					NOT = { tag = THIS }
+					any_owned_province = { is_core = RUF }
+				}
+				release = RUF
+				set_country_flag = RUF_war_target
+				country_event = 50164
+			}
+
+			random_owned = {
+				limit = { owner = { ai = no } }
+				owner = { country_event = { id = 50166 days = 2 } }
+			}
+
+			set_global_flag = ISE_ruffians_risen
+			ISE_unleash_ruffians_loc = { }
+		}
+		# Only allow the AI to trigger this when it has maximized RUF cores
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { has_country_flag = ISE_investigated_breeland }
+			}
+			modifier = {
+				factor = 0
+				NOT = { has_country_flag = ISE_investigated_shire }
+			}
+		}
+	}
 }
 
 # Fangorn

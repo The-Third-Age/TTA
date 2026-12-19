@@ -169,6 +169,10 @@ establish_celduin_trading_post_cb;Establish Trading Post;x
 establish_celduin_trading_post_cb_desc;Establish a trading post;x
 establish_celduin_trading_post_cb_setup;Establish a trading post in §Y$RECIPIENT$§!;x
 establish_celduin_trading_post_cb_short;Establish a trading post in §Y$RECIPIENT$§!;x
+restore_previous_borders;Restore Previous Borders;x
+restore_previous_borders_desc;Restore the previous borders;x
+restore_previous_borders_setup;Restore the previous borders;x
+restore_previous_borders_short;Restore the previous borders;x
 #####################;x
 ##### WAR NAMES #####;x {
 #####################;x
@@ -220,6 +224,11 @@ NORMAL_WAR_GRAMAVULD_NAME;$FIRST_COUNTRY$'s Conquest of Gramavuld;x
 AGRESSION_WAR_GRAMAVULD_NAME;$FIRST_COUNTRY$'s Conquest of Gramavuld;x
 NORMAL_WAR_TRADING_POST_NAME;$FIRST_COUNTRY$ - $SECOND_COUNTRY$ Trade Conflict;x
 AGRESSION_WAR_TRADING_POST_NAME;$FIRST_COUNTRY$ - $SECOND_COUNTRY$ Trade Conflict;x
+NORMAL_WAR_RESTORE_PREVIOUS_BORDERS_NAME;$FIRST$'s Restoration of Previous Borders;x
+AGRESSION_WAR_RESTORE_PREVIOUS_BORDERS_NAME;$FIRST$'s Restoration of Previous Borders;x
+NORMAL_WAR_RESTORE_PREVIOUS_BORDERS_NAME_BRE_RUF;Sharkey's Coup;x
+NORMAL_WAR_RESTORE_PREVIOUS_BORDERS_NAME_SHI_RUF;Sharkey's Coup;x
+NORMAL_WAR_RESTORE_PREVIOUS_BORDERS_NAME_SBU_RUF;Sharkey's Coup;x
 ####################;x
 ##### CB TEXTS #####;x {
 ####################;x
