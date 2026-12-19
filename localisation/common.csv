@@ -3122,9 +3122,9 @@ THEYGUARANT;They guarantee our independence, so we can not guarantee theirs.;x
 THEYWARN;They are warning us, so we can not warn them.;x
 WCRD_GUA;We have guaranteed their independence.;x
 WCRD_WARNING;We have warned $WHO$ that this should be their last territorial demand.;x
-VARIABLE;Variable ;x
-IS_GREATER_THAN; is greater than ;x
-IS_EQUAL_OR_LESS_THAN; is equal to or less than ;x
+VARIABLE;§Y;x
+IS_GREATER_THAN;§! is greater than ;x
+IS_EQUAL_OR_LESS_THAN;§! is equal to or less than ;x
 RANDOM_EFFECT;§Y$CHANCE$§W% chance of ;x
 RANDOM_LIST_EFFECT;One of §Y$SIZE$§W options will happen.\n;x
 ANY_PROVINCE_STARTS;Any owned province;x

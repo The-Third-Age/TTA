@@ -1313,7 +1313,7 @@ country_event = {
 		has_country_flag = ISE_content
 		is_greater_power = yes
 		accepted_culture = isengard_orc
-		check_variable = { which = ISE_surveillance value = 11.9 }
+		check_variable = { which = Surveillance value = 11.9 }
 		FOR = {
 			any_neighbor_country = {
 				is_culture_group = northern_goblins
@@ -1333,7 +1333,7 @@ country_event = {
 	option = {
 		name = "We can always use more snaga"
 		
-		change_variable = { which = ISE_surveillance value = -12 }
+		change_variable = { which = Surveillance value = -12 }
 		prestige = 5
 		
 		random_country = {

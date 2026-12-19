@@ -7013,7 +7013,7 @@ country_event = {
 				has_country_flag = ISE_content
 				owns = 1447
 			}
-			change_variable = { which = ISE_surveillance value = 1 }
+			change_variable = { which = Surveillance value = 1 }
 		}
 		
 		# Gain from the Crebain of Dunland
@@ -7022,7 +7022,7 @@ country_event = {
 				has_country_flag = ISE_content
 				has_country_modifier = crebain_of_dunland
 			}
-			change_variable = { which = ISE_surveillance value = 1 }
+			change_variable = { which = Surveillance value = 1 }
 		}
 		
 		# Gain from the Goblin-men
@@ -7031,7 +7031,7 @@ country_event = {
 				has_country_flag = ISE_content
 				has_country_modifier = ISE_goblin_men_modifier
 			}
-			change_variable = { which = ISE_surveillance value = 1 }
+			change_variable = { which = Surveillance value = 1 }
 		}
 
 		# Loss from Watching the Grey Wizard
@@ -7040,80 +7040,7 @@ country_event = {
 				has_country_flag = ISE_content
 				has_country_modifier = ise_watching_gandalf
 			}
-			change_variable = { which = ISE_surveillance value = -1 }
-		}
-		# }
-
-		# Surveillance Flavor Calculation {
-		random_country = {
-			limit = {
-				has_country_flag = ISE_content
-				check_variable = {
-					which = ISE_surveillance
-					value = 11.9
-				}
-			}
-			set_country_flag = ISE_12_surveillance
-		}
-		
-		random_country = {
-			limit = {
-				has_country_flag = ISE_content
-				check_variable = {
-					which = ISE_surveillance
-					value = 23.9
-				}
-			}
-			set_country_flag = ISE_24_surveillance
-		}
-		random_country = {
-			limit = {
-				has_country_flag = ISE_content
-				check_variable = {
-					which = ISE_surveillance
-					value = 119.9
-				}
-			}
-			set_country_flag = ISE_120_surveillance
-		}
-
-		random_country = {
-			limit = {
-				has_country_flag = ISE_content
-				NOT = {
-					check_variable = {
-						which = ISE_surveillance
-						value = 11.9
-					}
-				}
-			}
-			clr_country_flag = ISE_12_surveillance
-		}
-
-		random_country = {
-			limit = {
-				has_country_flag = ISE_content
-				NOT = {
-					check_variable = {
-						which = ISE_surveillance
-						value = 23.9
-					}
-				}
-			}
-			clr_country_flag = ISE_24_surveillance
-		}
-
-		random_country = {
-			limit = {
-				has_country_flag = ISE_content
-				NOT = {
-					check_variable = {
-						which = ISE_surveillance
-						value = 119.9
-					}
-				}
-			}
-			clr_country_flag = ISE_120_surveillance
+			change_variable = { which = Surveillance value = -1 }
 		}
 		# }
 		
