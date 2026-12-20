@@ -19,6 +19,13 @@ upper_house = {
 	lords_of_isengard = 100
 }
 
+# Reclaimed Isengard
+govt_flag = 
+{
+	government = istari_kingdom_2
+	flag = dominion_2
+}
+
 slavery = no_slavery
 penal_reform = hard_labor
 

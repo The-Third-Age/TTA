@@ -68,6 +68,11 @@ istari_kingdom = {
 	appoint_ruling_party = no
 }
 
+istari_kingdom_2 = {
+	election = no
+	appoint_ruling_party = no
+}
+
 # Specifically puppets of Sauron
 dominion_1 = {
 	election = no

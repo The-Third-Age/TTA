@@ -577,6 +577,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		OR = {
 			ruling_party = ISE_saruman_sauronite
 			AND = {
@@ -911,6 +912,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		accepted_culture = isengard_orc
 		has_country_modifier = ISE_hybrid_research
 	}
@@ -1043,6 +1045,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		accepted_culture = half_orc
 		year = 2990
 		has_country_modifier = ISE_hybrid_research
@@ -1178,6 +1181,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		accepted_culture = goblin_men
 		year = 3000
 		has_country_modifier = ISE_hybrid_research
@@ -1311,6 +1315,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		is_greater_power = yes
 		accepted_culture = isengard_orc
 		check_variable = { which = Surveillance value = 11.9 }
@@ -1482,6 +1487,7 @@ country_event = {
 			has_country_flag = ISE_content
 			has_country_flag = MOR_content
 		}
+		NOT = { tag = RUF }
 		has_global_flag = ISE_correspondence_with_mordor
 	}
 	
@@ -1521,6 +1527,7 @@ country_event = {
 
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		has_global_flag = ISE_correspondence_with_mordor
 		OR = {
 			relation = {
@@ -2258,6 +2265,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		has_country_modifier = alliance_of_two_towers
 		has_country_flag = ideologies_lords_of_isengard_sauronite_active
 		OR = {
@@ -2448,6 +2456,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		invention = military_schools
 		accepted_culture = half_orc
 		has_country_flag = ISE_can_recruit_mog # Ensure that the lack of military minister debuff has been removed
@@ -2511,6 +2520,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		invention = military_schools
 		primary_culture = uruk_hai
 	}
@@ -2559,6 +2569,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		has_country_flag = ISE_lurtz_created
 		primary_culture = uruk_hai
 	}
@@ -2606,6 +2617,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		has_country_flag = ISE_lurtz_created
 		primary_culture = uruk_hai
 	}
@@ -2653,6 +2665,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		has_country_flag = ISE_lurtz_created
 		primary_culture = uruk_hai
 	}
@@ -2700,6 +2713,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		accepted_culture = half_orc
 	}
 	
@@ -2735,6 +2749,7 @@ province_event = {
 			has_country_flag = ISE_content
 			has_country_modifier = ISE_no_population_minister
 		}
+		NOT = { tag = RUF }
 		NOT = { has_province_modifier = ISE_local_dissent }
 		is_state_capital = yes
 	}
@@ -2760,6 +2775,7 @@ province_event = {
 			has_country_flag = ISE_content
 			has_country_modifier = ISE_no_production_minister
 		}
+		NOT = { tag = RUF }
 		NOT = { has_province_modifier = ISE_local_strikes }
 		is_state_capital = yes
 	}
@@ -3229,6 +3245,7 @@ country_event = {
 	
 	trigger = {
 		has_country_flag = ISE_content
+		NOT = { tag = RUF }
 		exists = RUF
 		RUF = { war = no }
 	}

@@ -19,6 +19,8 @@ nazgul_dictatorship;Nazgûl Dictatorship;x
 nazgul_dictatorship_ruler;Lord;x
 istari_kingdom;Wizard's Realm;x
 istari_kingdom_ruler;Lord;x
+istari_kingdom_2;Wizard's Realm;x
+istari_kingdom_ruler_2;Lord;x
 dominion_1;Sauron's Dominion;x
 dominion_1_ruler;Lord;x
 dominion_2;Dominion;x
@@ -455,7 +457,9 @@ RHU_ADJ;Easterling;x
 RHR;Hillmen of Rhudaur;x
 RHR_ADJ;Hillmen;x
 RUF;Ruffians of Sharkey;x
-RUF;Ruffian;x
+RUF_istari_kingdom_2;Reformed Realm of Isengard;x
+RUF_ADJ;Ruffian;x
+RUF_istari_kingdom_2_ADJ;Isengardhrim;x
 RUN;Reunited Kingdom;x
 RUN_merchant_republic;Reunited Republic;x
 RUN_republic;Reunited Republic;x

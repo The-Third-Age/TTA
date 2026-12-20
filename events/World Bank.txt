@@ -1414,6 +1414,10 @@ country_event = {
 								vassal_of = MTN
 								MTN = { has_country_flag = ISE_content }
 							}
+							AND = {
+								vassal_of = RUF
+								RUF = { has_country_flag = ISE_content }
+							}
 						}
 						OR = {
 							tag = SAE

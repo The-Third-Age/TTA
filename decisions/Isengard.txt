@@ -103,7 +103,10 @@ political_decisions = {
 		potential = {
 			has_country_flag = ISE_content
 			NOT = { has_country_modifier = ISE_has_great_power }
-			ruling_party = ISE_saruman
+			OR = {
+				ruling_party = ISE_saruman
+				ruling_party = ISE_sharkey
+			}
 		}
 		allow = {
 			OR = {
@@ -120,6 +123,7 @@ political_decisions = {
 		picture = "Isengard/ISE_ringmaking"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			NOT = { has_country_modifier = ISE_delving_into_ringmaking }
 			NOT = { has_country_modifier = ISE_ring_of_saruman }
 			ruling_party = ISE_saruman # Need to be non-Sauronite Saruman to start ringmaking, but either can finish it
@@ -136,6 +140,7 @@ political_decisions = {
 		picture = "Isengard/ISE_uruk_hai_army"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			OR = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
@@ -159,6 +164,7 @@ political_decisions = {
 		picture = "Isengard/ISE_isengard"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			OR = {
 				has_country_flag = ISE_bred_uruk_hai
 				has_country_modifier = ISE_hybrid_research
@@ -175,11 +181,11 @@ political_decisions = {
 			set_global_flag = ISE_established_breeding_pits
 		}
 	}
-
 	ISE_puppet_ost_edhil = {
 		picture = "Isengard/ISE_ost_edhil"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			exists = OST
 			OST = {
 				is_vassal = no
@@ -224,11 +230,11 @@ political_decisions = {
 			ISE_puppet_ost_edhil_loc = { }
 		}
 	}
-	
 	ISE_puppet_moria = {
 		picture = "Isengard/ISE_moria"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			exists = GMO
 			GMO = {
 				is_vassal = no
@@ -430,6 +436,7 @@ political_decisions = {
 		picture = "Isengard/ISE_disunited_clans"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			is_vassal = no
 			OR = {
 				ruling_party = ISE_saruman
@@ -492,7 +499,6 @@ political_decisions = {
 			ISE_expanding_into_dunland_enedwaith_loc = { }
 		}
 	}
-	
 	ISE_unite_dunland = {
 		picture = "Isengard/ISE_unite_dunland"
 		potential = {
@@ -500,8 +506,12 @@ political_decisions = {
 			OR = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
+				ruling_party = RUF_sharkey
 			}
-			has_country_flag = ISE_expanding_into_dunland_enedwaith
+			OR = {
+				has_country_flag = ISE_expanding_into_dunland_enedwaith
+				tag = RUF
+			}
 			NOT = { has_country_flag = ISE_united_dunland }
 		}
 		allow = {
@@ -573,7 +583,6 @@ political_decisions = {
 			ISE_uniting_dunland_loc = { }
 		}
 	}
-	
 	ISE_turn_the_enedwaithrim = {
 		picture = "Isengard/ISE_unite_enedwaith"
 		potential = {
@@ -581,10 +590,17 @@ political_decisions = {
 			OR = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
+				ruling_party = RUF_sharkey
 			}
-			has_country_flag = ISE_expanding_into_dunland_enedwaith
+			OR = {
+				has_country_flag = ISE_expanding_into_dunland_enedwaith
+				tag = RUF
+			}
 			NOT = { has_country_flag = ISE_turned_enedwaith }
-			has_country_flag = ISE_rejected_orcs
+			OR = {
+				has_country_flag = ISE_rejected_orcs
+				tag = RUF
+			}
 		}
 		allow = {
 			population_4 = 1
@@ -630,7 +646,6 @@ political_decisions = {
 			ISE_uniting_enedwaith_loc = { }
 		}
 	}
-	
 	ISE_influence_saerlann = {
 		picture = "Isengard/saerlann_isengard"
 		potential = {
@@ -643,7 +658,10 @@ political_decisions = {
 				}
 			}
 			NOT = { has_country_flag = ISE_influenced_saerlann }
-			has_country_flag = ISE_rejected_orcs
+			OR = {
+				has_country_flag = ISE_rejected_orcs
+				tag = RUF
+			}
 		}
 		allow = {
 			is_greater_power = yes
@@ -774,11 +792,11 @@ political_decisions = {
 			set_country_flag = ISE_influenced_saerlann
 		}
 	}
-	
 	ISE_decide_stoor_policy = {
 		picture = "Isengard/ISE_maur_tulhau"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			exists = MAU
 			MAU = {
 				is_vassal = no
@@ -806,7 +824,6 @@ political_decisions = {
 			set_country_flag = ISE_decided_stoor_policy
 		}
 	}
-	
 	ISE_puppet_mirobel = {
 		picture = "Isengard/ISE_mirobel"
 		potential = {
@@ -817,7 +834,10 @@ political_decisions = {
 				ai = yes
 			}
 			NOT = { has_country_flag = ISE_vassalized_MRB }
-			has_country_flag = ISE_rejected_orcs
+			OR = {
+				has_country_flag = ISE_rejected_orcs
+				tag = RUF
+			}
 		}
 		allow = {
 			is_greater_power = yes
@@ -862,6 +882,7 @@ political_decisions = {
 		picture = "Isengard/ISE_crebain"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			OR = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
@@ -883,11 +904,11 @@ political_decisions = {
 			add_country_modifier = { name = crebain_of_dunland duration = -1 }
 		}
 	}
-
 	ISE_watch_gandalf = {
 		picture = "Isengard/ISE_gandalf"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			NOT = { has_country_modifier = ISE_watching_gandalf }
 		}
 		allow = {
@@ -903,17 +924,17 @@ political_decisions = {
 			ISE_watch_gandalf_loc = { }
 		}
 	}
-
 	ISE_investigate_breeland = {
 		picture = "Isengard/ISE_ruffians"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			has_country_modifier = ISE_watching_gandalf
 			NOT = { has_country_flag = ISE_investigated_breeland }
 			# TODO: Check country flag that spies have determined Gandalf stops in Bree often
 		}
 		allow = {
-			# check_variable = { which = Surveillance value = 119.9 }
+			check_variable = { which = Surveillance value = 119.9 }
 			has_country_flag = ISE_united_dunland
 		}
 		effect = {
@@ -928,17 +949,17 @@ political_decisions = {
 			ISE_investigate_breeland_loc = { }
 		}
 	}
-
 	ISE_investigate_shire = {
 		picture = "Isengard/ISE_ruffians"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			has_country_modifier = ISE_watching_gandalf
 			NOT = { has_country_flag = ISE_investigated_shire }
 			# TODO: Check country flag that spies have determined Gandalf stops in the Shire often
 		}
 		allow = {
-			# check_variable = { which = Surveillance value = 119.9 }
+			check_variable = { which = Surveillance value = 119.9 }
 			has_country_flag = ISE_united_dunland
 		}
 		effect = {
@@ -957,6 +978,7 @@ political_decisions = {
 		picture = "Isengard/ISE_ruffians"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			NOT = { has_global_flag = ISE_ruffians_risen }
 			OR = {
 				has_country_flag = ISE_investigated_breeland
@@ -989,6 +1011,7 @@ political_decisions = {
 		picture = "Isengard/ISE_ruffians"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			NOT = { has_global_flag = ISE_ruffians_risen }
 			OR = {
 				has_country_flag = ISE_investigated_breeland
@@ -1143,6 +1166,7 @@ political_decisions = {
 		picture = "Fangorn/fangorn_forest"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			OR = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
@@ -1177,6 +1201,7 @@ political_decisions = {
 		picture = "Fangorn/fangorn_forest"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			OR = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
@@ -1204,6 +1229,7 @@ political_decisions = {
 		picture = "Fangorn/fangorn_forest"
 		potential = {
 			has_country_flag = ISE_content
+			NOT = { tag = RUF }
 			OR = {
 				ruling_party = ISE_saruman
 				ruling_party = ISE_saruman_sauronite
@@ -1246,6 +1272,37 @@ political_decisions = {
 				badboy = 0.5
 				NOT = { has_country_flag = ISE_conquer_FAN_no_infamy }
 			}
+		}
+	}
+}
+
+# Ruffians
+political_decisions = {
+	RUF_reclaim_isengard = {
+		picture = "Isengard/banner"
+		potential = {
+			tag = RUF
+			has_country_flag = RUF_heirs_to_isengard
+			NOT = { has_country_flag = RUF_reclaimed_isengard }
+		}
+		allow = {
+			owns = 811 # Isengard
+			ruling_party_ideology = lords_of_isengard
+			ISE = { exists = no }
+		}
+		effect = {
+			ISE = { all_core = { add_core = THIS } }
+
+			set_country_flag = ISE_content
+			government = istari_kingdom_2
+			add_country_modifier = { name = ISE_golden_age_modifier duration = 3650 }
+
+			prestige = 100
+			plurality = -10
+
+			RUF_reclaim_isengard_loc = { }
+
+			set_country_flag = RUF_reclaimed_isengard
 		}
 	}
 }

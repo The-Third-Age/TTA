@@ -593,6 +593,8 @@ ISE_scout_FAN_title;Scout Fangorn;x
 ISE_scout_FAN_desc;By sending spies and crebain into the forest, we can know the land and the diplomacy therein.;x
 ISE_conquer_FAN_title;Conquer Fangorn;x
 ISE_conquer_FAN_desc;It has been determined that Fangorn will be turned towards our will. All there is to do now is make it official.;x
+RUF_reclaim_isengard_title;Reclaim Isengard;x
+RUF_reclaim_isengard_desc;In the long shadow of Orthanc's fall, many would have thought Saruman to be broken. That is not the case.\n\nIsengard, abandoned by its conquerors, stands half-flooded and nearly empty, yet its walls still hold the old forges and the tower that no storm has ever toppled. The Ruffians will march under the old banner and alight Orthanc's forges again.;x
 ############################;x }
 #### LINDON DECISIONS #####;x {
 ############################;x
