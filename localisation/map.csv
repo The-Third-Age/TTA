@@ -1913,6 +1913,7 @@ add_claim_SHI_1030_loc;§WWe will gain claims over §!§YWestmarch§!§I;x
 remove_claim_SHI_1040_loc;§WWe will lose claims over §!§YEastfarthing§!§I;x
 add_claim_RHU_632_loc;§WWe will gain claims over §!§YSouthern Gazar Gord§!§I;x
 add_claim_ROH_794_loc;§WWe will gain claims over §!§YFolde§!§I;x
+other_sack_isengard_loc;§YIsengard§! will be sacked. It will lose its unique modifier giving Isengard extra research points, and it's province wealth will be set to §rBarren (-5)§!.§I;x
 recruit_admirals_loc;We will recruit §G10§! admirals. If we have the §YMilitary Schools§! invention from §YStanding Armies§!, these admirals will not have negative attack or defence stats§I;x
 remove_claim_DAL_652_loc;§WWe will lose claims over §!§YDalelands§!§I;x
 province_selector_turn_into_colony_loc;The selected province will be turned into a territory. You may see the provinces "flicker" as part of the flip -- that is intentional and unavoidable due to modding limitations§I;x

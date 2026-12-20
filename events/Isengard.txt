@@ -3500,3 +3500,20 @@ country_event = {
 		}
 	}
 }
+
+province_event = {
+	id = 50169
+	title = "The Sacking of Isengard"
+	desc = "EVTDESC50169"
+	
+	is_triggered_only = yes
+
+	option = {
+		name = "The end of ancient knowledge"
+
+		add_crime = province_devastation_5
+		remove_province_modifier = ISE_extensive_libraries
+		
+		owner = { plurality = 10 }
+	}
+}

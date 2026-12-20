@@ -531,6 +531,8 @@ FAN_restore_forest_desc;The owners of the logging operations in our forest have 
 ##############################;x }
 ##### ISENGARD DECISIONS #####;x {
 ##############################;x
+other_sack_isengard_title;Sack Isengard;x
+other_sack_isengard_desc;Within the Tower of Orthanc lies a great repository of knowledge. Much of this is shared with other sites of knowledge, but there are a number of unique discoveries within its endless libraries. If we were to control the tower, even temporarily, we would be able to learn its secrets.;x
 ISE_great_power_combats_sauron_title;Only Great Power Combats the Enemy;
 ISE_great_power_combats_sauron_desc;With the power Sauron is amassing in the East, only those of great strength will be able withstand the coming storm. We must do all we can to prepare.;x
 ISE_delve_into_ringmaking_title;Delve into the Lost Art of Ringmaking;x

@@ -39,7 +39,8 @@ political_decisions = {
 			
 			add_country_modifier = { name = saruman_modifier duration = -1 }
 			add_country_modifier = { name = renounced_white_council duration = 7300 }
-			1447 = { add_province_modifier = { name = pillar_white_hand duration = -1 } }
+			1447 = { add_province_modifier = { name = pillar_white_hand duration = -1 } } # Blackmarch Fort
+			811 = { add_province_modifier = { name = ISE_extensive_libraries duration = -1 } } # Isengard
 			
 			set_variable = { which = Surveillance value = 0 }
 			
@@ -64,6 +65,39 @@ political_decisions = {
 
 # The Search for Power
 political_decisions = {
+	other_sack_isengard = {
+		picture = "Isengard/ISE_great_power"
+	
+		potential = { 
+			NOT = { has_country_flag = ISE_content }
+			NOT = { tag = RUF }
+			811 = { 
+				has_province_modifier = ISE_extensive_libraries
+				owner = { war_with = THIS }
+			}
+		}
+	
+		allow = {
+			controls = 811
+		}
+	
+		effect = {
+			money = 50000
+			research_points = 10000
+			badboy = 2
+			811 = { province_event = { id = 50169 days = 0 } }
+
+			other_sack_isengard_loc = { }
+		}
+	
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 0.9
+			}
+		}
+	}
 	ISE_great_power_combats_sauron = {
 		picture = "Isengard/ISE_great_power"
 		potential = {

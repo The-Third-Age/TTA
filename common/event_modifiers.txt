@@ -2390,6 +2390,13 @@ ISE_watching_gandalf = {
 	icon = 7
 }
 
+# Province Modifier
+ISE_extensive_libraries = {
+	research_points = 0.25
+	
+	icon = 63
+}
+
 # }
 ##### FANGORN ##### {
 # Province Modifier
