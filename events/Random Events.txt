@@ -1323,3 +1323,294 @@ country_event = {
 		}
 	}
 }
+
+# Movement of Gandalf - Isengard Content {
+country_event = {
+	id = 3630
+	title = "Gandalf at Rivendell"
+	desc = "EVTDESC3630"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3631
+	title = "Gandalf at the Barrow-downs"
+	desc = "EVTDESC3631"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3632
+	title = "Gandalf meets with Rangers"
+	desc = "EVTDESC3632"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3633
+	title = "Gandalf Puts on Firework Show"
+	desc = "EVTDESC3633"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3634
+	title = "Gandalf at the Grey Havens"
+	desc = "EVTDESC3634"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3635
+	title = "The Gossip of Michel Delving"
+	desc = "EVTDESC3635"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3636
+	title = "Gandalf at Tharbad"
+	desc = "EVTDESC3636"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3637
+	title = "Gandalf Crosses the Brandywine"
+	desc = "EVTDESC3637"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3638
+	title = "Gandalf Tracking Along the Greenway"
+	desc = "EVTDESC3638"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3639
+	title = "Gandalf Visits the Blue Mountains"
+	desc = "EVTDESC3639"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3640
+	title = "Gandalf Visits Fornost"
+	desc = "EVTDESC3640"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3641
+	title = "Gandalf Meets with Merchant Caravan"
+	desc = "EVTDESC3641"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3642
+	title = "Gandalf Sends Urgent Raven"
+	desc = "EVTDESC3642"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3643
+	title = "Gandalf Receives a Package"
+	desc = "EVTDESC3643"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3644
+	title = "Gandalf Alone at the Prancing Pony"
+	desc = "EVTDESC3644"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+country_event = {
+	id = 3645
+	title = "Gandalf Visits the Old Forest"
+	desc = "EVTDESC3645"
+	picture = "gandalf"
+
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Most interesting"
+	}
+}
+# }

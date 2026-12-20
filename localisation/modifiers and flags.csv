@@ -941,6 +941,8 @@ eagles_unlock;§YAnti-Sauron Flavor§!: Has taken decision §YCall for help from
 fellbeasts_unlock;§YSauronite Flavor§!: Has taken decision §YTame the Fellbeasts§!;x
 ISE_rejected_orcs;§YIsengard Flavor§!: Has rejected the migration of §YIsengard Orcs§! pops;x
 ISE_united_dunland;§YIsengard Flavor§!: We have taken the decision §YUnite Dunland§!;x
+ISE_suspect_breeland;§YIsengard Flavor§!: We have received reports about Gandalf often stopping in §YBree-land§!;x
+ISE_suspect_shire;§YIsengard Flavor§!: We have received reports about Gandalf often stopping in §Ythe Shire§!;x
 ##################################;x }
 ##### IDEOLOGY COUNTRY FLAGS #####;x {
 ##################################;x

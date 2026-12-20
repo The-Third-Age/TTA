@@ -577,7 +577,9 @@ ISE_engage_crebain_dunland_title;Negotiate with the Crebain of Dunland;x
 ISE_engage_crebain_dunland_desc;Like the Ravens of Erebor, the Crebain are an intelligent Avian species. By extension of their ability to fly long range they make the perfect spies.;x
 ISE_watch_gandalf_title;The Comings and Goings of Gandalf the Grey;x
 ISE_watch_gandalf_desc;Saruman the White has long been envious of Gandalf the Grey. A messanger has come, informing the council that Gandalf is constantly on the move. Given that it is rare that Gandalf does something without reason, we should send our best spies to determine what he is up to.;x
-ISE_investigate_breeland_title;Investigate Breeland;x
+ISE_stop_watching_gandalf_title;End the Spying on Gandalf;x
+ISE_stop_watching_gandalf_desc;It seems like we have learned all that we will learn about the movements of Gandalf. It seems like a waste of resources to continue the investigation;x
+ISE_investigate_breeland_title;Investigate Bree-land;x
 ISE_investigate_breeland_desc;With the reports that Gandalf will stop at the Prancing Pony for weeks on end, Saruman's interest has been piqued in Bree and the surrounding area.;x
 ISE_investigate_shire_title;Investigate the Shire;x
 ISE_investigate_shire_desc;With the reports that Gandalf is going to the Shire often, something seems amiss. This land of halflings has barely been heard of in Isengard, yet it garners much of Gandalf's attention.;x

@@ -910,6 +910,7 @@ political_decisions = {
 			has_country_flag = ISE_content
 			NOT = { tag = RUF }
 			NOT = { has_country_modifier = ISE_watching_gandalf }
+			NOT = { has_country_flag = ISE_stopped_watching_gandalf }
 		}
 		allow = {
 			trade_tech_3 = 1
@@ -924,18 +925,37 @@ political_decisions = {
 			ISE_watch_gandalf_loc = { }
 		}
 	}
+	ISE_stop_watching_gandalf = {
+		picture = "Isengard/ISE_gandalf"
+		potential = {
+			has_country_flag = ISE_content
+			NOT = { tag = RUF }
+			has_country_modifier = ISE_watching_gandalf
+		}
+		allow = {
+			has_country_flag = ISE_suspect_breeland
+			has_country_flag = ISE_suspect_shire
+		}
+		effect = {
+			set_country_flag = ISE_stopped_watching_gandalf
+			remove_country_modifier = ISE_watching_gandalf
+		}
+	}
 	ISE_investigate_breeland = {
 		picture = "Isengard/ISE_ruffians"
 		potential = {
 			has_country_flag = ISE_content
 			NOT = { tag = RUF }
-			has_country_modifier = ISE_watching_gandalf
+			OR = {
+				has_country_modifier = ISE_watching_gandalf
+				has_country_flag = ISE_stopped_watching_gandalf
+			}
 			NOT = { has_country_flag = ISE_investigated_breeland }
-			# TODO: Check country flag that spies have determined Gandalf stops in Bree often
 		}
 		allow = {
 			check_variable = { which = Surveillance value = 119.9 }
 			has_country_flag = ISE_united_dunland
+			has_country_flag = ISE_suspect_breeland
 		}
 		effect = {
 			1013 = { # Bree
@@ -954,13 +974,16 @@ political_decisions = {
 		potential = {
 			has_country_flag = ISE_content
 			NOT = { tag = RUF }
-			has_country_modifier = ISE_watching_gandalf
+			OR = {
+				has_country_modifier = ISE_watching_gandalf
+				has_country_flag = ISE_stopped_watching_gandalf
+			}
 			NOT = { has_country_flag = ISE_investigated_shire }
-			# TODO: Check country flag that spies have determined Gandalf stops in the Shire often
 		}
 		allow = {
 			check_variable = { which = Surveillance value = 119.9 }
 			has_country_flag = ISE_united_dunland
+			has_country_flag = ISE_suspect_shire
 		}
 		effect = {
 			1034 = { # Iach Sarn

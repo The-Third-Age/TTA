@@ -795,6 +795,8 @@ ISE_dunnish_men_soldiers_3000_cor_wilishar_loc = { } # \nCreates a new pop of §
 ISE_dunnish_men_soldiers_15000_bree_loc = { } # \nCreates a new pop of §Y6000 Men Dunlending Soldiers§! in §YBree§!
 
 ISE_watch_gandalf_loc = { } # We will start to get random events related to the movements of Gandalf. Some of these events will unlock more content
+ISE_suspect_shire_loc = { } # Saruman's suspicion of the Shire grows. §RUnlocks §YInvestigate the Shire§!
+ISE_suspect_breeland_loc = { } # Saruman's suspicion of Bree-land growns. §RUnlocks §YInvestigate Bree-land§!
 ISE_investigate_breeland_loc = { } # §YDunlending§! pops will spawn in Bree-land and give cores to @RUF §YRuffians of Sharkey§!. They will lie in wait until they are given the order to sieze control of Breeland
 ISE_investigate_shire_loc = { } # §YDunlending§! pops will spawn in Sarn Marches and give cores to @RUF §YRuffians of Sharkey§!. They will lie in wait until they are given the order to sieze control of the Shire
 ISE_reinforce_ruffians_loc = { } # We will double the size of all Dunlending pops in @RUF §YRuffians of Sharkey§! cores we do not own. This decision is repeatable while the @RUF §YRuffians of Sharkey§! have not risen up

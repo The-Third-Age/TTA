@@ -1877,6 +1877,7 @@ unique_flavor_loc;§TUnique Flavor§!;x
 add_claim_RHU_603_loc;§WWe will gain claims over §!§YKug Valley§!§I;x
 DAL_increase_erebor_relations_5_loc;§GErebor Alliance points increased by 5§!;x§I;x
 add_claim_KHA_361_loc;§WWe will gain claims over §!§YDesert of Khand§!§I;x
+ISE_suspect_breeland_loc;Saruman's suspicion of Bree-land growns. §RUnlocks §YInvestigate Bree-land§!§I;x
 claim_status_doesnt_own_HAR_288_loc;§YHarwan§!: §RUnowned§!§I;x
 FFN_core_refusers_loc;§RWe will gain cores on all core provinces of existing realms that abstained or voted against the formation of the §YFree Folk of the North§!§!§I;x
 remove_claim_RHO_515_loc;§WWe will lose claims over §!§YUpper Sekelavuld§!§I;x
@@ -2068,6 +2069,7 @@ triggered_event_railroading_loc;get the 'Railroading' event.§I;x
 remove_claim_ANG_999_loc;§WWe will lose claims over §!§YDur-Lûgata§!§I;x
 locks_voting_reform_loc;§YLocks Voting Reform§!§I;x
 claim_status_owns_LOS_1158_loc;§YTalvi-mûri§!: §GOwned§!§I;x
+ISE_suspect_shire_loc;Saruman's suspicion of the Shire grows. §RUnlocks §YInvestigate the Shire§!§I;x
 add_claim_RHU_590_loc;§WWe will gain claims over §!§YMenelothriand§!§I;x
 add_claim_ENE_830_loc;§WWe will gain claims over §!§YDor Wathui§!§I;x
 add_claim_ENE_822_loc;§WWe will gain claims over §!§YAngrast§!§I;x

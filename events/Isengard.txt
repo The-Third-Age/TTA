@@ -3553,6 +3553,8 @@ country_event = {
 		research_points = 5000
 		
 		government = istari_kingdom
+		nationalvalue = staff_of_saruman
+		add_country_modifier = { name = saruman_modifier duration = -1 }
 
 		random_owned = {
 			limit = { owner = { vassal_of = FROM } }
@@ -3679,5 +3681,59 @@ country_event = {
 
 		release_vassal = ISE
 		ISE = { government = dominion_2 }
+	}
+}
+
+country_event = {
+	id = 50176
+	title = "The Grey Wizard in the Shire"
+	desc = "EVTDESC50176"
+	picture = "gandalf"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	mean_time_to_happen = {
+		months = 180
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = "We should investigate futher"
+
+		set_country_flag = ISE_suspect_shire
+
+		ISE_suspect_shire_loc = { }
+	}
+}
+
+country_event = {
+	id = 50177
+	title = "The Grey Wizard in Bree-land"
+	desc = "EVTDESC50177"
+	picture = "gandalf"
+	
+	trigger = {
+		has_country_flag = ISE_content
+		NOT = { tag = RUF }
+		has_country_modifier = ISE_watching_gandalf
+	}
+	
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	fire_only_once = yes
+
+	option = {
+		name = "We should investigate futher"
+
+		set_country_flag = ISE_suspect_breeland
+
+		ISE_suspect_breeland_loc = { }
 	}
 }
