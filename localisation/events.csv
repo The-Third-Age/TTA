@@ -486,6 +486,10 @@ EVTDESC50166;With our Dunlending agents in the Shire and Bree-land revolting, ea
 EVTDESC50167;The Ruffians are victorious, and have been able to sieze and retain control over part of the North!;x
 EVTDESC50168;We are the $COUNTRYNAME$!;x
 EVTDESC50169;They could not break Orthanc's black stone, so they came for what it held. Three thousand years of scrolls, ledgers, and maps of vanished kingdoms were torn from their shelves and fed to their campfires by men who could not read a line of them. The rest they carried off in sacks: lenses, staves, and the instruments from the long study, to be sold for coin or hung as trophies in lesser halls. In the vault beneath the western stair, they broke open sealed cases with hammers, and fragments dug from ruined cities were scattered across the floor like rubble. Armies and allies can be replaced, but knowledge burned is lost to the world for good.;x
+EVTDESC50170;A weary group of travellers approach $CAPITAL$. It quickly becomes apparent that these are no ordinary travellors. It is Sharkey himself, trailed by a small caravan. He brings the tale of the fall of Isengard, as well as much gold, knowledge and other resources as could be quickly scavenged.;x
+EVTDESC50171;With the abandonment of Saruman, the realm kept fighting. However, the lack of leadership quickly wrote the end of the $COUNTRYNAME$.;x
+EVTDESC50172;With the abandonment of Saruman, the Realm of Isengard quickly has fallen apart. Various tribes of Dunlendings and Enedwaithrim have proclaimed independence, citing their blood oath no longer being in effect, and the Orcs and other loyal followers of Saruman and leaderless.;x
+EVTDESC50174;With the fall of Isengard, we have been entrusted with the stewardship of settlement and surrounding lands.;x
 #######################################;x }
 ##### FELLOWAR OF THE RING EVENTS #####;x {
 #######################################;x

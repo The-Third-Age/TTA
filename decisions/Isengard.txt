@@ -913,7 +913,7 @@ political_decisions = {
 			# TODO: Check country flag that spies have determined Gandalf stops in Bree often
 		}
 		allow = {
-			check_variable = { which = Surveillance value = 119.9 }
+			# check_variable = { which = Surveillance value = 119.9 }
 			has_country_flag = ISE_united_dunland
 		}
 		effect = {
@@ -938,7 +938,7 @@ political_decisions = {
 			# TODO: Check country flag that spies have determined Gandalf stops in the Shire often
 		}
 		allow = {
-			check_variable = { which = Surveillance value = 119.9 }
+			# check_variable = { which = Surveillance value = 119.9 }
 			has_country_flag = ISE_united_dunland
 		}
 		effect = {
@@ -1051,6 +1051,88 @@ political_decisions = {
 				factor = 0
 				NOT = { has_country_flag = ISE_investigated_shire }
 			}
+		}
+	}
+	ISE_abandon_isengard = {
+		picture = "Isengard/ISE_siege"
+	
+		potential = {
+			ai = no
+			tag = ISE # Intentional. This does not make sense for ISE formed MTN
+			war = yes
+			RUF = { any_core = { owner = { has_country_flag = existing_country } } } # Basically a check of "do the cores even exist"
+			NOT = { has_global_flag = ISE_abandoned_isengard }
+		}
+	
+		allow = {
+			OR = {
+				NOT = { controls = 811 } # Isengard
+				NOT = { owns = 811 } # Isengard
+			}
+		}
+	
+		effect = {
+			# If RUF already exists
+			random_owned = {
+				limit = { owner = { exists = RUF } }
+				owner = {
+					release = RUF # If we own any of their cores, give them to RUF
+					release_vassal = RUF # If they were puppeted, release them
+				}
+			}
+
+			# If we own RUF cores, but RUF wasn't on the map previously
+			random_owned = {
+				limit = {
+					owner = { NOT = { exists = RUF } }
+					is_core = RUF
+				}
+				owner = { release = RUF }
+			}
+
+			# The "else". At this point, we can assume that RUF cores exist somewhere on the map (due to potential)
+			random_owned = {
+				limit = { owner = { NOT = { exists = RUF } } }
+				owner = {
+					# Country Flags to all for per-province partitioning if somehow a region is split between multiple tags
+					# Bree-land
+					1013 = { owner = { set_country_flag = previously_owned_1013 } }
+					126 = { owner = { set_country_flag = previously_owned_126 } }
+					1010 = { owner = { set_country_flag = previously_owned_1010 } }
+					1011 = { owner = { set_country_flag = previously_owned_1011 } }
+					1280 = { owner = { set_country_flag = previously_owned_1280 } }
+
+					# Sarn Marches
+					1034 = { owner = { set_country_flag = previously_owned_1034 } }
+					1032 = { owner = { set_country_flag = previously_owned_1032 } }
+					1033 = { owner = { set_country_flag = previously_owned_1033 } }
+
+					RUF = {
+						any_core = { remove_core = ISE }
+						country_event = { id = 50168 days = 1 } # To ensure that subbed in units work
+					}
+
+					any_country = {
+						limit = {
+							NOT = { tag = THIS }
+							any_owned_province = { is_core = RUF }
+						}
+						release = RUF
+						set_country_flag = RUF_war_target
+						country_event = 50164
+					}
+
+					set_global_flag = ISE_ruffians_risen
+					ISE_unleash_ruffians_abandon_isengard_variant_loc = { }
+				}
+			}
+
+			set_global_flag = ISE_abandoned_isengard
+
+			change_tag_no_core_switch = RUF
+			country_event = { id = 50170 days = 15 } # Fires for RUF given that tag change
+
+			ISE_abandon_isengard_loc = {}
 		}
 	}
 }

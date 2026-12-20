@@ -1408,7 +1408,13 @@ country_event = {
 					}
 					# Isengard
 					AND = {
-						vassal_of = ISE
+						OR = {
+							vassal_of = ISE
+							AND = {
+								vassal_of = MTN
+								MTN = { has_country_flag = ISE_content }
+							}
+						}
 						OR = {
 							tag = SAE
 							tag = MAU
@@ -1416,6 +1422,11 @@ country_event = {
 							tag = OST
 							tag = GMO
 						}
+					}
+					# Fangorn
+					AND = {
+						vassal_of = FAN
+						tag = ISE
 					}
 				}
 			}

@@ -3283,6 +3283,8 @@ country_event = {
 	option = {
 		name = "To War!"
 
+		treasury = 100000
+
 		define_general = {
 			name = "§LDurthak, §MPale Wolf of Bree-land§!"
 			background = ruffian_chief
@@ -3515,5 +3517,150 @@ province_event = {
 		remove_province_modifier = ISE_extensive_libraries
 		
 		owner = { plurality = 10 }
+	}
+}
+
+country_event = {
+	id = 50170
+	title = "The Arrival of Sharkey"
+	desc = "EVTDESC50170"
+	picture = "Isengard/sharkey"
+	
+	is_triggered_only = yes
+
+	option = {
+		name = "We shall build anew"
+
+		# The hoards of Isengard
+		treasury = 100000
+		research_points = 5000
+		
+		government = istari_kingdom
+
+		random_owned = {
+			limit = { owner = { vassal_of = FROM } }
+			owner = { FROM = { release_vassal = THIS } }
+		}
+		set_country_flag = RUF_heirs_to_isengard
+
+		ISE = { country_event = { id = 50171 days = 15 } }
+	}
+}
+
+country_event = {
+	id = 50171
+	title = "The End of a Reign"
+	desc = "EVTDESC50171"
+	picture = "Isengard/isengard_siege"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "So be it"
+
+		prestige = -9999
+
+		all_core = {
+			limit = { NOT = { region = ISE_811 } }
+			remove_core = THIS
+		}
+
+		any_country = {
+			limit = { war_with = THIS }
+			country_event = 50172
+		}
+		
+		# Release cores of existing countries first
+		any_country = {
+			limit = {
+				exists = yes
+				OR = {
+					any_core = { owned_by = THIS }
+					vassal_of = THIS
+				}
+			}
+			country_event = 50173
+		}
+
+		# Release non-existent realms
+		any_country = {
+			limit = {
+				exists = no
+				is_cultural_union = no
+				NOT = { tag = DUN }
+				NOT = { tag = ENE }
+				any_core = { owned_by = THIS }
+			}
+			country_event =  50173
+		}
+
+		# Make the remnants a puppet of the owner of Fangorn
+		773 = { owner = { country_event = { id = 50174 days = 10 } } } # Wellinghall
+	}
+}
+
+country_event = {
+	id = 50172
+	title = "The Fall of the $FROMCOUNTRY$"
+	desc = "EVTDESC50172"
+	picture = "Isengard/isengard_siege"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "That's one enemy dealt with"
+
+		end_war = FROM
+		prestige = 100
+	}
+}
+
+country_event = {
+	id = 50173
+	title = "The Fall of the $FROMCOUNTRY$"
+	desc = "EVTDESC50172"
+	picture = "Isengard/isengard_siege"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "That's one enemy dealt with"
+
+		FROM = {
+			release = THIS
+			release_vassal = THIS
+		}
+	}
+}
+
+country_event = {
+	id = 50174
+	title = "The Fall of the $FROMCOUNTRY$"
+	desc = "EVTDESC50174"
+	picture = "Isengard/isengard_siege"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "That's one enemy dealt with"
+
+		inherit = FROM
+		country_event = { id = 50175 days = 1 }
+	}
+}
+
+country_event = {
+	id = 50175
+	title = "The Fall of the Realm of Isengard"
+	desc = "EVTDESC50174"
+	picture = "Isengard/isengard_siege"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "That's one enemy dealt with"
+
+		release_vassal = ISE
+		ISE = { government = dominion_2 }
 	}
 }

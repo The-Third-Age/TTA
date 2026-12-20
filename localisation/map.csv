@@ -1988,6 +1988,7 @@ dynamic_loc_slot_3;§I;x
 add_claim_IML_871_loc;§WWe will gain claims over §!§YTalath Dindal§!§I;x
 dynamic_loc_slot_4;§I;x
 dynamic_loc_slot_5;§I;x
+ISE_abandon_isengard_loc;The §YRealm of Isengard§! is lost. Enemies have encroached upon Isengard and occupied it. It is time to flee the tower and make way to the Ruffians in the north.§I;x
 remove_claim_KHA_344_loc;§WWe will lose claims over §!§YEred Harmal§!§I;x
 DAL_leader_traits_house_of_bard_loc;§TOf the House of Bard§!| Pop Consciousness §G-0.01§!;x
 add_claim_ERE_657_loc;§WWe will gain claims over §!§YDádhrik's Gap§!§I;x
@@ -2295,6 +2296,7 @@ claim_status_doesnt_own_RHO_525_loc;§YWest Dunheath§!: §RUnowned§!§I;x
 DAL_king_of_the_northman_not_ruling_over_loc;§TWe do not currently rule over the following cultures§!|;x
 add_claim_DOR_555_loc;§WWe will gain claims over §!§YAustronei Hallus§!§I;x
 add_claim_LIN_955_loc;§WWe will gain claims over §!§YGeleidhien§!§I;x
+ISE_unleash_ruffians_abandon_isengard_variant_loc;We will order the §YRuffians of Sharkey§! to rise up and take control of the owners of §YBree-land§! and §YSarn Marches§!. They will gain all §YArmy§! and §YMilitary Theory§! (ignoring §YNaval Theory§!) tech that we currently have unlocked.\n\nDue to game limitations, they will §Rnot§! have access to the inventions immediately and must unlock those via the normal invention process.§I;x
 remove_claim_GON_146_loc;§WWe will lose claims over §!§YParth Feren§!§I;x
 claim_status_doesnt_own_ANG_1004_loc;§YEn Udanoriath§!: §RUnowned§!§I;x
 add_claim_DND_1309_loc;§WWe will gain claims over §!§YHyarmenyaména§!§I;x

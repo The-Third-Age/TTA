@@ -710,7 +710,7 @@ ISE_no_replace_minister_countdown;Searching for Replaces for the Masters of Isen
 ISE_no_replace_minister_countdown_desc;
 ISE_golden_age_modifier;Isengard's Golden Age§!\nMonthly Popular Anxiety Loss: §G0.25§!;x
 ISE_golden_age_modifier_desc;A Golden Age dawns after one of the realm's darkest.;x
-ISE_watching_gandalf;Watching the Grey Wizard\nMonthly Surveillance Upkeep: §R1§!;x
+ISE_watching_gandalf;Watching the Grey Wizard§!\nMonthly Surveillance Upkeep: §R1§!;x
 ISE_watching_gandalf_desc;Ever jealous of Gandalf the Grey, Saruman has sent spies to follow him on his travels.;x
 ISE_extensive_libraries;Isengard's Extensive Libraries;x
 #############################;x }
