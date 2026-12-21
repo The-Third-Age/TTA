@@ -64,3 +64,4 @@ We would love to reduce or eliminate most of the above AI usage. Please reach ou
 What AI has NOT been used for
  - ideas/mod planning (flavor, reworks, etc)
  - lore research
+ - art and other visuals (besides the callout for flag symbols/coat of arms above)
