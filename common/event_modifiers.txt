@@ -2397,6 +2397,11 @@ ISE_extensive_libraries = {
 	icon = 63
 }
 
+# Country Modifier
+ISE_grima_wormtongue = {
+	icon = 61
+}
+
 # }
 ##### FANGORN ##### {
 # Province Modifier

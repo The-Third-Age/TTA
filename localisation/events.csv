@@ -508,6 +508,12 @@ EVTDESC50172;With the abandonment of Saruman, the Realm of Isengard quickly has 
 EVTDESC50174;With the fall of Isengard, we have been entrusted with the stewardship of settlement and surrounding lands.;x
 EVTDESC50176;My lord, I must report a pattern that troubles me. The wizard has passed through the Shire again, the fourth time this year by my count. He rides in by the East Road, takes a meal or three at some hobbit's table, and is gone within the week. He asks after harvests, after weather, after the gossip of Bywater. It is idle talk, or so it seems, yet no one so busy as Gandalf wastes his hours on idle talk. I cannot yet say what draws him to that sleepy place, but I intend to find out.;x
 EVTDESC50177;The wizard is a fixture at the Prancing Pony these days, my lord. Barliman Butterbur scarcely blinks when the grey cloak comes through the door. Gandalf takes the corner by the fire, smokes his pipe, and listens, for the Pony is where every rumour of the West eventually washes up. Travellers, Rangers, Dwarves on the road, and hobbits from the Shire all talk freely there. He seems to be gathering news the way other men gather firewood, and I suspect he finds it more useful than any council.;x
+EVTDESC50178;$FROMCOUNTRY$'s diplomats have reached out requesting a new alliance be formed. We have had good relations with them previously. It may be in our best interest to accept.;x
+EVTDESC50179;They have accepted! A permanent alliance will be formed!;x
+EVTDESC50180;They have refused! Unfortunately for them, this will only further the cause of those who would like to elimiate $FROMCOUNTRY$;x
+EVTDESC50181;A new advisor has crept into the Halls of the Golden Hall. Gríma, son of Gálmód, otherwise known as Gríma Wormtongue, has quickly gained influence within the nobility and has acquired the ear of the king.;x
+EVTDESC50182;We have received word that the late King of the $FROMCOUNTRY$ has passed, and the line of Eorl has ended. His prominent advisor, Gríma, son of Gálmód, has taken control of the kingdom, and per our agreement, has offered his servitude to us.;x
+EVTDESC50183;$FROMCOUNTRY$ has declared war! It soon came out that Gríma Wormtongue is an agent of Saruman, and has been banished from $COUNTRY$.;x
 #######################################;x }
 ##### FELLOWAR OF THE RING EVENTS #####;x {
 #######################################;x

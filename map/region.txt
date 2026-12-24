@@ -721,7 +721,13 @@ MOR_alliance_of_two_towers_loc = { } # We will enter a permanent alliance with t
 ISE_sauronite_activation_loc = { } # §YLords of Isengard (Sauronite)§! will become active§!
 ISE_sauronite_deactivation_loc = { } # §YLords of Isengard (Sauronite)§! and §YSauronite Rebels§! will become inactive§!
 ISE_no_alliance_with_mordor_loc = { } # We will be unable to make an alliance with the @MOR §YShadow of Mordor§!. The @MOR §YShadow of Mordor§! may see us as a target when the Great War starts§!
-ISE_activate_sauronite_rebels_loc = { } # Activates §YSauronite Rebels§!
+ISE_activate_sauronite_rebels_loc = { } # Gríma has come to Edoras and will have the ear of the king while he is active. If we are unable to combat his influence, he may overthrow the House of Eorl.\n\nActivates pop support for §YLords of Isengard§!
+
+ISE_12_surveillance_cost_loc = { } # Costs §R12 §YSurveillance§!
+ISE_24_surveillance_cost_loc = { } # Costs §R24 §YSurveillance§!
+ISE_60_surveillance_cost_loc = { } # Costs §R60 §YSurveillance§!
+ISE_120_surveillance_cost_loc = { } # Costs §R120 §YSurveillance§!
+ISE_240_surveillance_cost_loc = { } # Costs §R240 §YSurveillance§!
 
 ISE_isengard_orc_labourers_6000_isengard_loc = { } # Creates a new pop of §Y6000 Orc Isengard Orc Labourers§! in §YIsengard§!
 ISE_isengard_orc_craftsmen_2000_isengard_loc = { } # \nCreates a new pop of §Y2000 Orc Isengard Orc Guild Artisans§! in §YIsengard§!
@@ -806,6 +812,14 @@ ISE_abandon_isengard_loc = { } # The §YRealm of Isengard§! is lost. Enemies ha
 RUF_reclaim_isengard_loc = { } # We will reform the §YRealm of Isengard§!. Our tag will still remain RUF, but we will gain access to a limited amount of Isengard's content.
 
 other_sack_isengard_loc = { } # §YIsengard§! will be sacked. It will lose its unique modifier giving Isengard extra research points, and it's province wealth will be set to §rBarren (-5)§!.
+
+ROH_accept_ISE_alliance_loc = { } # We will be put into a permanent alliance with §YIsengard§!
+ISE_ROH_rejects_loc = { } # We will no longer attempt to pursue increase relations with Rohan, and will instead follow the advisors looking to eliminate @ROH Rohan
+ROH_lords_of_isengard_active_loc = { } # Pops will begin to support §YLords of Isengard§!
+ISE_fate_of_rohan_loc = { } # The effects of this decision will change depending on our relations with the @ROH §YKingdom of Rohan§! and if railroading was turned on. If they are negative, we will pursue war with them. If they are 0 or positive, we will pursue a permanent alliance with the Rohirrim. If railroading was turned on, we will always pursue war with Rohan, regardless of our relations 
+ISE_align_rohan_loc = { } # We will attempt to forge a permanent alliance with the @ROH §YKingdom of Rohan§!. If they refused, that will strengthen the arguments to eliminate them
+ISE_bribe_local_ROH_nobility_loc = { } # We will acquire agents in Rohan, including Gríma Wormtongue
+ROH_fall_to_saruman_loc = { } # Gríma, son of Gálmód will become ruler, and offer his services to Saruman
 
 # Static Tooltip Locs - Lothlorien
 LOR_unlock_invention_lembas_bread_loc = { } # Unlocks invention §YLembas Bread§! at the §Ystart of the next month§!, giving the following effects:\nArmies: Supply Consumption: §G-10%§!\nRGO output efficiency tech: §G+5.0%§!

@@ -1339,6 +1339,7 @@ country_event = {
 		name = "We can always use more snaga"
 		
 		change_variable = { which = Surveillance value = -12 }
+		ISE_12_surveillance_cost_loc = { }
 		prestige = 5
 		
 		random_country = {
@@ -3735,5 +3736,135 @@ country_event = {
 		set_country_flag = ISE_suspect_breeland
 
 		ISE_suspect_breeland_loc = { }
+	}
+}
+country_event = {
+	id = 50178
+	title = "The Offer of Isengard"
+	desc = "EVTDESC50178"
+	picture = "Isengard/saruman"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "We accept"
+		
+		FROM = {
+			relation = { who = THIS value = 400 }
+			create_alliance = THIS
+			country_event = 50179
+		}
+
+		set_global_flag = ISE_ROH_alliance
+
+		ROH_accept_ISE_alliance_loc = { }
+		
+		ai_chance = {
+			factor = 1
+			modifier = {
+				factor = 0
+				has_global_flag = railroading_enabled
+			}
+		}
+	}
+	
+	option = {
+		name = "We decline"
+
+		FROM = { country_event = 50180 }
+		
+		ai_chance = { factor = 1 }
+	}
+}
+
+country_event = {
+	id = 50179
+	title = "$FROMCOUNTRY$ Accepts"
+	desc = "EVTDESC50179"
+	picture = "Isengard/saruman"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Good"
+		
+		prestige = 5
+	}
+}
+
+country_event = {
+	id = 50180
+	title = "$FROMCOUNTRY$ Declines"
+	desc = "EVTDESC50180"
+	picture = "Isengard/saruman"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "We will eliminate them then"
+
+		set_country_flag = ROH_reject_ISE_alliance
+		ISE_ROH_rejects_loc = { }
+		
+		prestige = -5
+	}
+}
+
+country_event = {
+	id = 50181
+	title = "A New Advisor"
+	desc = "EVTDESC50181"
+	picture = "Isengard/grima"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Saruman has always been our friend and ally"
+
+		add_country_modifier = { name = ISE_grima_wormtongue duration = 3650 }
+		set_country_flag = ideologies_lords_of_isengard_active
+
+		capital_scope = { any_pop = { ideology = { factor = 0.1 value = lords_of_isengard } } }
+		any_pop = {
+			limit = { has_pop_culture = isenmen }
+			ideology = { factor = 0.5 value = lords_of_isengard }
+		}
+		
+		ROH_lords_of_isengard_active_loc = { }
+		
+		prestige = -5
+	}
+}
+
+country_event = {
+	id = 50182
+	title = "The Ascension of Gríma, son of Gálmód"
+	desc = "EVTDESC50182"
+	picture = "generic/coronation"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "Long live King Gríma"
+
+		set_country_flag = ISE_puppetted_ROH
+		
+		create_vassal = FROM
+		FROM = { country_event = 3505 }
+	}
+}
+
+country_event = {
+	id = 50183
+	title = "The $FROMCOUNTRY$'s War on $COUNTRY$"
+	desc = "EVTDESC50183"
+	picture = "Isengard/dunlendings"
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = "So be it"
+
+		remove_country_modifier = ISE_grima_wormtongue
 	}
 }

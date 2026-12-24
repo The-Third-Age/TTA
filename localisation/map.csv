@@ -1618,6 +1618,7 @@ add_claim_GON_212_loc;§WWe will gain claims over §!§YHarithilien§!§I;x
 claim_status_owns_SHI_1034_loc;§YSarn Marches§!: §GOwned§!§I;x
 claim_status_owns_HAR_288_loc;§YHarwan§!: §GOwned§!§I;x
 claim_status_owns_DUN_1450_loc;§YGravenwood§!: §GOwned§!§I;x
+ISE_align_rohan_loc;We will attempt to forge a permanent alliance with the @ROH §YKingdom of Rohan§!. If they refused, that will strengthen the arguments to eliminate them§I;x
 add_claim_MOR_433_loc;§WWe will gain claims over §!§YImlad Morgûl§!§I;x
 claim_status_doesnt_own_DAL_643_loc;§YNether Marches§!: §RUnowned§!§I;x
 claim_status_doesnt_own_GON_154_loc;§YNan-i-Faroth§!: §RUnowned§!§I;x
@@ -1777,6 +1778,7 @@ add_claim_HAR_322_loc;§WWe will gain claims over §!§YHaradwaith§!§I;x
 claim_status_doesnt_own_WOO_709_loc;§YWoodman's Realm§!: §RUnowned§!§I;x
 add_claim_IML_875_loc;§WWe will gain claims over §!§YSruth Líath Marches§!§I;x
 claim_status_doesnt_own_LIN_957_loc;§YEstoriand§!: §RUnowned§!§I;x
+ISE_12_surveillance_cost_loc;Costs §R12 §YSurveillance§!§I;x
 claim_status_owns_MOR_449_loc;§YBauglith-en-Sauron§!: §GOwned§!§I;x
 claim_status_doesnt_own_DOR_550_loc;§YParta Rokantha§!: §RUnowned§!§I;x
 claim_status_owns_RHU_859_loc;§YRann Gasta§!: §GOwned§!§I;x
@@ -1866,6 +1868,7 @@ remove_claim_ISE_811_loc;§WWe will lose claims over §!§YNan Curunír§!§I;x
 ISE_half_orc_labourers_3000_blackmarch_fort_loc;\nCreates a new pop of §Y3000 Orc Half Orc Labourers§! in §YBlackmarch Fort§!§I;x
 claim_status_owns_DND_307_loc;§YEmyn Sûl§!: §GOwned§!§I;x
 claim_status_doesnt_own_DOR_555_loc;§YAustronei Hallus§!: §RUnowned§!§I;x
+ROH_lords_of_isengard_active_loc;Pops will begin to support §YLords of Isengard§!§I;x
 claim_status_owns_DUN_833_loc;§YCarreglyn§!: §GOwned§!§I;x
 add_claim_KHA_376_loc;§WWe will gain claims over §!§YKhandu Khûr§!§I;x
 remove_claim_DOR_550_loc;§WWe will lose claims over §!§YParta Rokantha§!§I;x
@@ -1897,6 +1900,7 @@ remove_claim_LOS_1343_loc;§WWe will lose claims over §!§YItä-mâ§!§I;x
 claim_status_owns_RHO_535_loc;§YDeneral§!: §GOwned§!§I;x
 add_claim_DUN_840_loc;§WWe will gain claims over §!§YFordirith§!§I;x
 claim_status_doesnt_own_DND_1022_loc;§YGondpinnath§!: §RUnowned§!§I;x
+ISE_24_surveillance_cost_loc;Costs §R24 §YSurveillance§!§I;x
 add_claim_HAR_293_loc;§WWe will gain claims over §!§YPezarsan§!§I;x
 claim_status_owns_GOB_847_loc;§YHithaeglir§!: §GOwned§!§I;x
 remove_claim_BLU_942_loc;§WWe will lose claims over §!§YKhazadbizar§!§I;x
@@ -1995,6 +1999,7 @@ DAL_leader_traits_house_of_bard_loc;§TOf the House of Bard§!| Pop Consciousnes
 add_claim_ERE_657_loc;§WWe will gain claims over §!§YDádhrik's Gap§!§I;x
 add_claim_CAR_886_loc;§WWe will gain claims over §!§YPinnath Ceren§!§I;x
 DAL_remove_trading_alignment_restrictions_loc;Removes the alignment restrictions of the §YPropose a Trade Agreement with Allied or Sphered Realm§! decision. The AI is guaranteed to accept your trade agreement§I;x
+ISE_240_surveillance_cost_loc;Costs §R240 §YSurveillance§!§I;x
 claim_status_owns_RHO_474_loc;§YUvanwaith§!: §GOwned§!§I;x
 claim_status_doesnt_own_BEO_737_loc;§YUpper Carrock§!: §RUnowned§!§I;x
 remove_claim_GON_77_loc;§WWe will lose claims over §!§YLonnath-en-Belfalas§!§I;x
@@ -2110,9 +2115,11 @@ claim_status_doesnt_own_ANG_1371_loc;§YDur-Kosha§!: §RUnowned§!§I;x
 claim_status_owns_ROH_785_loc;§YMouths of the Entwash§!: §GOwned§!§I;x
 add_claim_ROH_808_loc;§WWe will gain claims over §!§YWest-march§!§I;x
 remove_claim_MOR_449_loc;§WWe will lose claims over §!§YBauglith-en-Sauron§!§I;x
+ISE_bribe_local_ROH_nobility_loc;We will acquire agents in Rohan, including Gríma Wormtongue§I;x
 remove_claim_GUL_727_loc;§WWe will lose claims over §!§YNecromancer's Realm§!§I;x
 add_claim_RHU_629_loc;§WWe will gain claims over §!§YSouthern Gazar Narkad§!§I;x
 claim_status_owns_GON_134_loc;§YLangstrand§!: §GOwned§!§I;x
+ISE_60_surveillance_cost_loc;Costs §R60 §YSurveillance§!§I;x
 claim_status_owns_DOR_539_loc;§YFolyavuld§!: §GOwned§!§I;x
 claim_status_owns_GON_16_loc;§YOld Anórien§!: §GOwned§!§I;x
 claim_status_owns_GON_198_loc;§YForithilien§!: §GOwned§!§I;x
@@ -2274,6 +2281,7 @@ remove_claim_UMB_260_loc;§WWe will lose claims over §!§YGlínfalas§!§I;x
 remove_claim_DND_1005_loc;§WWe will lose claims over §!§YUilad§!§I;x
 remove_claim_RHO_507_loc;§WWe will lose claims over §!§YDor Rhúnen§!§I;x
 claim_status_doesnt_own_RHU_587_loc;§YMorad§!: §RUnowned§!§I;x
+ISE_ROH_rejects_loc;We will no longer attempt to pursue increase relations with Rohan, and will instead follow the advisors looking to eliminate @ROH Rohan§I;x
 add_claim_GUL_1436_loc;§WWe will gain claims over §!§YSouthern Mirkwood§!§I;x
 remove_claim_KHA_357_loc;§WWe will lose claims over §!§YKhandu Sûrakh§!§I;x
 claim_status_doesnt_own_RHO_1382_loc;§YEhwathrumavuld§!: §RUnowned§!§I;x
@@ -2318,6 +2326,7 @@ claim_status_doesnt_own_ANV_740_loc;§YGreylin Vale§!: §RUnowned§!§I;x
 remove_claim_CAR_1224_loc;§WWe will lose claims over §!§YGwathló Marches§!§I;x
 add_claim_DOR_551_loc;§WWe will gain claims over §!§YEastern Hills§!§I;x
 claim_status_owns_ERE_291_loc;§YWithered Heath§!: §GOwned§!§I;x
+ROH_accept_ISE_alliance_loc;We will be put into a permanent alliance with §YIsengard§!§I;x
 remove_claim_ANG_985_loc;§WWe will lose claims over §!§YNan Angmar§!§I;x
 claim_status_owns_GON_56_loc;§YTolfalas§!: §GOwned§!§I;x
 remove_claim_ERE_151_loc;§WWe will lose claims over §!§YEred Mithrin§!§I;x
@@ -2455,6 +2464,7 @@ add_claim_ROH_791_loc;§WWe will gain claims over §!§YUpper Eastfold§!§I;x
 remove_claim_CAR_1179_loc;§WWe will lose claims over §!§YHenlan§!§I;x
 claim_status_doesnt_own_ERE_669_loc;§YIron Hills§!: §RUnowned§!§I;x
 add_claim_MOR_423_loc;§WWe will gain claims over §!§YLithlad§!§I;x
+ROH_fall_to_saruman_loc;Gríma, son of Gálmód will become ruler, and offer his services to Saruman§I;x
 remove_claim_LOR_765_loc;§WWe will lose claims over §!§YLothlórien§!§I;x
 ISE_reinforce_ruffians_loc;We will double the size of all Dunlending pops in @RUF §YRuffians of Sharkey§! cores we do not own. This decision is repeatable while the @RUF §YRuffians of Sharkey§! have not risen up§I;x
 remove_claim_LIN_962_loc;§WWe will lose claims over §!§YWestern Islands§!§I;x
@@ -2777,6 +2787,7 @@ claim_status_doesnt_own_GON_81_loc;§YTarnost§!: §RUnowned§!§I;x
 add_claim_ERE_1166_loc;§WWe will gain claims over §!§YEmyn Engrin§!§I;x
 claim_status_doesnt_own_GON_205_loc;§YEmyn Arnen§!: §RUnowned§!§I;x
 remove_claim_DND_1341_loc;§WWe will lose claims over §!§YNorthern March§!§I;x
+ISE_fate_of_rohan_loc;The effects of this decision will change depending on our relations with the @ROH §YKingdom of Rohan§! and if railroading was turned on. If they are negative, we will pursue war with them. If they are 0 or positive, we will pursue a permanent alliance with the Rohirrim. If railroading was turned on, we will always pursue war with Rohan, regardless of our relations §I;x
 claim_status_doesnt_own_MOR_418_loc;§YNorthern Nurza-Shukh§!: §RUnowned§!§I;x
 claim_status_owns_MOR_429_loc;§YThark Kûfnaz§!: §GOwned§!§I;x
 remove_claim_RHU_568_loc;§WWe will lose claims over §!§YSûrûbeki Vale§!§I;x
@@ -2870,6 +2881,7 @@ claim_status_owns_GON_133_loc;§YAnfalas§!: §GOwned§!§I;x
 claim_status_doesnt_own_RHO_458_loc;§YDagorlad§!: §RUnowned§!§I;x
 claim_status_doesnt_own_ANG_988_loc;§YTulban§!: §RUnowned§!§I;x
 DAL_guild_land_reforms_loc;Standardize RGO Practices;x
+ISE_120_surveillance_cost_loc;Costs §R120 §YSurveillance§!§I;x
 DAL_northman_generals_rivermen_nomrel_loc;Nomrel (Myrrborg)§!,;x
 claim_status_doesnt_own_LIN_936_loc;§YRhûlindon§!: §RUnowned§!§I;x
 DAL_military_leaders_bryn_loc;§LBryn, §MRoyal Warrior§!|;x
@@ -3135,7 +3147,7 @@ remove_claim_GON_46_loc;§WWe will lose claims over §!§YLower Lebennin§!§I;x
 add_claim_RHU_580_loc;§WWe will gain claims over §!§YEastern Gathod§!§I;x
 remove_claim_GON_89_loc;§WWe will lose claims over §!§YCentral Gondor§!§I;x
 remove_claim_RHU_629_loc;§WWe will lose claims over §!§YSouthern Gazar Narkad§!§I;x
-ISE_activate_sauronite_rebels_loc;Activates §YSauronite Rebels§!§I;x
+ISE_activate_sauronite_rebels_loc;Gríma has come to Edoras and will have the ear of the king while he is active. If we are unable to combat his influence, he may overthrow the House of Eorl.\n\nActivates pop support for §YLords of Isengard§!§I;x
 claim_status_doesnt_own_MOR_440_loc;§YMorgai§!: §RUnowned§!§I;x
 add_claim_DND_307_loc;§WWe will gain claims over §!§YEmyn Sûl§!§I;x
 ISE_dunnish_men_labourers_15000_bree_loc;\nCreates a new pop of §Y15000 Men Dunlending Labourers§! in §YBree§!§I;x

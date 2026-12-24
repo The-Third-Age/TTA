@@ -597,6 +597,22 @@ ISE_conquer_FAN_title;Conquer Fangorn;x
 ISE_conquer_FAN_desc;It has been determined that Fangorn will be turned towards our will. All there is to do now is make it official.;x
 RUF_reclaim_isengard_title;Reclaim Isengard;x
 RUF_reclaim_isengard_desc;In the long shadow of Orthanc's fall, many would have thought Saruman to be broken. That is not the case.\n\nIsengard, abandoned by its conquerors, stands half-flooded and nearly empty, yet its walls still hold the old forges and the tower that no storm has ever toppled. The Ruffians will march under the old banner and alight Orthanc's forges again.;x
+ISE_fate_of_rohan_title;The Fate of the @ROH §YKingdom of Rohan§!;x
+ISE_fate_of_rohan_desc;Today, the ruling council has met the determine the policy towards Rohan.;x
+ISE_align_rohan_title;Send Diplomats to the @ROH §YKingdom of Rohan§!;x
+ISE_align_rohan_desc;With the decision of the ruling council to pursue friendship to Rohan, we will send out diplomats in attempt to acquire the alliance that we are looking for.;x
+ISE_align_isenmen_title;Align the Isenmen of Rohan;x
+ISE_align_isenmen_desc;We have kinsmen living in the borderlands of Rohan. The Isenmen in the §YGap of Rohan§@ and the §YWest-march§! could easily be pursueded to support us, and forms a quick reason for war.;x
+ISE_demand_isenmen_title;Transfer Isenmen Lands;x
+ISE_demand_isenmen_desc;One of our vassals owns Isenmen land. We can fully integrate it now.;x
+ISE_integrate_isenmen_title;Integrate the Isenmen of Rohan;x
+ISE_integrate_isenmen_desc;With the recent conquest of the §YGap of Rohan§@ and the §YWest-march§!, we need to integrate the regions into our realm.;x
+ISE_bribe_local_ROH_nobility_title;Bribe @ROH Rohirrim Nobility;x
+ISE_bribe_local_ROH_nobility_desc;There are weak-minded lords and lesser nobles in the @ROH §YKingdom of Rohan§!. We can utilize these men to our advantage to sow dissent.;x
+ROH_fall_to_saruman_title;The Death of the King;x
+ROH_fall_to_saruman_desc;The King is dead. The realm mourns, and there is now a power vacuum. With a large support of lesser nobles and the people, Gríma, son of Gálmód has proclaimed himself Protector of the Realm;x
+ISE_puppet_ROH_title;End the Line of Eorl;x
+ISE_puppet_ROH_desc;The time has come. The @ROH §YKingdom of Rohan§! is crumbling from inside. All it will take is a small push to fall.;x
 ############################;x }
 #### LINDON DECISIONS #####;x {
 ############################;x

@@ -713,6 +713,8 @@ ISE_golden_age_modifier_desc;A Golden Age dawns after one of the realm's darkest
 ISE_watching_gandalf;Watching the Grey Wizard§!\nMonthly Surveillance Upkeep: §R1§!;x
 ISE_watching_gandalf_desc;Ever jealous of Gandalf the Grey, Saruman has sent spies to follow him on his travels.;x
 ISE_extensive_libraries;Isengard's Extensive Libraries;x
+ISE_grima_wormtongue;Gríma Wormtongue's InfluenceAge§!\nMonthly Popular Anxiety Gain: §R0.50§!;x
+ISE_grima_wormtongue_desc;Gríma's influence on the King has increased rapidly, as if propelled by an outside force. His influence angers the existing advisors, and his counsel is unpopular with the people.\n§RThis modifier will be removed when we take the decision §YThe Reign of Gríma, son of Gálmód§! or when Isengard begins their scripted war.;x 
 #############################;x }
 ##### FANGORN MODIFIERS #####;x {
 #############################;x

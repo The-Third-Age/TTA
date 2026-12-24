@@ -1953,6 +1953,10 @@ ideologies = {
 			factor = 2
 			ruling_party_ideology = lords_of_isengard
 		}
+		modifier = {
+			factor = 3
+			country = { has_country_modifier = ISE_grima_wormtongue }
+		}
 	}
 	
 	lords_of_isengard_sauronite = {

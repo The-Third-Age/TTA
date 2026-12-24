@@ -28,7 +28,9 @@ political_decisions = {
 			set_country_flag = flavor_diplomacy_2
 			set_country_flag = flavor_diplomacy_3
 			set_country_flag = flavor_diplomacy_4
+			set_country_flag = flavor_diplomacy_5
 			set_country_flag = flavor_expansion_2
+			set_country_flag = flavor_expansion_5
 			set_country_flag = flavor_taxes_4
 			set_country_flag = flavor_guilds_4
 			set_country_flag = flavor_scholarship_tech_4
@@ -213,6 +215,7 @@ political_decisions = {
 			create_vassal = OST
 
 			change_variable = { which = Surveillance value = -12 }
+			ISE_12_surveillance_cost_loc = { }
 			
 			set_global_flag = hidden_effects
 			random_country = {
@@ -262,6 +265,7 @@ political_decisions = {
 			create_vassal = GMO
 
 			change_variable = { which = Surveillance value = -12 }
+			ISE_12_surveillance_cost_loc = { }
 			
 			set_global_flag = hidden_effects
 			random_country = {
@@ -481,6 +485,7 @@ political_decisions = {
 			}
 
 			change_variable = { which = Surveillance value = -24 }
+			ISE_24_surveillance_cost_loc = { }
 			
 			set_country_flag = hidden_effects
 			
@@ -857,6 +862,7 @@ political_decisions = {
 			create_vassal = MRB
 
 			change_variable = { which = Surveillance value = -12 }
+			ISE_12_surveillance_cost_loc = { }
 			
 			set_global_flag = hidden_effects
 			random_country = {
@@ -963,6 +969,7 @@ political_decisions = {
 			}
 
 			change_variable = { which = Surveillance value = -120 }
+			ISE_120_surveillance_cost_loc = { }
 
 			set_country_flag = ISE_investigated_breeland
 
@@ -991,6 +998,7 @@ political_decisions = {
 			}
 
 			change_variable = { which = Surveillance value = -120 }
+			ISE_120_surveillance_cost_loc = { }
 
 			set_country_flag = ISE_investigated_shire
 
@@ -1024,6 +1032,7 @@ political_decisions = {
 			}
 
 			change_variable = { which = Surveillance value = -240 }
+			ISE_240_surveillance_cost_loc = { }
 
 			treasury = -100000
 
@@ -1248,6 +1257,7 @@ political_decisions = {
 			set_country_flag = ISE_conquer_FAN_no_infamy
 
 			change_variable = { which = Surveillance value = -12 }
+			ISE_12_surveillance_cost_loc = { }
 
 			ISE_scout_fangorn_loc = {}
 		}
@@ -1331,6 +1341,263 @@ political_decisions = {
 			RUF_reclaim_isengard_loc = { }
 
 			set_country_flag = RUF_reclaimed_isengard
+		}
+	}
+}
+
+# Rohan
+political_decisions = {
+	ISE_fate_of_rohan = {
+		picture = "Isengard/ISE_rohan_map"
+		potential = { 
+			has_country_flag = ISE_content
+			exists = ROH
+			NOT = { has_country_flag = ISE_decided_rohan_fate }
+		}
+		allow = {
+			is_greater_power = yes
+		}
+		effect = {
+			random_owned = {
+				limit = {
+					owner = {
+						relation = { who = ROH value = 0 }
+						NOT = { has_global_flag = railroading_enabled }
+					}
+				}
+				owner = {
+					set_country_flag = ISE_befriend_ROH
+				}
+			}
+
+			random_owned = {
+				limit = {
+					OR = {
+						NOT = { owner = { relation = { who = ROH value = 0 } } }
+						owner = { has_global_flag = railroading_enabled }
+					}
+				}
+				owner = { set_country_flag = ISE_attack_ROH }
+			}
+
+			ISE_fate_of_rohan_loc = { }
+
+			set_country_flag = ISE_decided_rohan_fate
+		}
+	}
+	ISE_align_rohan = {
+		picture = "Isengard/ISE_rohan_map"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_flag = ISE_befriend_ROH
+			exists = ROH
+			NOT = { has_country_flag = ISE_aligned_rohan }
+		}
+		allow = {
+			is_greater_power = yes
+			diplomacy_5 = 1
+		}
+		effect = {
+			ROH = { country_event = 50178 }
+			set_country_flag = ISE_aligned_rohan
+
+			ISE_align_rohan_loc = { }
+		}
+	}
+	ISE_align_isenmen = {
+		picture = "Isengard/ISE_isenmen_land"
+		potential = {
+			has_country_flag = ISE_content
+			OR = {
+				has_country_flag = ROH_reject_ISE_alliance
+				has_country_flag = ISE_attack_ROH
+			}
+			NOT = { has_country_flag = ISE_claimed_isenmen }
+		}
+		allow = {
+			is_greater_power = yes
+			expansion_5 = 1
+		}
+		effect = {
+			badboy = 5
+			
+			set_country_flag = claimed_ROH_805
+			set_country_flag = claimed_ROH_808
+			
+			add_claim_ROH_805_loc = {}
+			empty_line_decisions_loc = {}
+			add_claim_ROH_808_loc = {}
+			empty_line_decisions_loc = {}
+
+			country_event = 2900 # CB giving event
+			
+			set_country_flag = should_apply_acquire_claim_cb
+			set_country_flag = ISE_claimed_isenmen
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 0.8
+			}
+		}
+	}
+	ISE_integrate_isenmen = {
+		picture = "Isengard/ISE_isenmen_land"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_flag = ISE_claimed_isenmen
+			NOT = { has_country_flag = ISE_integrated_isenmen }
+		}
+		allow = {
+			is_greater_power = yes
+			ROH_805 = { owned_by = THIS }
+			ROH_808 = { owned_by = THIS }
+			war = no
+		}
+		effect = {
+			any_owned = {
+				limit = {
+					OR = {
+						region = ROH_805
+						region = ROH_808
+					}
+				}
+				add_province_modifier = { name = cultural_core_integration duration = -1 } # Average of 5 years to get a core per province
+				any_pop = { ideology = { factor = 0.05 value = lords_of_isengard } }
+			}
+			
+			clr_country_flag = claimed_ROH_805
+			clr_country_flag = claimed_ROH_808
+			
+			remove_claim_ROH_805_loc = {}
+			empty_line_decisions_loc = {}
+			remove_claim_ROH_808_loc = {}
+			empty_line_decisions_loc = {}
+
+			set_country_flag = ISE_integrated_isenmen
+		}
+	}
+	ISE_demand_isenmen = {
+		picture = "Isengard/ISE_isenmen_land"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_flag = ISE_claimed_isenmen
+			NOT = { has_country_flag = ISE_integrated_isenmen }
+			ROH_805 = { NOT = { owned_by = THIS } }
+			ROH_808 = { NOT = { owned_by = THIS } }
+		}
+		allow = {
+			war = no
+		}
+		effect = {
+			badboy = 1
+			ROH_805 = { secede_province = THIS }
+			ROH_808 = { secede_province = THIS }
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 0.95
+			}
+		}
+	}
+	ISE_bribe_local_ROH_nobility = {
+		picture = "Isengard/ISE_grima"
+		potential = {
+			has_country_flag = ISE_content
+			OR = {
+				has_country_flag = ROH_reject_ISE_alliance
+				has_country_flag = ISE_attack_ROH
+			}
+			NOT = { has_country_flag = ISE_bribed_local_ROH_nobility }
+		}
+		allow = {
+			is_greater_power = yes
+			check_variable = { which = Surveillance value = 60 }
+		}
+		effect = {
+			ROH = { country_event = 50181 }
+
+			change_variable = { which = Surveillance value = -60 }
+			ISE_60_surveillance_cost_loc = { }
+
+			ISE_bribe_local_ROH_nobility_loc = { }
+			set_country_flag = ISE_bribed_local_ROH_nobility
+		}
+	}
+	ROH_fall_to_saruman = {
+		picture = "Isengard/ISE_grima"
+		potential = {
+			tag = ROH
+			has_country_modifier = ISE_grima_wormtongue
+		}
+		allow = {
+			plurality = 80
+			OR = {
+				average_militancy = 6
+				lords_of_isengard = 40
+			}
+			war = no
+		}
+		effect = {
+			remove_country_modifier = ISE_grima_wormtongue
+			ruling_party_ideology = lords_of_isengard
+			plurality = -50
+			scaled_militancy = { factor = -10 ideology = lords_of_isengard }
+			set_country_flag = vassal_can_have_own_ruler
+			random_country = {
+				limit = { has_country_flag = ISE_content }
+				country_event = 50182
+			}
+			ROH_fall_to_saruman_loc = { }
+		}
+	}
+	ISE_puppet_ROH = {
+		picture = "Isengard/ISE_rohan_province_map"
+		potential = {
+			has_country_flag = ISE_content
+			has_country_flag = ISE_bribed_local_ROH_nobility
+			NOT = { has_country_flag = ISE_puppetted_ROH }
+		}
+		allow = {
+			is_greater_power = yes
+			ROH = {
+				is_greater_power = no
+				is_vassal = no
+			}
+			OR = {
+				has_global_flag = wotr_started
+				year = 3010
+			}
+			NOT = { truce_with = ROH }
+		}
+		effect = {
+			badboy = 5
+
+			casus_belli = {
+				target = ROH
+				type = make_puppet
+				months = 12
+			}
+
+			war = {
+				target = ROH
+				attacker_goal = { casus_belli = make_puppet }
+				call_ally = yes
+			}
+
+			ROH = { country_event = 50183 }
+			set_country_flag = ISE_puppetted_ROH
+			
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				badboy = 0.8
+			}
 		}
 	}
 }

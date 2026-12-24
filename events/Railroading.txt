@@ -296,7 +296,15 @@ country_event = {
 				ai = no
 				tag = ERE
 			}
-			dynamic_loc_slot_10 = { state_scope = { change_region_name = "§GWe will be forced into keeping an alliance with the @DAL Barding Realmr and will have any war between us and Erebor end with white peace§!" } }
+			dynamic_loc_slot_10 = { state_scope = { change_region_name = "§GWe will be forced into keeping an alliance with the @DAL Barding Realm and will have any war between us and Erebor end with white peace§!" } }
+		}
+		
+		random_country = {
+			limit = {
+				ai = no
+				has_country_flag = ISE_content
+			}
+			dynamic_loc_slot_10 = { state_scope = { change_region_name = "§GWe will be forced to choose scripted war with @ROH Rohan§!" } }
 		}
 		
 		random_country = {
