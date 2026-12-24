@@ -1103,11 +1103,11 @@ political_decisions = {
 		picture = "Isengard/ISE_siege"
 	
 		potential = {
-			ai = no
 			tag = ISE # Intentional. This does not make sense for ISE formed MTN
 			war = yes
 			RUF = { any_core = { owner = { has_country_flag = existing_country } } } # Basically a check of "do the cores even exist"
 			NOT = { has_global_flag = ISE_abandoned_isengard }
+			RUF = { ai = no }
 		}
 	
 		allow = {
@@ -1175,8 +1175,13 @@ political_decisions = {
 
 			set_global_flag = ISE_abandoned_isengard
 
-			change_tag_no_core_switch = RUF
-			country_event = { id = 50170 days = 15 } # Fires for RUF given that tag change
+			# I don't think this will do anything for the ai, but just in case it breaks stuff, locking to just the player
+			random_owned = {
+				limit = { owner = { ai = no } }
+				owner = { change_tag_no_core_switch = RUF }
+			}
+
+			RUF = { country_event = { id = 50170 days = 15 } } # Gotta specify RUF despite the tag switch as for the player it will trigger for ISE
 
 			ISE_abandon_isengard_loc = {}
 		}
