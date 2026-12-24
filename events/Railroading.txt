@@ -304,7 +304,9 @@ country_event = {
 				ai = no
 				has_country_flag = ISE_content
 			}
-			dynamic_loc_slot_10 = { state_scope = { change_region_name = "§GWe will be forced to choose scripted war with @ROH Rohan§!" } }
+			dynamic_loc_slot_10 = { state_scope = { change_region_name = "§MWe will be forced to choose scripted war with @ROH §IKingdom of Rohan" } }
+			dynamic_loc_slot_11 = { state_scope = { change_region_name = "§MThe @MAU §IStoors of Maur Tulhau§M will never willingly join us" } }
+			dynamic_loc_slot_12 = { state_scope = { change_region_name = "§MWe will be unable to start the path of unlocking Uruk-hai until 2985" } }
 		}
 		
 		random_country = {
