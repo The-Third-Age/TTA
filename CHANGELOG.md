@@ -58,6 +58,8 @@ All notable changes will be documented in this file.
    - Need to work through the consequences of bringing in Orcs from advisors
  - Formation of Urukdurbzagh, with a unique name and flag
  - Ruffians
+ - Dealing with Rohan
+   - Can choose to create a permanent alliance or pursue war
 
 ### Mechanics and Content
  - Various bugfixes and small additions
